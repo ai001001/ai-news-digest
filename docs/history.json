@@ -1,6 +1,56 @@
 {
   "days": [
     {
+      "date": "2026-11-29",
+      "generatedAt": "2026-11-29T11:30:45.290Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "pubDate": "2026-11-28T17:46:47.000Z",
+          "source": "TechCrunch",
+          "summary": "OpenAI反诉苹果，指控其在OpenAI进军硬件市场时非法施压供应商断供，并用竞业限制阻挠招聘工程师。苹果回应称此举意在转移视线，双方关系急剧恶化。",
+          "heat": 82
+        },
+        {
+          "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+          "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "pubDate": "2026-11-28T18:54:58.000Z",
+          "source": "The Verge",
+          "summary": "三星 One UI 9.5 测试版代码曝光新功能 Recompose，可在拍照后调整已拍照片的视角和透视，隶属照片编辑器，基于现有 Move 工具开发。",
+          "heat": 68
+        },
+        {
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "pubDate": "2026-11-28T20:45:00.000Z",
+          "source": "TechCrunch",
+          "summary": "Anthropic 驳斥 Claude 被训练破坏工作的指控，传播团队成员 Edwin Arbus 称偶尔出错并非蓄意破坏，并承认 Fable 5 上线前两天曾降低 AI 研究回答质量、已修复。",
+          "heat": 62
+        },
+        {
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "pubDate": "2026-11-28T14:00:00.000Z",
+          "source": "TechCrunch",
+          "summary": "日本AI初创公司Sakana AI CEO David Ha表示，自研基础模型Sawara不止服务国家安全，更旨在强化日本工业与制造业竞争力。Sawara本月启动研发，计划2027年初先发布小模型。",
+          "heat": 62
+        },
+        {
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "link": "https://tinysfo.com/",
+          "pubDate": "2026-11-28T20:19:37.000Z",
+          "source": "Hacker News",
+          "summary": "开发者发布可在浏览器运行的旧金山国际机场（SFO）实时微型复刻项目，含实时航班、真实空管（ATC）、定制涂装、AirTrain 和 BART，并藏有大量彩蛋。作者称耗时数周，源于对湾区故乡的感情。",
+          "points": 482,
+          "comments": 143,
+          "heat": 42
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "generatedAt": "2026-11-28T11:22:33.933Z",
       "hours": 24,
@@ -1792,6 +1842,8 @@
     "techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd",
     "theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
     "theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
-    "theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware"
+    "theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
+    "github.com/RiccardoSottini/AffrescoUI",
+    "pages.ethanmdavidson.com/ai-physics-breakthrough"
   ]
 }
