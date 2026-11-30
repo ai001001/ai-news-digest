@@ -1,6 +1,58 @@
 {
   "days": [
     {
+      "date": "2026-11-30",
+      "generatedAt": "2026-11-30T12:57:09.321Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "Jensen Huang scheduled to testify before Congress this week",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "pubDate": "2026-11-29T21:43:48.000Z",
+          "source": "The Verge",
+          "summary": "英伟达CEO黄仁勋本周将向美国国会两院作证，周二接受三个众议院委员会闭门质询，焦点为其与疑似中国间谍Alice Huang的关系及芯片经中间商走私至中国的问题。",
+          "heat": 82
+        },
+        {
+          "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+          "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "pubDate": "2026-11-29T18:28:11.000Z",
+          "source": "Hacker News",
+          "summary": "自2025年以来四起联邦案件揭示同一路线：空壳公司采购、伪造单据、经东南亚港口转运英伟达受限芯片至中国，涉案约9.74亿美元，11人被起诉，最高面临20年监禁。",
+          "points": 298,
+          "comments": 136,
+          "heat": 70
+        },
+        {
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "pubDate": "2026-11-29T15:36:00.000Z",
+          "source": "TechCrunch",
+          "summary": "印度AI编程初创公司Rocket将于12月31日关停，因投资者取消融资，公司仅剩数月资金。该公司曾获Salesforce Ventures领投1500万美元种子轮。",
+          "heat": 62
+        },
+        {
+          "title": "AWS Launches Quick Docs, Sheets and Slides",
+          "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "pubDate": "2026-11-30T09:02:38.000Z",
+          "source": "Hacker News",
+          "summary": "AWS推出Quick Docs、Sheets和Slides，将AI工作空间扩展至HP PC、行业系统与共享文档，支持团队与AI代理协同办公。",
+          "points": 37,
+          "comments": 17,
+          "heat": 59
+        },
+        {
+          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+          "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+          "pubDate": "2026-11-29T21:54:57.000Z",
+          "source": "TechCrunch",
+          "summary": "迪拜Xpanceo计划2027年初推出集成智能隐形眼镜原型，集显示、无线供电、连接和健康监测于一体。法国Grapheal开发石墨烯智能绷带，可监测糖尿病足溃疡等伤口感染。",
+          "heat": 55
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "generatedAt": "2026-11-29T11:30:45.290Z",
       "hours": 24,
@@ -1844,6 +1896,8 @@
     "theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
     "theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
     "github.com/RiccardoSottini/AffrescoUI",
-    "pages.ethanmdavidson.com/ai-physics-breakthrough"
+    "pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+    "wideband.dev/app?promo=HACKERNEWS"
   ]
 }
