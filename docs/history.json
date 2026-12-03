@@ -1,6 +1,54 @@
 {
   "days": [
     {
+      "date": "2026-12-03",
+      "generatedAt": "2026-12-03T01:38:32.295Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "pubDate": "2026-12-02T16:55:23.000Z",
+          "source": "TechCrunch",
+          "summary": "英伟达CEO黄仁勋在国会闭门听证近12小时，承认部分芯片被转运至中国，推翻其2025年“无证据”说法。众议院外委会主席批评其多次以“不记得”作答。",
+          "heat": 88
+        },
+        {
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "pubDate": "2026-12-02T19:01:43.000Z",
+          "source": "The Verge",
+          "summary": "谷歌发布语音AI模型Gemini 4 Live，响应速度比上一代快三倍，并面向开发者推出“主动视频”功能，可实时分析摄像头或屏幕画面并在变化时提醒用户。视障辅助服务Aira已在测试该功能。",
+          "heat": 85
+        },
+        {
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "pubDate": "2026-12-02T14:35:00.000Z",
+          "source": "TechCrunch",
+          "summary": "OpenAI 向 ChatGPT Plus 用户开放 Dots 智能体，覆盖欧洲经济区、英国和瑞士，可调用超万个插件代订餐、购物和发邮件。ChatGPT 周活已达 12 亿，付费用户超 1 亿。",
+          "heat": 82
+        },
+        {
+          "title": "OpenAI just dropped the cost of Dots by $80 a month",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "pubDate": "2026-12-02T14:30:00.000Z",
+          "source": "The Verge",
+          "summary": "OpenAI将Dots AI代理从月费100美元的Pro版下放至20美元的Plus版，今日生效，并扩展至欧洲经济区、英国和瑞士。",
+          "heat": 82
+        },
+        {
+          "title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "pubDate": "2026-12-02T14:00:00.000Z",
+          "source": "TechCrunch",
+          "summary": "AWS在re:Invent大会上宣布，企业客户将首次能在自有数据中心运行Anthropic的Claude，通过AI Factories和Bedrock提供，并依托Nitro v7实现数据隔离。",
+          "heat": 82
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "generatedAt": "2026-12-01T20:27:04.613Z",
       "hours": 24,
@@ -1961,6 +2009,19 @@
     "techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
     "ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
     "gomodel.enterpilot.io",
-    "lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html"
+    "lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+    "techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
+    "theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
+    "techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas",
+    "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+    "techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
+    "techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
+    "theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+    "techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
+    "marcarea.com/weblog/2026/11/04/ai-and-me",
+    "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics"
   ]
 }
