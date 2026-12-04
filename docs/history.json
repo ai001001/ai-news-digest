@@ -1,6 +1,54 @@
 {
   "days": [
     {
+      "date": "2026-12-04",
+      "generatedAt": "2026-12-04T03:54:32.944Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+          "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "pubDate": "2026-12-03T19:52:11.000Z",
+          "source": "TechCrunch",
+          "summary": "英伟达CEO黄仁勋在美参议院作证，就芯片流入中国接受质询。他称供应链复杂存在“泄漏点”，难以追踪客户转售后的芯片去向，并否认向疑似转运客户售芯，参议员沃伦强烈质疑。",
+          "heat": 85
+        },
+        {
+          "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+          "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+          "pubDate": "2026-12-03T16:27:49.000Z",
+          "source": "TechCrunch",
+          "summary": "比利时AI安全公司Aikido完成3.7亿美元C轮融资，估值达40亿美元，成为欧洲估值最高网络安全初创公司。其营收10个月增长400%至约1亿美元。",
+          "heat": 82
+        },
+        {
+          "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+          "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+          "pubDate": "2026-12-03T15:48:02.000Z",
+          "source": "TechCrunch",
+          "summary": "美国参议员沃伦在参议院银行委员会听证会上猛烈抨击英伟达CEO黄仁勋，指控其优先利润而非国家安全、对华出售近百万先进芯片（含军方企业）、谎报芯片走私情况并游说削弱出口管制，还称其与特朗普政府关系密切。",
+          "heat": 82
+        },
+        {
+          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "pubDate": "2026-12-03T10:28:30.000Z",
+          "source": "The Verge",
+          "summary": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI等八家美国科技巨头联合呼吁尽快采用先进加密标准，以应对AI带来的加密威胁。此举紧随美国国安局就现有加密系统面临重大威胁发出的警告。",
+          "heat": 82
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "pubDate": "2026-12-04T00:35:52.000Z",
+          "source": "TechCrunch",
+          "summary": "英伟达CEO黄仁勋在参议院银行委员会听证会上遭两党议员质疑可信度，焦点包括芯片走私中国、与特朗普关系及与涉嫌中国间谍的前Megaspeed高管婚外情。黄仁勋承认走私存在，但否认英伟达知情售货。",
+          "heat": 78
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "generatedAt": "2026-12-03T01:38:32.295Z",
       "hours": 24,
@@ -2022,6 +2070,25 @@
     "techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
     "marcarea.com/weblog/2026/11/04/ai-and-me",
     "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics"
+    "theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+    "techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+    "theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+    "theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+    "techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+    "techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+    "theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "bfl.ai/blog/flux-3-1",
+    "eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
+    "theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+    "theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+    "techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+    "theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+    "techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+    "theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "drawsolve.com/blog/building-with-ai"
   ]
 }
