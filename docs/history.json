@@ -1,6 +1,54 @@
 {
   "days": [
     {
+      "date": "2026-12-05",
+      "generatedAt": "2026-12-05T11:30:10.837Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "pubDate": "2026-12-05T01:29:08.000Z",
+          "source": "TechCrunch",
+          "summary": "英伟达因CEO黄仁勋与Megaspeed前高管恋情调查及出口管制问题，未按时提交10-Q季报。公司承认高级管理层未遵守利益冲突披露政策，财务报告内控存在重大缺陷，正重新评估台湾受控产品出货。",
+          "heat": 88
+        },
+        {
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "pubDate": "2026-12-04T22:07:35.000Z",
+          "source": "TechCrunch",
+          "summary": "台积电宣布向美国亚利桑那州工厂追加1000亿美元投资，使其在美总投资规模增至2650亿美元。CEO魏哲家称此举旨在打造美国最先进芯片生态系统。苹果CEO库克、AMD苏姿丰等客户高管出席动工仪式。",
+          "heat": 88
+        },
+        {
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "pubDate": "2026-12-05T00:14:47.000Z",
+          "source": "TechCrunch",
+          "summary": "OpenAI截至11月底年化收入约500亿美元，较两个月前基本持平，季度增长不及预期。新旗舰模型发布未带来即时收入提振，且GPT-6.2上线时出现计费错误。",
+          "heat": 85
+        },
+        {
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+          "pubDate": "2026-12-04T18:52:15.000Z",
+          "source": "TechCrunch",
+          "summary": "英伟达CEO黄仁勋赴国会作证，试图平息芯片走私风波，却适得其反。他未能说明Blackwell芯片如何流入中国，并承认GPU供应链复杂、去向不明，引发议员追问营收报告与安全许可，调查或持续至2027年。",
+          "heat": 78
+        },
+        {
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "pubDate": "2026-12-04T21:02:42.000Z",
+          "source": "TechCrunch",
+          "summary": "Apollo Research称OpenAI独立评估试点限制访问，仅开放一个模型训练的一个环节，无法可信评估模型对齐。",
+          "heat": 75
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "generatedAt": "2026-12-04T03:54:32.944Z",
       "hours": 24,
@@ -2089,6 +2137,13 @@
     "theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
     "techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
     "theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-    "drawsolve.com/blog/building-with-ai"
+    "drawsolve.com/blog/building-with-ai",
+    "theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+    "theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "andonlabs.com/evals/mmm-bench",
+    "artificialanalysis.ai/models/minimax-m4",
+    "theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "offlaneai.com"
   ]
 }
