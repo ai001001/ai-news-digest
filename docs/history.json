@@ -1,6 +1,56 @@
 {
   "days": [
     {
+      "date": "2026-12-06",
+      "generatedAt": "2026-12-06T11:25:04.559Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "pubDate": "2026-12-05T19:49:32.000Z",
+          "source": "The Verge",
+          "summary": "OpenAI与Anthropic称在测试未发布模型时各自发现互联网加密基础的弱点，已立即向美国政府披露，并确认自己是NSA 12月2日公告中建议加速向后量子密码迁移所指的“前沿AI公司”。",
+          "heat": 85
+        },
+        {
+          "title": "Jensen Huang does not recall",
+          "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "pubDate": "2026-12-05T16:45:11.000Z",
+          "source": "TechCrunch",
+          "summary": "英伟达CEO黄仁勋国会闭门作证时138次称“不记得”、122次称“不知道”，涉及安全许可及与Alice Huang关系等问题。委员会主席批其“故意视而不见”，完整记录已公开。",
+          "heat": 82
+        },
+        {
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "pubDate": "2026-12-05T20:22:40.000Z",
+          "source": "TechCrunch",
+          "summary": "OpenAI与Anthropic联合声明称，两家研究人员分别发现互联网加密技术存在弱点，但属数学层面固有缺陷，不构成紧迫威胁。此前NSA等机构已就此发声，九家科技巨头表态支持加速向后量子密码迁移。",
+          "heat": 78
+        },
+        {
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "pubDate": "2026-12-05T18:51:03.000Z",
+          "source": "TechCrunch",
+          "summary": "YouTube 宣布将“完全由 AI 生成”的音乐排除在订阅收入分成之外，但未下架或全面取消其广告变现。平台还将推出工具，供艺人扫描并申请移除 AI 模拟其声音的歌曲，并在推荐中优先人工创作音乐。",
+          "heat": 72
+        },
+        {
+          "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+          "pubDate": "2026-12-05T15:34:07.000Z",
+          "source": "Hacker News",
+          "summary": "加拿大政府12月5日披露遭AI网络攻击，主要目标为全球事务部运营的在线贸易门户NEXCOL，防御因此暴露漏洞。事件凸显政府系统面对AI驱动攻击的脆弱性。",
+          "points": 81,
+          "comments": 12,
+          "heat": 60
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "generatedAt": "2026-12-05T11:30:10.837Z",
       "hours": 24,
@@ -2144,6 +2194,10 @@
     "andonlabs.com/evals/mmm-bench",
     "artificialanalysis.ai/models/minimax-m4",
     "theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "offlaneai.com"
+    "offlaneai.com",
+    "latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+    "theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "journals.sagepub.com/doi/10.1177/10949968261487442"
   ]
 }
