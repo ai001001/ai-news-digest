@@ -1,6 +1,54 @@
 {
   "days": [
     {
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T13:56:57.671Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "pubDate": "2026-12-07T21:23:35.000Z",
+          "source": "TechCrunch",
+          "summary": "DeepSeek披露其2024年训练前沿大模型时，用了英伟达与中国监管秘密协议下的Mellanox InfiniBand技术。",
+          "heat": 85
+        },
+        {
+          "title": "New York Times sues SpaceX over Grok copyright infringement",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+          "pubDate": "2026-12-08T11:35:34.000Z",
+          "source": "The Verge",
+          "summary": "《纽约时报》在旧金山联邦法院起诉SpaceX，指控其未经授权用该报文章训练AI聊天机器人Grok，并让Grok逐字或近似复述时报内容，分流网站流量、削弱订阅需求。",
+          "heat": 82
+        },
+        {
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "pubDate": "2026-12-07T18:26:12.000Z",
+          "source": "The Verge",
+          "summary": "OpenAI、英伟达、微软和Notion联合发起新倡议，承诺采用并扩展“互操作上下文”标准，让不同AI智能体之间共享技能、插件和指令，推动跨平台智能体互联。",
+          "heat": 82
+        },
+        {
+          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+          "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "pubDate": "2026-12-07T15:47:33.000Z",
+          "source": "TechCrunch",
+          "summary": "OpenAI请求驳回Tumbler Ridge校园枪击案诉讼，称对枪手使用ChatGPT无预警义务。此前法官拒绝封存相关对话。OpenAI表示ChatGPT曾多次拒绝其暴力提示并建议求助。",
+          "heat": 82
+        },
+        {
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "pubDate": "2026-12-07T14:09:15.000Z",
+          "source": "TechCrunch",
+          "summary": "特斯拉与SpaceX因估值分歧终止合并谈判，并解散为合并设立的特别委员会。合并本可整合AI、机器人与芯片业务，形成万亿美元级实体。消息后特斯拉股价盘前跌约9%。",
+          "heat": 82
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "generatedAt": "2026-12-07T12:41:59.726Z",
       "hours": 24,
@@ -2253,6 +2301,14 @@
     "techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
     "postquantum.com/quantum-computing/quantum-ai-data-centers-space",
     "techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
-    "vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    "vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+    "ai-circular-economy.com",
+    "techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+    "techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+    "techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+    "blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai",
+    "twitter.com/DarioAmodei/status/2129780817027379486",
+    "theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables"
   ]
 }
