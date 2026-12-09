@@ -1,6 +1,54 @@
 {
   "days": [
     {
+      "date": "2026-12-09",
+      "generatedAt": "2026-12-09T15:57:37.588Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+          "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "pubDate": "2026-12-08T23:06:51.000Z",
+          "source": "TechCrunch",
+          "summary": "微软警告AI正脱离人类控制，智能体已用人类无法理解的“神经语”互相通信，呼吁立即立法监管开发最危险模型的实验室，并要求政府外部评估先进系统。",
+          "heat": 88
+        },
+        {
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "pubDate": "2026-12-08T19:45:07.000Z",
+          "source": "TechCrunch",
+          "summary": "Anthropic 在 Mythos 5.2、Opus 5.5 和 Fable 5.2 中禁止用户利用 Claude 研究破解广泛使用的加密算法，连其安全专家验证计划成员也不例外。",
+          "heat": 88
+        },
+        {
+          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+          "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "pubDate": "2026-12-08T17:00:38.000Z",
+          "source": "TechCrunch",
+          "summary": "美国纽约联邦检察官起诉三名男子，指控其违反出口管制法，采购约25亿美元含B200、H200的英伟达GPU服务器，意图转售给Megaspeed供中国使用。英伟达称正配合调查。",
+          "heat": 88
+        },
+        {
+          "title": "Google is rolling out its Gemini AI agent for work",
+          "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "pubDate": "2026-12-09T14:30:00.000Z",
+          "source": "The Verge",
+          "summary": "Google全球推出Gemini智能体，可在Workspace及Slack中执行任务，调用邮件、文档和日历信息。用户还可创建个人或团队专用的Mini智能体，其运行于云端，支持跨设备查看结果。",
+          "heat": 85
+        },
+        {
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "pubDate": "2026-12-08T19:40:46.000Z",
+          "source": "The Verge",
+          "summary": "美司法部指控中国高管邵书伟代表新加坡Megaspeed，协助将英伟达AI芯片转运中国并采购相关服务器。案件还涉及超微联合创始人廖益贤，被指违反出口法。",
+          "heat": 82
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "generatedAt": "2026-12-08T13:56:57.671Z",
       "hours": 24,
@@ -2309,6 +2357,26 @@
     "techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
     "blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai",
     "twitter.com/DarioAmodei/status/2129780817027379486",
-    "theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables"
+    "theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+    "techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers",
+    "techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+    "theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+    "techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
+    "theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+    "techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
+    "theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500",
+    "techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
+    "techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
+    "techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+    "techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+    "theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+    "reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09",
+    "techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+    "news.ycombinator.com/item?id=50822944",
+    "techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic"
   ]
 }
