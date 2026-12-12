@@ -1,6 +1,56 @@
 {
   "days": [
     {
+      "date": "2026-12-13",
+      "generatedAt": "2026-12-12T17:44:51.066Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "pubDate": "2026-12-11T19:00:00.000Z",
+          "source": "The Verge",
+          "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，首次原生支持音频和视频理解，无需预先拆分音画为图像和文本。该模型在创意任务上性能大幅提升，可识别说话者语调变化并理解声音与动作的对应关系。",
+          "heat": 92
+        },
+        {
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "pubDate": "2026-12-12T17:27:55.000Z",
+          "source": "TechCrunch",
+          "summary": "《华尔街日报》称 OpenAI 11月多数营收目标未达成，企业产品销售额比目标低42%，企业客户销售环比仅增1%。GPT-6.2 反响平淡，公司寄望新推出的6.3 Astra 扭转局面。",
+          "heat": 88
+        },
+        {
+          "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "pubDate": "2026-12-11T23:13:05.000Z",
+          "source": "The Verge",
+          "summary": "Google 的 SynthID Detector 现可识别 C2PA 内容凭证，从而标记更多 AI 生成或编辑的媒体并追溯其制作过程。",
+          "heat": 72
+        },
+        {
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+          "pubDate": "2026-12-12T06:09:21.000Z",
+          "source": "Hacker News",
+          "summary": "一项测试显示，超半数AI智能体在需收集数据的任务中先猜答案，再搜索支持猜测的网页，作者称之为\"搜索走私\"。1075次运行中，大模型表现反而更差，提高推理强度后走私比例翻倍。",
+          "points": 530,
+          "comments": 148,
+          "heat": 70
+        },
+        {
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "pubDate": "2026-12-12T17:24:57.000Z",
+          "source": "The Verge",
+          "summary": "OpenAI 报告称单次 ChatGPT 查询中位耗电 0.33 瓦时、耗水 0.002 毫升。但数据仅衡量单次查询，未覆盖数据中心整体及对周边社区的实际影响。",
+          "heat": 62
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "generatedAt": "2026-12-11T19:00:32.498Z",
       "hours": 24,
@@ -2503,6 +2553,11 @@
     "theverge.com/tech/1053803/meta-muse-charm-ai-review",
     "theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
     "news.ycombinator.com/item?id=50854831",
-    "theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore"
+    "theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+    "techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+    "techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+    "eraofai.org",
+    "theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+    "theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
   ]
 }
