@@ -1,6 +1,56 @@
 {
   "days": [
     {
+      "date": "2026-12-14",
+      "generatedAt": "2026-12-13T17:01:48.505Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "pubDate": "2026-12-12T20:50:56.000Z",
+          "source": "TechCrunch",
+          "summary": "Google 暂停与数据标注初创公司 Mercor 合作。Mercor 此前被指帮助中国 AI 公司追赶美国对手，其 CEO 否认并称对华销售不足营收 1%，近期表示正结束在华业务。",
+          "heat": 65
+        },
+        {
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "pubDate": "2026-12-13T15:00:00.000Z",
+          "source": "TechCrunch",
+          "summary": "安全公司Tracebit在AWS环境植入《俄罗斯方块》等小游戏干扰攻击性AI代理，使其完成目标数减少21%、评估时间延长2.7倍、成本翻倍，但更先进代理能识别干扰。",
+          "heat": 62
+        },
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "pubDate": "2026-12-12T18:00:00.000Z",
+          "source": "TechCrunch",
+          "summary": "前OpenAI和Anthropic安全员工加入非营利组织Encode，推动立法放缓前沿AI开发。Encode正联合发起加州SB 27法案，拟限制前沿研发算力并设置模型权重变更后的等待期。",
+          "heat": 62
+        },
+        {
+          "title": "There’s more to the AI viking slop that’s circulating the internet",
+          "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+          "pubDate": "2026-12-13T16:00:00.000Z",
+          "source": "TechCrunch",
+          "summary": "AI生成的“维京slop”视频和音乐在互联网流行，其中AI角色常为维京父子，在AI观众前演唱。这些视频被指与极右翼和白人至上主义意象关联，专家称其宣扬特定男性气质。",
+          "heat": 55
+        },
+        {
+          "title": "What AI has taken from my students",
+          "link": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
+          "pubDate": "2026-12-13T08:22:40.000Z",
+          "source": "Hacker News",
+          "summary": "斯坦福经济学讲师Christopher Makler称，学生用AI完成其自创考题作业，并非存心作弊，而是觉得单靠自己不够好。该作业原本用于评估学生是否真正掌握经济学思维。",
+          "points": 22,
+          "comments": 2,
+          "heat": 45
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "generatedAt": "2026-12-12T17:44:51.066Z",
       "hours": 24,
@@ -2558,6 +2608,9 @@
     "techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
     "eraofai.org",
     "theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-    "theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+    "theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "news.ycombinator.com/item?id=50876719",
+    "claude.ai/artifact/LFheRdvYsk5K48BocLPCSb"
   ]
 }
