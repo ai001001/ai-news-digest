@@ -1,6 +1,54 @@
 {
   "days": [
     {
+      "date": "2026-12-15",
+      "generatedAt": "2026-12-14T18:33:29.889Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "Gemini AI is getting a Muse-like agentic makeover",
+          "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "pubDate": "2026-12-14T17:00:00.000Z",
+          "source": "The Verge",
+          "summary": "Google 为 Gemini 推出类 Meta Muse 的智能体大改版，新增“Agent”标签页，并把此前的 Spark 更名为“Tasks”免费开放，意在追赶智能体竞赛。",
+          "heat": 78
+        },
+        {
+          "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+          "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+          "pubDate": "2026-12-14T15:27:04.000Z",
+          "source": "The Verge",
+          "summary": "Politico披露Meta内部文件：Meta曾启动Project Vellum项目，计划数月内购买并扫描最多2000万本实体书以训练AI，规避盗版争议。出版商与数百作者已就此起诉Meta。",
+          "heat": 78
+        },
+        {
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "pubDate": "2026-12-14T17:00:00.000Z",
+          "source": "TechCrunch",
+          "summary": "谷歌在美加澳韩推出 Gemini agent，可连接 Gmail、日历等应用，代用户比价、下单、致电商家并总结任务。Gemini Live 同步新增 70 多种语言支持。",
+          "heat": 74
+        },
+        {
+          "title": "Apple is delaying Siri Recap and Live Rewind",
+          "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+          "pubDate": "2026-12-14T18:16:12.000Z",
+          "source": "The Verge",
+          "summary": "苹果推迟上线 Siri Recap 与 Live Rewind，这两项功能原计划今年推出，可让 Apple Watch 变成常听设备。官方称仍在优化并处理反馈，功能暂留公测版。",
+          "heat": 72
+        },
+        {
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "pubDate": "2026-12-13T21:51:05.000Z",
+          "source": "TechCrunch",
+          "summary": "彭博社 Gurman 称苹果将于 2027 年 iPhone 20 周年推出史上最多新品，包括首款智能眼镜和多款新 iPhone，全面升级 Siri 与 Apple Intelligence。",
+          "heat": 72
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "generatedAt": "2026-12-13T17:01:48.505Z",
       "hours": 24,
@@ -2611,6 +2659,12 @@
     "theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
     "theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
     "news.ycombinator.com/item?id=50876719",
-    "claude.ai/artifact/LFheRdvYsk5K48BocLPCSb"
+    "claude.ai/artifact/LFheRdvYsk5K48BocLPCSb",
+    "theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+    "techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+    "theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+    "newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+    "news.ycombinator.com/item?id=50890747",
+    "designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio"
   ]
 }
