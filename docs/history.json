@@ -1,6 +1,54 @@
 {
   "days": [
     {
+      "date": "2026-12-16",
+      "generatedAt": "2026-12-15T22:39:17.820Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "pubDate": "2026-12-15T15:11:14.000Z",
+          "source": "TechCrunch",
+          "summary": "路透社称英伟达暂停向中国出货L20、RTX Pro 5000等多款AI芯片，并取消12月交付RTX Pro 5500的计划。",
+          "heat": 86
+        },
+        {
+          "title": "AI agents are running into a busywork problem",
+          "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+          "pubDate": "2026-12-15T19:48:51.000Z",
+          "source": "TechCrunch",
+          "summary": "Anthropic报告称其内部最常用智能体平台约4.3万个agent同时在运行，而全职员工仅5300人；到10月公司公开频道99%以上消息来自agent。",
+          "heat": 82
+        },
+        {
+          "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "pubDate": "2026-12-15T12:41:58.000Z",
+          "source": "TechCrunch",
+          "summary": "英国CMA要求Meta在反垄断调查期间允许第三方AI代理接入WhatsApp。此前Meta封禁Instinct等代理使用其Business API，Meta批评此举称用户仍可从应用商店使用AI助手。",
+          "heat": 81
+        },
+        {
+          "title": "Gemini’s computer use is now free on Mac",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "pubDate": "2026-12-15T21:45:14.000Z",
+          "source": "The Verge",
+          "summary": "谷歌宣布 macOS 版 Gemini 的计算机使用功能向个人账户免费开放，可后台执行批量编辑照片、填表比价等任务。该功能上月仅限付费订阅者，现面向美、印、日、韩英文用户。",
+          "heat": 78
+        },
+        {
+          "title": "The New York Times reaches AI licensing deal with Google",
+          "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "pubDate": "2026-12-15T21:09:49.000Z",
+          "source": "The Verge",
+          "summary": "《纽约时报》与谷歌达成多年期AI内容授权协议，谷歌可用其文章训练AI模型，并在AI产品中展示摘要与摘录。这是继去年与亚马逊后，《纽约时报》的第二份AI授权协议。",
+          "heat": 78
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "generatedAt": "2026-12-14T18:33:29.889Z",
       "hours": 24,
@@ -2665,6 +2713,24 @@
     "theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
     "newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
     "news.ycombinator.com/item?id=50890747",
-    "designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio"
+    "designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
+    "techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+    "techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+    "theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+    "techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+    "theverge.com/games/1056824/meta-muse-windows-app",
+    "theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+    "techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
+    "health100.com/phr_privacy_policy",
+    "theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+    "theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+    "dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html",
+    "theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+    "techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
+    "theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "upi.com/Top_News/World-News/2026/12/15/pope-leo-world-peace-day-ai-message/5661797350369"
   ]
 }
