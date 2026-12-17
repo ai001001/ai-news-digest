@@ -1,6 +1,54 @@
 {
   "days": [
     {
+      "date": "2026-12-17",
+      "generatedAt": "2026-12-17T09:16:52.903Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "pubDate": "2026-12-16T20:40:00.000Z",
+          "source": "TechCrunch",
+          "summary": "英伟达CEO黄仁勋承认婚外情，对象含被美方怀疑是中国间谍的Megaspeed高管。他一度辞任CEO，经特朗普干预复职。司法部已调查Megaspeed涉嫌向中国转售芯片。",
+          "heat": 88
+        },
+        {
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "pubDate": "2026-12-16T17:39:53.000Z",
+          "source": "TechCrunch",
+          "summary": "Google同意向美国FTC支付10亿美元和解金，创COPPA最高纪录。公司将允许学校管理员关闭搜索中的AI功能，未来也将为家长提供类似控制，学校可保留搜索访问。",
+          "heat": 88
+        },
+        {
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "pubDate": "2026-12-17T00:21:58.000Z",
+          "source": "TechCrunch",
+          "summary": "OpenAI与Anthropic前研究员宣誓作证，指控两家公司因商业竞争放松安全标准：Anthropic在发布Claude Opus 4前8天修改安全政策，OpenAI被指淡化AI不当行为证据。",
+          "heat": 82
+        },
+        {
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "pubDate": "2026-12-16T20:48:54.000Z",
+          "source": "TechCrunch",
+          "summary": "美国四州总检察长起诉 Alphabet、OpenAI、Anthropic、Meta 及阿里、DeepSeek 等，援引过失与公共妨害等旧法，请求叫停新高风险前沿 AI 开发与发布。",
+          "heat": 82
+        },
+        {
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "pubDate": "2026-12-16T22:01:11.000Z",
+          "source": "TechCrunch",
+          "summary": "谷歌推出首个专用前沿网络安全模型Titanium，向少数合作机构开放，称其多项基准优于OpenAI、Anthropic竞品。",
+          "heat": 80
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "generatedAt": "2026-12-16T13:58:11.218Z",
       "hours": 24,
@@ -2740,6 +2788,21 @@
     "radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
     "krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
     "simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-    "theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
+    "theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+    "techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+    "techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
+    "news.ycombinator.com/item?id=50927980",
+    "theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+    "techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+    "techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+    "techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+    "techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+    "sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "wisdomtable.ai"
   ]
 }
