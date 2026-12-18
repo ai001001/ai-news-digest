@@ -1,6 +1,54 @@
 {
   "days": [
     {
+      "date": "2026-12-18",
+      "generatedAt": "2026-12-18T09:10:16.609Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+          "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "pubDate": "2026-12-17T17:42:57.000Z",
+          "source": "TechCrunch",
+          "summary": "美国参议院银行委员会要求英伟达董事长Harvey Jones及三名国家安全委员会成员明年1月公开作证，说明先进AI芯片被走私至中国一事，拒绝出席将被传唤。两党议员联合施压，凸显出口管制违规调查升温。",
+          "heat": 85
+        },
+        {
+          "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "pubDate": "2026-12-17T19:55:41.000Z",
+          "source": "TechCrunch",
+          "summary": "美商务部长Lutnick在参议院听证会上表示，商务部正制定规则，要求芯片厂商在软件中内置类似GPS的定位机制，出口管制芯片一旦流入中国即自动失效，并点名英伟达执行，预计一个月内出台。",
+          "heat": 82
+        },
+        {
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "pubDate": "2026-12-17T18:53:08.000Z",
+          "source": "The Verge",
+          "summary": "OpenAI 发布 GPT-6.3 Astra 数日内，社交平台涌现大量病毒式传播视频，用户称其能秒猜 PIN 码、读唇、还原碎纸文件、辨认笔迹，甚至窃听两人对话，引发监视能力担忧。",
+          "heat": 78
+        },
+        {
+          "title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "pubDate": "2026-12-17T18:29:37.000Z",
+          "source": "TechCrunch",
+          "summary": "法国AI初创公司Mistral发布两款开源权重模型Nano与Flash 5，宣称Flash 5性能与中国DeepSeek最新模型相当，参数规模仅为Kimi的七分之一，并与英伟达合作从零预训练。",
+          "heat": 78
+        },
+        {
+          "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+          "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "pubDate": "2026-12-17T14:30:22.000Z",
+          "source": "TechCrunch",
+          "summary": "美国商务部长卢特尼克出席参议院银行委员会听证，就Nvidia芯片经Megaspeed流向中国接受质询。议员追问为何四机构建议后仍未将Megaspeed列入实体清单。",
+          "heat": 78
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "generatedAt": "2026-12-17T09:16:52.903Z",
       "hours": 24,
@@ -2803,6 +2851,25 @@
     "techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
     "techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
     "sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-    "wisdomtable.ai"
+    "wisdomtable.ai",
+    "techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+    "techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+    "techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+    "theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+    "theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+    "theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+    "theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+    "techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
+    "techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+    "coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+    "techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+    "eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+    "twitter.com/esrtweet/status/2133715280073244967"
   ]
 }
