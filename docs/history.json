@@ -1,6 +1,56 @@
 {
   "days": [
     {
+      "date": "2026-12-19",
+      "generatedAt": "2026-12-19T08:53:58.923Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "pubDate": "2026-12-18T20:48:26.000Z",
+          "source": "TechCrunch",
+          "summary": "摩根大通与富国银行首次覆盖Anthropic并给予增持评级，预计其2031年年收入或超1万亿美元。但Anthropic CEO呼吁放缓AI开发，加州法案拟限算力，四州总检察长起诉要求暂停新模型训练。",
+          "heat": 85
+        },
+        {
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "pubDate": "2026-12-18T16:00:00.000Z",
+          "source": "TechCrunch",
+          "summary": "OpenAI发布GPT-Live-1.2全双工模型，ChatGPT语音模式新增实时视频与屏幕共享，用户可用手机摄像头识物、翻译菜单或获取装配指导。",
+          "heat": 85
+        },
+        {
+          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+          "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+          "pubDate": "2026-12-18T22:37:33.000Z",
+          "source": "The Verge",
+          "summary": "美国FTC与司法部发布政策声明，称反向收购式招聘（reverse acquihires）仍须依反垄断法申报，未申报可能面临法律诉讼。微软2024年吸纳Inflection AI人才与技术即属此类。",
+          "heat": 78
+        },
+        {
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "pubDate": "2026-12-18T13:00:03.000Z",
+          "source": "The Verge",
+          "summary": "Anthropic称其Claude智能体生成数万个生物学潜在发现，并提出新假设，现邀请人类科学家验证，提供最高1亿美元资助用于实验验证。",
+          "heat": 78
+        },
+        {
+          "title": "Expanding our safeguards on AI research",
+          "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "pubDate": "2026-12-19T01:45:19.000Z",
+          "source": "Hacker News",
+          "summary": "Anthropic宣布扩大AI研究保护措施：从下一代Opus模型起，阻断针对预训练的研究；并调整训练方式，放缓每个新模型在LLM研发能力上的提升速度。该限制不影响编码及非LLM模型研究。",
+          "points": 497,
+          "comments": 507,
+          "heat": 76
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "generatedAt": "2026-12-18T09:10:16.609Z",
       "hours": 24,
@@ -2870,6 +2920,11 @@
     "techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
     "techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
     "eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-    "twitter.com/esrtweet/status/2133715280073244967"
+    "twitter.com/esrtweet/status/2133715280073244967",
+    "theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+    "techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+    "twitter.com/NeelNanda5/status/2134011578966216936",
+    "news.ycombinator.com/item?id=50954030"
   ]
 }
