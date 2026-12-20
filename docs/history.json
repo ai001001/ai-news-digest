@@ -1,6 +1,60 @@
 {
   "days": [
     {
+      "date": "2026-12-20",
+      "generatedAt": "2026-12-20T09:00:06.897Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "link": "https://news.ycombinator.com/item?id=50968353",
+          "pubDate": "2026-12-19T18:29:30.000Z",
+          "source": "Hacker News",
+          "summary": "一位生物医学博士后反映，Claude 的 Opus 5.5 近日拒绝处理任何“生物学相关”代码，会话被以 [bio] 为由标记安全拦截，即使只是分析健康捐献者数据。而 Fable 5.2 目前仍可用。",
+          "points": 1436,
+          "comments": 457,
+          "heat": 69
+        },
+        {
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "pubDate": "2026-12-19T20:05:57.000Z",
+          "source": "TechCrunch",
+          "summary": "Anthropic将在下一代Opus模型中屏蔽预训练等AI研究用法，联合创始人称此举意在限制模型能力。社交平台用户批评其反竞争。",
+          "heat": 68
+        },
+        {
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "pubDate": "2026-12-19T20:43:28.000Z",
+          "source": "TechCrunch",
+          "summary": "FAA空管员Michael Rejent向国会举报AI工具SMART系统仓促上线，今秋多次与专家建议相悖，令同事困惑沮丧并增加飞行风险。FAA局长力推AI接管部分管制职责。",
+          "heat": 63
+        },
+        {
+          "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+          "link": "https://news.ycombinator.com/item?id=50968901",
+          "pubDate": "2026-12-19T19:18:21.000Z",
+          "source": "Hacker News",
+          "summary": "LinkedIn“服务”功能的请求队列仅向高级订阅用户展示，但用户付费后请求列表消失，此前通知仍含请求人姓名与服务。作者取消订阅并申请退款，最终通过信用卡拒付才获退款，并指该做法或为诱导订阅的套路。",
+          "points": 650,
+          "comments": 111,
+          "heat": 49
+        },
+        {
+          "title": "Cancel Claude and Keep AI Research Open",
+          "link": "https://dumpclaude.com/",
+          "pubDate": "2026-12-19T21:29:21.000Z",
+          "source": "Hacker News",
+          "summary": "公开行动号召用户取消 Claude 订阅，抗议 Anthropic 限制 AI 研究。网站称其新 Opus 将阻止 LLM 预训练，且自家模型豁免。",
+          "points": 256,
+          "comments": 61,
+          "heat": 45
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "generatedAt": "2026-12-19T08:53:58.923Z",
       "hours": 24,
@@ -2925,6 +2979,9 @@
     "techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
     "techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
     "twitter.com/NeelNanda5/status/2134011578966216936",
-    "news.ycombinator.com/item?id=50954030"
+    "news.ycombinator.com/item?id=50954030",
+    "theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "theverge.com/tech/1059462/best-things-installer-2026"
   ]
 }
