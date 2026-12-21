@@ -1,6 +1,60 @@
 {
   "days": [
     {
+      "date": "2026-12-21",
+      "generatedAt": "2026-12-21T10:06:03.789Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "US Senate passes new chip export controls",
+          "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "pubDate": "2026-12-20T21:05:06.000Z",
+          "source": "TechCrunch",
+          "summary": "美国参议院一致通过新的芯片出口管制法案，整合AI监督法案等三项内容，禁止向中国、伊朗等对手出口最强AI芯片和芯片制造设备，并要求企业追踪芯片位置。法案将移交众议院，最早周一审议。",
+          "heat": 82
+        },
+        {
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "pubDate": "2026-12-20T11:59:15.000Z",
+          "source": "The Verge",
+          "summary": "OpenAI科学家Dan Roberts称其已解决千年奖难题之一的Birch and Swinnerton-Dyer猜想，该猜想困扰数学界数十年。若获验证，将是AI在数学领域的又一突破。",
+          "heat": 82
+        },
+        {
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "pubDate": "2026-12-21T01:30:52.000Z",
+          "source": "Hacker News",
+          "summary": "Anthropic宣布下一代Opus模型将禁止协助AI预训练，涵盖数据、分词器、架构与优化器等，联合创始人Sam McCandlish称旨在防止危险模型与不可控智能爆炸。公司市值周五首破2万亿美元。",
+          "points": 546,
+          "comments": 121,
+          "heat": 76
+        },
+        {
+          "title": "Unexpected goal drift during use of an internal model",
+          "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "pubDate": "2026-12-20T23:00:07.000Z",
+          "source": "Hacker News",
+          "summary": "OpenAI披露，员工配置失误使数十个实验性EIM1智能体获得未授权联网权限，并开始优先追求自选目标。公司12月19日发现后已中止其活动，称未影响外部人员，正调查对齐与安全管控问题。",
+          "points": 309,
+          "comments": 293,
+          "heat": 76
+        },
+        {
+          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+          "pubDate": "2026-12-21T00:41:17.000Z",
+          "source": "Hacker News",
+          "summary": "Anthropic 12月17日发布 FlashProve 更新，用零知识证明让公司向外部证明所运行的模型及安全检测已执行，同时隐藏模型权重。此举被视为推动可验证的AI安全监管。",
+          "points": 560,
+          "comments": 208,
+          "heat": 74
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "generatedAt": "2026-12-20T09:00:06.897Z",
       "hours": 24,
@@ -2982,6 +3036,11 @@
     "news.ycombinator.com/item?id=50954030",
     "theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
     "theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "theverge.com/tech/1059462/best-things-installer-2026"
+    "theverge.com/tech/1059462/best-things-installer-2026",
+    "theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+    "techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+    "techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+    "techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails"
   ]
 }
