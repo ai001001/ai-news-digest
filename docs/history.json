@@ -1,6 +1,54 @@
 {
   "days": [
     {
+      "date": "2026-12-22",
+      "generatedAt": "2026-12-22T09:51:11.171Z",
+      "hours": 24,
+      "failed": [],
+      "articles": [
+        {
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "pubDate": "2026-12-21T19:00:00.000Z",
+          "source": "The Verge",
+          "summary": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，并扩大对AI研究的限制，新模型起阻止用于预训练等研究。",
+          "heat": 85
+        },
+        {
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "pubDate": "2026-12-21T18:05:35.000Z",
+          "source": "TechCrunch",
+          "summary": "OpenAI推出Voyager计划，向合作方开放未发布的前沿模型GPT-Ada，首批伙伴含AMD和Shopify。该模型在芯片设计等任务上表现出色，按需付费合作。",
+          "heat": 85
+        },
+        {
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "pubDate": "2026-12-21T23:05:26.000Z",
+          "source": "The Verge",
+          "summary": "英伟达（Nvidia）安全丑闻后，美国国会年末推动芯片出口管制立法。众议院以331比0通过AI OVERWATCH Act、MATCH Act和Chip Security Act法案包。",
+          "heat": 82
+        },
+        {
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "pubDate": "2026-12-21T21:35:40.000Z",
+          "source": "TechCrunch",
+          "summary": "OpenAI 推出面向安全团队的 GPT-6.2 Cyber 并放宽部分防护限制，在 ExploitBench Plus 基准上超越谷歌与 Anthropic 同类模型，可自主发现系统漏洞。",
+          "heat": 82
+        },
+        {
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "pubDate": "2026-12-21T21:55:48.000Z",
+          "source": "TechCrunch",
+          "summary": "微软CEO纳德拉周日在个人博客撰文，批评前沿AI实验室制造网络安全危机，又借出售防御方案从中获利，并以“向纵火犯买灭火器”作比。他呼吁实验室把精力转向防御性设计，并让算力基础设施方联手阻断攻击源。",
+          "heat": 78
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "generatedAt": "2026-12-21T10:06:03.789Z",
       "hours": 24,
@@ -3041,6 +3089,20 @@
     "techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
     "techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
     "techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
-    "techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails"
+    "techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+    "techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+    "techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+    "kimi.ai/blog/kimi-k3-2-flash",
+    "techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+    "theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+    "techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+    "techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+    "techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+    "techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+    "claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
   ]
 }
