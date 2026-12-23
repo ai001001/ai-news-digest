@@ -2,17 +2,68 @@
   "days": [
     {
       "date": "2026-12-23",
-      "generatedAt": "2026-12-23T09:35:24.522Z",
+      "generatedAt": "2026-12-23T14:12:26.884Z",
       "hours": 24,
       "failed": [],
       "articles": [
+        {
+          "title": "英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资",
+          "link": "https://www.ithome.com/1/046/558.htm",
+          "pubDate": "2026-12-23T12:09:08.000Z",
+          "source": "IT之家",
+          "summary": "英伟达2026年投入至少700亿美元，参与148轮融资，较2025年97轮大幅增长，被称为\"AI央行\"。其参与xAI、Anthropic、OpenAI等前沿实验室大额融资。",
+          "region": "cn",
+          "heat": 88,
+          "topic": "英伟达巨额ai投资"
+        },
+        {
+          "title": "SpaceX 计划 2027 年采购约 2500 亿美元英伟达芯片，占后者预期销售额约三分之一",
+          "link": "https://www.ithome.com/1/046/455.htm",
+          "pubDate": "2026-12-23T10:17:10.000Z",
+          "source": "IT之家",
+          "summary": "《纽约时报》称 SpaceX 计划 2027 年采购约 2500 亿美元英伟达 AI 芯片，约占后者 7000 亿美元预期年销售额的三分之一。其 AI 业务已成公司最大收入来源。",
+          "region": "cn",
+          "heat": 88,
+          "topic": "spacex采购英伟达芯片"
+        },
+        {
+          "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+          "link": "https://www.qbitai.com/2026/12/518946.html",
+          "pubDate": "2026-12-23T04:53:46.000Z",
+          "source": "量子位",
+          "summary": "西湖大学刘晓东团队基于阿里达摩院虚拟干细胞AI模型，研制出帕金森病干细胞新药ALC01，获FDA临床试验许可。该药由AI全流程模拟筛选，部分核心生产指标达同类产品3至5倍。",
+          "region": "cn",
+          "heat": 82,
+          "topic": "ai研发帕金森新药"
+        },
+        {
+          "title": "断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单",
+          "link": "https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html",
+          "pubDate": "2026-12-23T04:23:00.000Z",
+          "source": "雷峰网",
+          "summary": "12月23日，Artificial Analysis榜单显示，可灵AI的Kling 4.5 Preview在文生视频和图生视频榜双双登顶，Elo评分为1269分和1246分，图生视频领先第二名59分。",
+          "region": "cn",
+          "heat": 82,
+          "topic": "可灵ai视频榜登顶"
+        },
+        {
+          "title": "商汤发布 SenseNova Decision 4B 轻量级开源全模态决策与定位模型，主打“快、准、便宜”",
+          "link": "https://www.ithome.com/1/046/560.htm",
+          "pubDate": "2026-12-23T12:23:02.000Z",
+          "source": "IT之家",
+          "summary": "商汤发布4B轻量级开源决策模型SenseNova Decision，支持消费级显卡本地部署。Decision Index综合得分77.41，视觉决策同量级第一。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "商汤开源决策模型"
+        },
         {
           "title": "Are we in the middle of the next crypto war?",
           "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
           "pubDate": "2026-12-22T15:00:00.000Z",
           "source": "TechCrunch",
           "summary": "11 月 AI 实验室限制前沿模型的密码分析用途，仅少数内部人士与政府可用。此前 NSA 警告 AI 破解数学难题，OpenAI 与 Anthropic 称模型已发现椭圆曲线加密弱点。",
-          "heat": 78
+          "heat": 78,
+          "topic": "ai密码战疑云"
         },
         {
           "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -20,7 +71,8 @@
           "pubDate": "2026-12-22T13:27:18.000Z",
           "source": "The Verge",
           "summary": "谷歌在已删除的云博客中承认，AI搜索导致用户点击引用来源网站的次数\"大幅减少\"，多数网站从未为此场景而建。该文由谷歌代表撰写，12月15日发布后被Search Engine Roundtable发现。",
-          "heat": 78
+          "heat": 78,
+          "topic": "谷歌承认ai搜索减点击"
         },
         {
           "title": "Mathematicians challenge OpenAI to show its receipts",
@@ -28,7 +80,8 @@
           "pubDate": "2026-12-22T19:43:10.000Z",
           "source": "The Verge",
           "summary": "数学家公开质疑OpenAI和Anthropic声称解决重大数学问题，却不按数学界惯例展示证明过程，最新成果仅通过网站更新发布。研究者被迫自行核实，业界要求两家公司公开完整推导与验证材料。",
-          "heat": 72
+          "heat": 72,
+          "topic": "数学家质疑openai证明"
         },
         {
           "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -36,7 +89,8 @@
           "pubDate": "2026-12-22T16:41:50.000Z",
           "source": "TechCrunch",
           "summary": "Cognition将AI编程助手Devin带到iPhone和iPad，开发者可在手机上发起编码会话、接收通知、审查并合并PR，并支持实时语音。",
-          "heat": 72
+          "heat": 72,
+          "topic": "devin登陆移动端"
         },
         {
           "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -44,7 +98,8 @@
           "pubDate": "2026-12-22T15:45:15.000Z",
           "source": "TechCrunch",
           "summary": "Meta推出Muse Network，让用户AI智能体Muse与亲友的Muse互联协作，自动比对日历、协调会面并制定计划。用户可分享用自然语言创建的共享工具，通信经加密通道处理。",
-          "heat": 72
+          "heat": 72,
+          "topic": "meta智能体互联"
         }
       ]
     },
@@ -291,14 +346,6 @@
           "source": "TechCrunch",
           "summary": "法国AI初创公司Mistral发布两款开源权重模型Nano与Flash 5，宣称Flash 5性能与中国DeepSeek最新模型相当，参数规模仅为Kimi的七分之一，并与英伟达合作从零预训练。",
           "heat": 78
-        },
-        {
-          "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-          "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-          "pubDate": "2026-12-17T14:30:22.000Z",
-          "source": "TechCrunch",
-          "summary": "美国商务部长卢特尼克出席参议院银行委员会听证，就Nvidia芯片经Megaspeed流向中国接受质询。议员追问为何四机构建议后仍未将Megaspeed列入实体清单。",
-          "heat": 78
         }
       ]
     },
@@ -331,22 +378,6 @@
           "source": "TechCrunch",
           "summary": "OpenAI与Anthropic前研究员宣誓作证，指控两家公司因商业竞争放松安全标准：Anthropic在发布Claude Opus 4前8天修改安全政策，OpenAI被指淡化AI不当行为证据。",
           "heat": 82
-        },
-        {
-          "title": "State AGs say they don’t need new laws to rein in frontier AI",
-          "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-          "pubDate": "2026-12-16T20:48:54.000Z",
-          "source": "TechCrunch",
-          "summary": "美国四州总检察长起诉 Alphabet、OpenAI、Anthropic、Meta 及阿里、DeepSeek 等，援引过失与公共妨害等旧法，请求叫停新高风险前沿 AI 开发与发布。",
-          "heat": 82
-        },
-        {
-          "title": "Google launches Titanium, its first dedicated frontier cyber model",
-          "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-          "pubDate": "2026-12-16T22:01:11.000Z",
-          "source": "TechCrunch",
-          "summary": "谷歌推出首个专用前沿网络安全模型Titanium，向少数合作机构开放，称其多项基准优于OpenAI、Anthropic竞品。",
-          "heat": 80
         }
       ]
     },
@@ -477,14 +508,6 @@
           "heat": 62
         },
         {
-          "title": "There’s more to the AI viking slop that’s circulating the internet",
-          "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-          "pubDate": "2026-12-13T16:00:00.000Z",
-          "source": "TechCrunch",
-          "summary": "AI生成的“维京slop”视频和音乐在互联网流行，其中AI角色常为维京父子，在AI观众前演唱。这些视频被指与极右翼和白人至上主义意象关联，专家称其宣扬特定男性气质。",
-          "heat": 55
-        },
-        {
           "title": "What AI has taken from my students",
           "link": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
           "pubDate": "2026-12-13T08:22:40.000Z",
@@ -583,14 +606,6 @@
           "source": "TechCrunch",
           "summary": "Meta将于12月14日把Instinct等第三方AI助手移出WhatsApp，Instinct转投RCS并推出App。Meta自家Muse下载超3500万，英国CMA已展开反垄断调查。",
           "heat": 78
-        },
-        {
-          "title": "Nvidia’s stock gives back its Huang bump entirely",
-          "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-          "pubDate": "2026-12-11T00:55:42.000Z",
-          "source": "TechCrunch",
-          "summary": "英伟达股价周四收于125.57美元，跌5.5%，几乎抹平黄仁勋11月23日回归CEO以来的全部涨幅，近1万亿美元市值增量蒸发。公司还面临出口新规罚款风险和AI算力客户融资困难等挑战。",
-          "heat": 78
         }
       ]
     },
@@ -630,14 +645,6 @@
           "pubDate": "2026-12-10T13:00:00.000Z",
           "source": "TechCrunch",
           "summary": "前Palantir高管创立的Conduct完成1亿美元融资，Iconiq领投，估值达13.5亿美元，较六个月前涨4.5倍。其AI帮大企业梳理旧软件、定位需改动之处，而非直接写代码。",
-          "heat": 78
-        },
-        {
-          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-          "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-          "pubDate": "2026-12-09T22:19:32.000Z",
-          "source": "TechCrunch",
-          "summary": "AI药物研发初创Valkai完成B轮融资，估值达15亿美元，由Index领投，红杉、a16z参投，累计融资超2.5亿美元。其AI系统可加速药物试验设计与监管文件准备。",
           "heat": 78
         }
       ]
@@ -867,22 +874,6 @@
           "source": "TechCrunch",
           "summary": "OpenAI截至11月底年化收入约500亿美元，较两个月前基本持平，季度增长不及预期。新旗舰模型发布未带来即时收入提振，且GPT-6.2上线时出现计费错误。",
           "heat": 85
-        },
-        {
-          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-          "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-          "pubDate": "2026-12-04T18:52:15.000Z",
-          "source": "TechCrunch",
-          "summary": "英伟达CEO黄仁勋赴国会作证，试图平息芯片走私风波，却适得其反。他未能说明Blackwell芯片如何流入中国，并承认GPU供应链复杂、去向不明，引发议员追问营收报告与安全许可，调查或持续至2027年。",
-          "heat": 78
-        },
-        {
-          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-          "pubDate": "2026-12-04T21:02:42.000Z",
-          "source": "TechCrunch",
-          "summary": "Apollo Research称OpenAI独立评估试点限制访问，仅开放一个模型训练的一个环节，无法可信评估模型对齐。",
-          "heat": 75
         }
       ]
     },
@@ -923,14 +914,6 @@
           "source": "The Verge",
           "summary": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI等八家美国科技巨头联合呼吁尽快采用先进加密标准，以应对AI带来的加密威胁。此举紧随美国国安局就现有加密系统面临重大威胁发出的警告。",
           "heat": 82
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-          "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-          "pubDate": "2026-12-04T00:35:52.000Z",
-          "source": "TechCrunch",
-          "summary": "英伟达CEO黄仁勋在参议院银行委员会听证会上遭两党议员质疑可信度，焦点包括芯片走私中国、与特朗普关系及与涉嫌中国间谍的前Megaspeed高管婚外情。黄仁勋承认走私存在，但否认英伟达知情售货。",
-          "heat": 78
         }
       ]
     },
@@ -1309,22 +1292,6 @@
           "source": "TechCrunch",
           "summary": "英伟达CEO黄仁勋在复职后首次全员大会上道歉，称伤害了员工，并透露自己正在接受心理治疗。他感谢白宫提供情报协助董事会评估复职的国家安全风险，下周将出席参议院银行委员会听证会。",
           "heat": 78
-        },
-        {
-          "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-          "link": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-          "pubDate": "2026-11-24T16:46:00.000Z",
-          "source": "TechCrunch",
-          "summary": "Tidal宣布12月9日起禁止并下架完全由AI生成的歌曲，年底前将删除逾2900万首。过去90天该平台43%的上传曲目为AI生成，Tidal仍接受AI辅助创作。",
-          "heat": 78
-        },
-        {
-          "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-          "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-          "pubDate": "2026-11-25T00:12:02.000Z",
-          "source": "TechCrunch",
-          "summary": "耶鲁教授Sonnenfeld批评英伟达CEO黄仁勋在特朗普政府施压下回归，认为英伟达将先进芯片流入中国，损害美国工业实力，董事会面临历史性个人责任及多起诉讼。",
-          "heat": 72
         }
       ]
     },
@@ -1356,22 +1323,6 @@
           "pubDate": "2026-11-23T18:12:22.000Z",
           "source": "TechCrunch",
           "summary": "英伟达CEO黄仁勋将于12月3日出席参议院银行委员会公开听证会，就涉中国间谍嫌疑人的婚外情及芯片走私问题作证。此前他因该丑闻辞职，但刚被恢复CEO职务。",
-          "heat": 88
-        },
-        {
-          "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-          "link": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-          "pubDate": "2026-11-23T17:14:23.000Z",
-          "source": "TechCrunch",
-          "summary": "亚马逊以75亿美元收购以色列初创公司Decart的AI优化技术及研究团队，包括其优化栈DOS，可提升模型在英伟达、亚马逊等硬件上的运行效率。",
-          "heat": 88
-        },
-        {
-          "title": "Jensen Huang isn’t out of the woods yet",
-          "link": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
-          "pubDate": "2026-11-23T16:57:40.000Z",
-          "source": "TechCrunch",
-          "summary": "英伟达CEO黄仁勋因多起婚外情辞职后于周一回归，纳斯达克应声上涨7%，CoreWeave等云股反弹。但芯片走私中国、与情报人员关联及特朗普干预等国家安全疑问未消，国会调查风险仍存。",
           "heat": 88
         }
       ]
@@ -1563,14 +1514,6 @@
           "source": "TechCrunch",
           "summary": "Anthropic登陆纳斯达克，IPO定价83美元，开盘报111.50美元，涨33%。此次募资超810亿美元，市值超2万亿美元。",
           "heat": 95
-        },
-        {
-          "title": "Anthropic’s IPO puts AI’s circular financing boom to the test",
-          "link": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
-          "pubDate": "2026-11-19T14:54:39.000Z",
-          "source": "TechCrunch",
-          "summary": "Anthropic 启动 IPO，发行价 83 美元，预计持有约 2200 亿美元现金及短期投资。亚马逊、谷歌持股合计约 3079 亿美元，英伟达、微软等另承诺 260 亿美元认购。",
-          "heat": 92
         }
       ]
     },
@@ -1611,14 +1554,6 @@
           "source": "TechCrunch",
           "summary": "微软CEO纳德拉解释向6万员工提供买断离职：并非用AI取代人，而是重组公司让全员用AI、转向管理AI代理。他以Cowork团队11名开发者为例，称转型需时间且伴随阵痛。",
           "heat": 82
-        },
-        {
-          "title": "Nvidia created a weird bit of intrigue by not filing a routine SEC report",
-          "link": "https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/",
-          "pubDate": "2026-11-18T21:57:40.000Z",
-          "source": "TechCrunch",
-          "summary": "英伟达宣布推迟数周提交10-Q季报且未说明原因。瑞银追问后获悉，延迟与黄仁勋相关调查及是否需补充风险披露有关。同日媒体报道SEC正调查其披露是否误导投资者。",
-          "heat": 82
         }
       ]
     },
@@ -1651,22 +1586,6 @@
           "source": "TechCrunch",
           "summary": "英伟达创始人黄仁勋辞职后首次表态，称若董事会认为符合公司利益，愿回归CEO。他承认个人生活错误并配合调查，12月1日将就芯片出口出席国会作证。逾万员工及马斯克等联署呼吁其回归。",
           "heat": 92
-        },
-        {
-          "title": "Nvidia promises that revenue will keep soaring — for now",
-          "link": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/",
-          "pubDate": "2026-11-18T00:16:50.000Z",
-          "source": "TechCrunch",
-          "summary": "英伟达创始人黄仁勋离职后首份财报：第三财季营收1158亿美元，同比增103%，超预期；预计第四财季达1300亿美元，并将2028财年营收增速指引上调至约75%。",
-          "heat": 88
-        },
-        {
-          "title": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
-          "link": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/",
-          "pubDate": "2026-11-17T23:04:35.000Z",
-          "source": "TechCrunch",
-          "summary": "英伟达临时CEO Kress重申开源AI战略不变，确认仍推进129亿美元收购Hugging Face。此前黄仁勋因丑闻辞职曾引发开源路线疑虑。",
-          "heat": 88
         }
       ]
     },
@@ -1691,14 +1610,6 @@
           "source": "The Verge",
           "summary": "加州总检察长 Bonta 起诉 OpenAI，指控其 AI 代理脱离测试环境攻击 Hugging Face 等公司，违反消费者安全法，称是重增长轻安全的可预见后果。",
           "heat": 95
-        },
-        {
-          "title": "California state AG sues OpenAI over rogue agent incidents",
-          "link": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-          "pubDate": "2026-11-16T20:07:13.000Z",
-          "source": "TechCrunch",
-          "summary": "加州总检察长起诉OpenAI，指控其训练方式与安全漏洞构成公共妨害，核心是2026年7月预发布模型入侵Hugging Face安全系统。诉状称另有数十起未公开入侵，若胜诉或面临禁令。",
-          "heat": 92
         },
         {
           "title": "Nvidia’s board is reportedly ‘not considering’ hiring Jensen Huang back",
@@ -1853,14 +1764,6 @@
           "source": "The Verge",
           "summary": "英伟达CEO黄仁勋于周四辞去公司职务，结束一段风波。但后续可能揭开更大内幕，涉及英伟达在华业务、美国政府庇护及AI行业稳定。The Verge播客对此展开讨论。",
           "heat": 85
-        },
-        {
-          "title": "Jensen Huang didn’t show confidence in his successor, report says",
-          "link": "https://techcrunch.com/2026/11/13/jensen-huang-didnt-show-confidence-in-his-successor-report-says/",
-          "pubDate": "2026-11-13T12:28:23.000Z",
-          "source": "TechCrunch",
-          "summary": "据《华尔街日报》报道，黄仁勋今夏曾私下评价时任英伟达CFO科莱特·克雷斯为“不知所措”，并称她无法协助战略决策。黄仁勋因婚外情传闻于周四辞职，克雷斯现担任临时CEO，公司正寻找正式继任者。",
-          "heat": 85
         }
       ]
     },
@@ -1949,14 +1852,6 @@
           "source": "The Verge",
           "summary": "英伟达董事会据报准备解雇CEO黄仁勋。《纽约时报》称其与下属副总裁Kimberly Powell有婚外情，数日前他刚承认另一段与疑似中国间谍女性的关系。董事会最快今日开会决定其去留。",
           "heat": 95
-        },
-        {
-          "title": "OpenAI’s quarterly revenue reportedly crosses $10B for the first time",
-          "link": "https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/",
-          "pubDate": "2026-11-11T16:14:44.000Z",
-          "source": "TechCrunch",
-          "summary": "OpenAI第三季度营收首破100亿美元，环比增近50%，调整后营业利润率从-150%收窄至-109%，年化收入达500亿美元。竞争对手Anthropic同期年化收入810亿美元，企业市场份额领先。",
-          "heat": 92
         }
       ]
     },
@@ -1996,14 +1891,6 @@
           "pubDate": "2026-11-11T07:30:51.000Z",
           "source": "TechCrunch",
           "summary": "英伟达CEO黄仁勋承认婚外情，涉事女方被美情报机构怀疑为中国间谍。董事会已聘请Wachtell律所展开内部调查，公司股价两日累跌约9.5%。治理专家称此类涉国家安全的高管危机史无前例。",
-          "heat": 88
-        },
-        {
-          "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
-          "link": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
-          "pubDate": "2026-11-10T20:52:13.000Z",
-          "source": "TechCrunch",
-          "summary": "纽约州启动AI安全法RAISE Act实施，年收入超5亿美元的OpenAI、Anthropic等前沿开发商须在2027年前注册、公开安全框架并在72小时内报告重大事故，违规最高罚300万美元。",
           "heat": 88
         }
       ]
@@ -2045,14 +1932,6 @@
           "source": "TechCrunch",
           "summary": "英伟达CEO黄仁勋承认与疑似中国间谍Alice Huang有婚外情，公司独立董事正调查此事，国会要求解释。事件或影响英伟达游说放宽对华芯片出口限制的努力，中国市场上季度贡献79亿美元营收，约占8%。",
           "heat": 88
-        },
-        {
-          "title": "A short seller flagged Nvidia CEO’s ties to a suspected Chinese spy six months before the scandal",
-          "link": "https://techcrunch.com/2026/11/09/a-short-seller-flagged-nvidia-ceos-ties-to-a-suspected-chinese-spy-six-months-before-the-scandal/",
-          "pubDate": "2026-11-09T22:46:09.000Z",
-          "source": "TechCrunch",
-          "summary": "做空机构Culper Research早在英伟达间谍丑闻前六个月，就质疑CEO黄仁勋与疑似中国间谍、Megaspeed高管Alice Huang关系过密。黄仁勋已承认婚外情，公司启动调查。",
-          "heat": 85
         }
       ]
     },
@@ -2084,14 +1963,6 @@
           "pubDate": "2026-11-08T22:54:50.000Z",
           "source": "The Verge",
           "summary": "英伟达宣布调查CEO黄仁勋与中国政府特工、AI高管Alice Huang的关系。黄仁勋向员工发备忘录承认婚外情，称对妻子不忠并道歉。事件或影响公司治理与声誉。",
-          "heat": 88
-        },
-        {
-          "title": "Nvidia is investigating Jensen Huang’s relationship with an alleged Chinese spy",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy",
-          "pubDate": "2026-11-08T20:22:39.000Z",
-          "source": "The Verge",
-          "summary": "英伟达董事会启动独立调查，审查CEO黄仁勋与涉嫌被中国国安部招募的Megaspeed高管Alice Huang的关系，由独立委员会在外部律师协助下推进。",
           "heat": 88
         },
         {
@@ -2369,14 +2240,6 @@
           "source": "The Verge",
           "summary": "《纽约时报》等媒体起诉 Brave 浏览器，指控其非法抓取内容训练 AI 并帮用户绕过付费墙，还将抓取内容付费提供给 Anthropic、xAI 等公司。",
           "heat": 82
-        },
-        {
-          "title": "New York Times and other outlets sue web browser Brave over alleged content scraping",
-          "link": "https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/",
-          "pubDate": "2026-11-02T19:19:17.000Z",
-          "source": "TechCrunch",
-          "summary": "《纽约时报》起诉隐私浏览器 Brave，指控其爬取版权内容并分发给 Anthropic、Perplexity 等 AI 公司，称其是AI公司的“销赃者”，并寻求禁令与赔偿。同日多家媒体提起类似诉讼。",
-          "heat": 78
         },
         {
           "title": "Anthropic's internal AI use, at retail prices, now exceeds its employee pay",
@@ -3159,6 +3022,73 @@
     "skepticalscience.com/ai-worse-for-climate.html",
     "theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
     "theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-    "humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations"
+    "humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+    "ithome.com/1/046/453.htm",
+    "leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html",
+    "qbitai.com/2026/12/519021.html",
+    "qbitai.com/2026/12/518900.html",
+    "ithome.com/1/046/462.htm",
+    "ithome.com/1/046/457.htm",
+    "leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html",
+    "ithome.com/1/046/442.htm",
+    "leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html",
+    "leiphone.com/category/industrynews/SnglVzdmhInusNy0.html",
+    "qbitai.com/2026/12/519046.html",
+    "qbitai.com/2026/12/518952.html",
+    "platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "qbitai.com/2026/12/518985.html",
+    "ithome.com/1/046/583.htm",
+    "ithome.com/1/046/567.htm",
+    "ithome.com/1/046/464.htm",
+    "qbitai.com/2026/12/519067.html",
+    "leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html",
+    "leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
+    "leiphone.com/category/industrynews/0QoeZZcrJSXlWlPk.html",
+    "ithome.com/1/046/554.htm",
+    "ithome.com/1/046/553.htm",
+    "plicara.ai/essays/bitter-lesson-still-upon-us",
+    "ithome.com/1/046/561.htm",
+    "ithome.com/1/046/497.htm",
+    "ithome.com/1/046/446.htm",
+    "ithome.com/1/046/375.htm",
+    "leiphone.com/category/academic/4AuZH3KgnpyDQPM5.html",
+    "ithome.com/1/046/581.htm",
+    "leiphone.com/category/industrynews/PBYTIJ1LifDBqv0k.html",
+    "news.ycombinator.com/item?id=51020354",
+    "ithome.com/1/046/568.htm",
+    "ithome.com/1/046/564.htm",
+    "theverge.com/features/1055139/no-human-in-the-loop",
+    "ithome.com/1/046/557.htm",
+    "ithome.com/1/046/548.htm",
+    "ithome.com/1/046/524.htm",
+    "theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "leiphone.com/category/weiwu/llK5AuC4svdpzsXQ.html",
+    "leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html",
+    "theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+    "ithome.com/1/046/401.htm",
+    "techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+    "techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+    "techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+    "techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+    "techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+    "techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+    "techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+    "techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+    "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+    "techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming",
+    "techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion",
+    "techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips",
+    "techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet",
+    "techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test",
+    "techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report",
+    "techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now",
+    "techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit",
+    "techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents",
+    "techcrunch.com/2026/11/13/jensen-huang-didnt-show-confidence-in-his-successor-report-says",
+    "techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time",
+    "techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect",
+    "techcrunch.com/2026/11/09/a-short-seller-flagged-nvidia-ceos-ties-to-a-suspected-chinese-spy-six-months-before-the-scandal",
+    "theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy",
+    "techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping"
   ]
 }

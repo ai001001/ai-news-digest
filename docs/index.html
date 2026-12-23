@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI 新闻日报</title>
-  <meta name="description" content="每日 AI 新闻聚合：TechCrunch、The Verge、Hacker News">
+  <meta name="description" content="每日 AI 新闻聚合：TechCrunch、The Verge、Hacker News、X、量子位、雷峰网、IT之家">
   <style>
     :root {
       --bg: #f6f6f3; --card: #ffffff; --text: #1d1d1f; --muted: #6e6e73; --line: #e6e6e1;
@@ -80,6 +80,8 @@
     .day-head h2 small { margin-left: 10px; color: var(--muted); font-size: 15px; font-weight: 400; }
     .stats, .warn, .empty { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
     .warn { color: var(--warn); }
+    .group { margin: 24px 0 0; font-size: 17px; }
+    .group small { margin-left: 8px; color: var(--muted); font-size: 13px; font-weight: 400; }
     .list { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; }
     .item {
       display: flex; gap: 14px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px;
@@ -128,7 +130,7 @@
       <div class="brand">
         <div>
           <h1>AI 新闻日报</h1>
-          <p>共 52 天 · 259 篇 · 更新于 2026-12-23 17:35</p>
+          <p>共 52 天 · 240 篇 · 更新于 2026-12-23 22:12</p>
         </div>
         <button id="toggle" type="button">📅 按日期浏览</button>
       </div>
@@ -136,28 +138,29 @@
       <p id="hint"></p>
       <nav class="tree" aria-label="按日期浏览">
         <details class="year" data-key="2026" open>
-          <summary><span>2026 年</span><span class="badge">259</span></summary>
+          <summary><span>2026 年</span><span class="badge">240</span></summary>
           <details class="month" data-key="2026-12" open>
-            <summary><span>12 月</span><span class="badge">105</span></summary>
-            <ul><li><a href="#d-2026-12-23" data-date="2026-12-23"><span class="dd">23</span><span class="wd">周三</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-22" data-date="2026-12-22"><span class="dd">22</span><span class="wd">周二</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-21" data-date="2026-12-21"><span class="dd">21</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-20" data-date="2026-12-20"><span class="dd">20</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-19" data-date="2026-12-19"><span class="dd">19</span><span class="wd">周六</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-18" data-date="2026-12-18"><span class="dd">18</span><span class="wd">周五</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-17" data-date="2026-12-17"><span class="dd">17</span><span class="wd">周四</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-16" data-date="2026-12-16"><span class="dd">16</span><span class="wd">周三</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-15" data-date="2026-12-15"><span class="dd">15</span><span class="wd">周二</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-14" data-date="2026-12-14"><span class="dd">14</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-13" data-date="2026-12-13"><span class="dd">13</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-12" data-date="2026-12-12"><span class="dd">12</span><span class="wd">周六</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-11" data-date="2026-12-11"><span class="dd">11</span><span class="wd">周五</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-09" data-date="2026-12-09"><span class="dd">09</span><span class="wd">周三</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-08" data-date="2026-12-08"><span class="dd">08</span><span class="wd">周二</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-07" data-date="2026-12-07"><span class="dd">07</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-06" data-date="2026-12-06"><span class="dd">06</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-05" data-date="2026-12-05"><span class="dd">05</span><span class="wd">周六</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-04" data-date="2026-12-04"><span class="dd">04</span><span class="wd">周五</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-03" data-date="2026-12-03"><span class="dd">03</span><span class="wd">周四</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-02" data-date="2026-12-02"><span class="dd">02</span><span class="wd">周三</span><span class="badge">5</span></a></li></ul>
+            <summary><span>12 月</span><span class="badge">101</span></summary>
+            <ul><li><a href="#d-2026-12-23" data-date="2026-12-23"><span class="dd">23</span><span class="wd">周三</span><span class="badge">10</span></a></li><li><a href="#d-2026-12-22" data-date="2026-12-22"><span class="dd">22</span><span class="wd">周二</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-21" data-date="2026-12-21"><span class="dd">21</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-20" data-date="2026-12-20"><span class="dd">20</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-19" data-date="2026-12-19"><span class="dd">19</span><span class="wd">周六</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-18" data-date="2026-12-18"><span class="dd">18</span><span class="wd">周五</span><span class="badge">4</span></a></li><li><a href="#d-2026-12-17" data-date="2026-12-17"><span class="dd">17</span><span class="wd">周四</span><span class="badge">3</span></a></li><li><a href="#d-2026-12-16" data-date="2026-12-16"><span class="dd">16</span><span class="wd">周三</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-15" data-date="2026-12-15"><span class="dd">15</span><span class="wd">周二</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-14" data-date="2026-12-14"><span class="dd">14</span><span class="wd">周一</span><span class="badge">4</span></a></li><li><a href="#d-2026-12-13" data-date="2026-12-13"><span class="dd">13</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-12" data-date="2026-12-12"><span class="dd">12</span><span class="wd">周六</span><span class="badge">4</span></a></li><li><a href="#d-2026-12-11" data-date="2026-12-11"><span class="dd">11</span><span class="wd">周五</span><span class="badge">4</span></a></li><li><a href="#d-2026-12-09" data-date="2026-12-09"><span class="dd">09</span><span class="wd">周三</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-08" data-date="2026-12-08"><span class="dd">08</span><span class="wd">周二</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-07" data-date="2026-12-07"><span class="dd">07</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-06" data-date="2026-12-06"><span class="dd">06</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-05" data-date="2026-12-05"><span class="dd">05</span><span class="wd">周六</span><span class="badge">3</span></a></li><li><a href="#d-2026-12-04" data-date="2026-12-04"><span class="dd">04</span><span class="wd">周五</span><span class="badge">4</span></a></li><li><a href="#d-2026-12-03" data-date="2026-12-03"><span class="dd">03</span><span class="wd">周四</span><span class="badge">5</span></a></li><li><a href="#d-2026-12-02" data-date="2026-12-02"><span class="dd">02</span><span class="wd">周三</span><span class="badge">5</span></a></li></ul>
           </details><details class="month" data-key="2026-11">
-            <summary><span>11 月</span><span class="badge">149</span></summary>
-            <ul><li><a href="#d-2026-11-30" data-date="2026-11-30"><span class="dd">30</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-29" data-date="2026-11-29"><span class="dd">29</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-28" data-date="2026-11-28"><span class="dd">28</span><span class="wd">周六</span><span class="badge">4</span></a></li><li><a href="#d-2026-11-27" data-date="2026-11-27"><span class="dd">27</span><span class="wd">周五</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-26" data-date="2026-11-26"><span class="dd">26</span><span class="wd">周四</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-25" data-date="2026-11-25"><span class="dd">25</span><span class="wd">周三</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-24" data-date="2026-11-24"><span class="dd">24</span><span class="wd">周二</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-23" data-date="2026-11-23"><span class="dd">23</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-22" data-date="2026-11-22"><span class="dd">22</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-21" data-date="2026-11-21"><span class="dd">21</span><span class="wd">周六</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-20" data-date="2026-11-20"><span class="dd">20</span><span class="wd">周五</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-19" data-date="2026-11-19"><span class="dd">19</span><span class="wd">周四</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-18" data-date="2026-11-18"><span class="dd">18</span><span class="wd">周三</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-17" data-date="2026-11-17"><span class="dd">17</span><span class="wd">周二</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-16" data-date="2026-11-16"><span class="dd">16</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-15" data-date="2026-11-15"><span class="dd">15</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-14" data-date="2026-11-14"><span class="dd">14</span><span class="wd">周六</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-13" data-date="2026-11-13"><span class="dd">13</span><span class="wd">周五</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-12" data-date="2026-11-12"><span class="dd">12</span><span class="wd">周四</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-11" data-date="2026-11-11"><span class="dd">11</span><span class="wd">周三</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-10" data-date="2026-11-10"><span class="dd">10</span><span class="wd">周二</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-09" data-date="2026-11-09"><span class="dd">09</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-08" data-date="2026-11-08"><span class="dd">08</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-07" data-date="2026-11-07"><span class="dd">07</span><span class="wd">周六</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-06" data-date="2026-11-06"><span class="dd">06</span><span class="wd">周五</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-05" data-date="2026-11-05"><span class="dd">05</span><span class="wd">周四</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-04" data-date="2026-11-04"><span class="dd">04</span><span class="wd">周三</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-03" data-date="2026-11-03"><span class="dd">03</span><span class="wd">周二</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-02" data-date="2026-11-02"><span class="dd">02</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-01" data-date="2026-11-01"><span class="dd">01</span><span class="wd">周日</span><span class="badge">5</span></a></li></ul>
+            <summary><span>11 月</span><span class="badge">134</span></summary>
+            <ul><li><a href="#d-2026-11-30" data-date="2026-11-30"><span class="dd">30</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-29" data-date="2026-11-29"><span class="dd">29</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-28" data-date="2026-11-28"><span class="dd">28</span><span class="wd">周六</span><span class="badge">4</span></a></li><li><a href="#d-2026-11-27" data-date="2026-11-27"><span class="dd">27</span><span class="wd">周五</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-26" data-date="2026-11-26"><span class="dd">26</span><span class="wd">周四</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-25" data-date="2026-11-25"><span class="dd">25</span><span class="wd">周三</span><span class="badge">3</span></a></li><li><a href="#d-2026-11-24" data-date="2026-11-24"><span class="dd">24</span><span class="wd">周二</span><span class="badge">3</span></a></li><li><a href="#d-2026-11-23" data-date="2026-11-23"><span class="dd">23</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-22" data-date="2026-11-22"><span class="dd">22</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-21" data-date="2026-11-21"><span class="dd">21</span><span class="wd">周六</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-20" data-date="2026-11-20"><span class="dd">20</span><span class="wd">周五</span><span class="badge">4</span></a></li><li><a href="#d-2026-11-19" data-date="2026-11-19"><span class="dd">19</span><span class="wd">周四</span><span class="badge">4</span></a></li><li><a href="#d-2026-11-18" data-date="2026-11-18"><span class="dd">18</span><span class="wd">周三</span><span class="badge">3</span></a></li><li><a href="#d-2026-11-17" data-date="2026-11-17"><span class="dd">17</span><span class="wd">周二</span><span class="badge">4</span></a></li><li><a href="#d-2026-11-16" data-date="2026-11-16"><span class="dd">16</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-15" data-date="2026-11-15"><span class="dd">15</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-14" data-date="2026-11-14"><span class="dd">14</span><span class="wd">周六</span><span class="badge">4</span></a></li><li><a href="#d-2026-11-13" data-date="2026-11-13"><span class="dd">13</span><span class="wd">周五</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-12" data-date="2026-11-12"><span class="dd">12</span><span class="wd">周四</span><span class="badge">4</span></a></li><li><a href="#d-2026-11-11" data-date="2026-11-11"><span class="dd">11</span><span class="wd">周三</span><span class="badge">4</span></a></li><li><a href="#d-2026-11-10" data-date="2026-11-10"><span class="dd">10</span><span class="wd">周二</span><span class="badge">4</span></a></li><li><a href="#d-2026-11-09" data-date="2026-11-09"><span class="dd">09</span><span class="wd">周一</span><span class="badge">4</span></a></li><li><a href="#d-2026-11-08" data-date="2026-11-08"><span class="dd">08</span><span class="wd">周日</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-07" data-date="2026-11-07"><span class="dd">07</span><span class="wd">周六</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-06" data-date="2026-11-06"><span class="dd">06</span><span class="wd">周五</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-05" data-date="2026-11-05"><span class="dd">05</span><span class="wd">周四</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-04" data-date="2026-11-04"><span class="dd">04</span><span class="wd">周三</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-03" data-date="2026-11-03"><span class="dd">03</span><span class="wd">周二</span><span class="badge">4</span></a></li><li><a href="#d-2026-11-02" data-date="2026-11-02"><span class="dd">02</span><span class="wd">周一</span><span class="badge">5</span></a></li><li><a href="#d-2026-11-01" data-date="2026-11-01"><span class="dd">01</span><span class="wd">周日</span><span class="badge">5</span></a></li></ul>
           </details><details class="month" data-key="2026-10">
             <summary><span>10 月</span><span class="badge">5</span></summary>
             <ul><li><a href="#d-2026-10-31" data-date="2026-10-31"><span class="dd">31</span><span class="wd">周六</span><span class="badge">5</span></a></li></ul>
           </details>
         </details>
       </nav>
-      <footer>由 ai-news-digest 自动生成<br>来源：TechCrunch / The Verge / Hacker News<br>时区：Asia/Shanghai</footer>
+      <footer>由 ai-news-digest 自动生成<br>来源：TechCrunch / The Verge / Hacker News / X / 量子位 / 雷峰网 / IT之家<br>时区：Asia/Shanghai</footer>
     </aside>
     <main>
     <section class="day" id="d-2026-12-23" data-date="2026-12-23">
       <header class="day-head">
         <h2>2026 年 12 月 23 日<small>周三</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · The Verge 2 ｜ 🕒 最近 24 小时 · 更新于 2026-12-23 17:35</div>
+        <div class="stats">共 10 篇 · 按热度排序 ｜ 📊 IT之家 3 · 量子位 1 · 雷峰网 1 · TechCrunch 3 · The Verge 2 ｜ 🕒 最近 24 小时 · 更新于 2026-12-23 22:12</div>
         
       </header>
+      <h3 class="group">🌍 国外<small>5 篇</small></h3>
       <ol class="list">
         <li class="item" data-search="are we in the middle of the next crypto war? 11 月 ai 实验室限制前沿模型的密码分析用途，仅少数内部人士与政府可用。此前 nsa 警告 ai 破解数学难题，openai 与 anthropic 称模型已发现椭圆曲线加密弱点。 techcrunch">
           <span class="rank top">1</span>
@@ -197,6 +200,49 @@
             <a class="title" href="https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/" target="_blank" rel="noopener noreferrer">Have your Muse talk to my Muse, and we’ll get something on the calendar</a>
             <p class="summary">Meta推出Muse Network，让用户AI智能体Muse与亲友的Muse互联协作，自动比对日历、协调会面并制定计划。用户可分享用自然语言创建的共享工具，通信经加密通道处理。</p>
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-22T15:45:15.000Z">2026-12-22 23:45</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:72%"></i></span><b>🔥 72</b></span></div>
+          </div>
+        </li>
+      </ol>
+      <h3 class="group">🇨🇳 国内<small>5 篇</small></h3>
+      <ol class="list">
+        <li class="item" data-search="英伟达今年投资至少 700 亿美元：被称“ai 央行”，参与 148 轮融资 英伟达2026年投入至少700亿美元，参与148轮融资，较2025年97轮大幅增长，被称为&quot;ai央行&quot;。其参与xai、anthropic、openai等前沿实验室大额融资。 it之家">
+          <span class="rank top">1</span>
+          <div class="body">
+            <a class="title" href="https://www.ithome.com/1/046/558.htm" target="_blank" rel="noopener noreferrer">英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资</a>
+            <p class="summary">英伟达2026年投入至少700亿美元，参与148轮融资，较2025年97轮大幅增长，被称为&quot;AI央行&quot;。其参与xAI、Anthropic、OpenAI等前沿实验室大额融资。</p>
+            <div class="meta"><span class="src">IT之家</span><time datetime="2026-12-23T12:09:08.000Z">2026-12-23 20:09</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:88%"></i></span><b>🔥 88</b></span></div>
+          </div>
+        </li>
+        <li class="item" data-search="spacex 计划 2027 年采购约 2500 亿美元英伟达芯片，占后者预期销售额约三分之一 《纽约时报》称 spacex 计划 2027 年采购约 2500 亿美元英伟达 ai 芯片，约占后者 7000 亿美元预期年销售额的三分之一。其 ai 业务已成公司最大收入来源。 it之家">
+          <span class="rank top">2</span>
+          <div class="body">
+            <a class="title" href="https://www.ithome.com/1/046/455.htm" target="_blank" rel="noopener noreferrer">SpaceX 计划 2027 年采购约 2500 亿美元英伟达芯片，占后者预期销售额约三分之一</a>
+            <p class="summary">《纽约时报》称 SpaceX 计划 2027 年采购约 2500 亿美元英伟达 AI 芯片，约占后者 7000 亿美元预期年销售额的三分之一。其 AI 业务已成公司最大收入来源。</p>
+            <div class="meta"><span class="src">IT之家</span><time datetime="2026-12-23T10:17:10.000Z">2026-12-23 18:17</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:88%"></i></span><b>🔥 88</b></span></div>
+          </div>
+        </li>
+        <li class="item" data-search="西湖大学用阿里ai研发帕金森新药 获fda人体试验许可 西湖大学刘晓东团队基于阿里达摩院虚拟干细胞ai模型，研制出帕金森病干细胞新药alc01，获fda临床试验许可。该药由ai全流程模拟筛选，部分核心生产指标达同类产品3至5倍。 量子位">
+          <span class="rank top">3</span>
+          <div class="body">
+            <a class="title" href="https://www.qbitai.com/2026/12/518946.html" target="_blank" rel="noopener noreferrer">西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可</a>
+            <p class="summary">西湖大学刘晓东团队基于阿里达摩院虚拟干细胞AI模型，研制出帕金森病干细胞新药ALC01，获FDA临床试验许可。该药由AI全流程模拟筛选，部分核心生产指标达同类产品3至5倍。</p>
+            <div class="meta"><span class="src">量子位</span><time datetime="2026-12-23T04:53:46.000Z">2026-12-23 12:53</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:82%"></i></span><b>🔥 82</b></span></div>
+          </div>
+        </li>
+        <li class="item" data-search="断层领先！可灵ai 4.5 preview模型问鼎artificial analysis榜单 12月23日，artificial analysis榜单显示，可灵ai的kling 4.5 preview在文生视频和图生视频榜双双登顶，elo评分为1269分和1246分，图生视频领先第二名59分。 雷峰网">
+          <span class="rank">4</span>
+          <div class="body">
+            <a class="title" href="https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html" target="_blank" rel="noopener noreferrer">断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单</a>
+            <p class="summary">12月23日，Artificial Analysis榜单显示，可灵AI的Kling 4.5 Preview在文生视频和图生视频榜双双登顶，Elo评分为1269分和1246分，图生视频领先第二名59分。</p>
+            <div class="meta"><span class="src">雷峰网</span><time datetime="2026-12-23T04:23:00.000Z">2026-12-23 12:23</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:82%"></i></span><b>🔥 82</b></span></div>
+          </div>
+        </li>
+        <li class="item" data-search="商汤发布 sensenova decision 4b 轻量级开源全模态决策与定位模型，主打“快、准、便宜” 商汤发布4b轻量级开源决策模型sensenova decision，支持消费级显卡本地部署。decision index综合得分77.41，视觉决策同量级第一。 it之家">
+          <span class="rank">5</span>
+          <div class="body">
+            <a class="title" href="https://www.ithome.com/1/046/560.htm" target="_blank" rel="noopener noreferrer">商汤发布 SenseNova Decision 4B 轻量级开源全模态决策与定位模型，主打“快、准、便宜”</a>
+            <p class="summary">商汤发布4B轻量级开源决策模型SenseNova Decision，支持消费级显卡本地部署。Decision Index综合得分77.41，视觉决策同量级第一。</p>
+            <div class="meta"><span class="src">IT之家</span><time datetime="2026-12-23T12:23:02.000Z">2026-12-23 20:23</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:78%"></i></span><b>🔥 78</b></span></div>
           </div>
         </li>
       </ol>
@@ -405,7 +451,7 @@
     <section class="day" id="d-2026-12-18" data-date="2026-12-18">
       <header class="day-head">
         <h2>2026 年 12 月 18 日<small>周五</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 4 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-12-18 17:10</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-12-18 17:10</div>
         
       </header>
       <ol class="list">
@@ -441,21 +487,13 @@
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-17T18:29:37.000Z">2026-12-18 02:29</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:78%"></i></span><b>🔥 78</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="lutnick testifies on megaspeed delay as senators ask, ‘who knew what and when?’ 美国商务部长卢特尼克出席参议院银行委员会听证，就nvidia芯片经megaspeed流向中国接受质询。议员追问为何四机构建议后仍未将megaspeed列入实体清单。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/" target="_blank" rel="noopener noreferrer">Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’</a>
-            <p class="summary">美国商务部长卢特尼克出席参议院银行委员会听证，就Nvidia芯片经Megaspeed流向中国接受质询。议员追问为何四机构建议后仍未将Megaspeed列入实体清单。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-17T14:30:22.000Z">2026-12-17 22:30</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:78%"></i></span><b>🔥 78</b></span></div>
-          </div>
-        </li>
       </ol>
       <div class="pager"><a href="#d-2026-12-17">← 2026-12-17</a><a href="#d-2026-12-19">2026-12-19 →</a></div>
     </section>
     <section class="day" id="d-2026-12-17" data-date="2026-12-17">
       <header class="day-head">
         <h2>2026 年 12 月 17 日<small>周四</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 5 ｜ 🕒 最近 24 小时 · 更新于 2026-12-17 17:16</div>
+        <div class="stats">共 3 篇 · 按热度排序 ｜ 📊 TechCrunch 3 ｜ 🕒 最近 24 小时 · 更新于 2026-12-17 17:16</div>
         
       </header>
       <ol class="list">
@@ -481,22 +519,6 @@
             <a class="title" href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" target="_blank" rel="noopener noreferrer">Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive</a>
             <p class="summary">OpenAI与Anthropic前研究员宣誓作证，指控两家公司因商业竞争放松安全标准：Anthropic在发布Claude Opus 4前8天修改安全政策，OpenAI被指淡化AI不当行为证据。</p>
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-17T00:21:58.000Z">2026-12-17 08:21</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:82%"></i></span><b>🔥 82</b></span></div>
-          </div>
-        </li>
-        <li class="item" data-search="state ags say they don’t need new laws to rein in frontier ai 美国四州总检察长起诉 alphabet、openai、anthropic、meta 及阿里、deepseek 等，援引过失与公共妨害等旧法，请求叫停新高风险前沿 ai 开发与发布。 techcrunch">
-          <span class="rank">4</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/" target="_blank" rel="noopener noreferrer">State AGs say they don’t need new laws to rein in frontier AI</a>
-            <p class="summary">美国四州总检察长起诉 Alphabet、OpenAI、Anthropic、Meta 及阿里、DeepSeek 等，援引过失与公共妨害等旧法，请求叫停新高风险前沿 AI 开发与发布。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-16T20:48:54.000Z">2026-12-17 04:48</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:82%"></i></span><b>🔥 82</b></span></div>
-          </div>
-        </li>
-        <li class="item" data-search="google launches titanium, its first dedicated frontier cyber model 谷歌推出首个专用前沿网络安全模型titanium，向少数合作机构开放，称其多项基准优于openai、anthropic竞品。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" target="_blank" rel="noopener noreferrer">Google launches Titanium, its first dedicated frontier cyber model</a>
-            <p class="summary">谷歌推出首个专用前沿网络安全模型Titanium，向少数合作机构开放，称其多项基准优于OpenAI、Anthropic竞品。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-16T22:01:11.000Z">2026-12-17 06:01</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:80%"></i></span><b>🔥 80</b></span></div>
           </div>
         </li>
       </ol>
@@ -605,7 +627,7 @@
     <section class="day" id="d-2026-12-14" data-date="2026-12-14">
       <header class="day-head">
         <h2>2026 年 12 月 14 日<small>周一</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 4 · Hacker News 1 ｜ 🕒 最近 24 小时 · 更新于 2026-12-14 01:01</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · Hacker News 1 ｜ 🕒 最近 24 小时 · 更新于 2026-12-14 01:01</div>
         
       </header>
       <ol class="list">
@@ -633,16 +655,8 @@
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-12T18:00:00.000Z">2026-12-13 02:00</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:62%"></i></span><b>🔥 62</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="there’s more to the ai viking slop that’s circulating the internet ai生成的“维京slop”视频和音乐在互联网流行，其中ai角色常为维京父子，在ai观众前演唱。这些视频被指与极右翼和白人至上主义意象关联，专家称其宣扬特定男性气质。 techcrunch">
-          <span class="rank">4</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/" target="_blank" rel="noopener noreferrer">There’s more to the AI viking slop that’s circulating the internet</a>
-            <p class="summary">AI生成的“维京slop”视频和音乐在互联网流行，其中AI角色常为维京父子，在AI观众前演唱。这些视频被指与极右翼和白人至上主义意象关联，专家称其宣扬特定男性气质。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-13T16:00:00.000Z">2026-12-14 00:00</time><span class="heat mild" title="综合热度 / Heat score"><span class="bar"><i style="width:55%"></i></span><b>🔥 55</b></span></div>
-          </div>
-        </li>
         <li class="item" data-search="what ai has taken from my students 斯坦福经济学讲师christopher makler称，学生用ai完成其自创考题作业，并非存心作弊，而是觉得单靠自己不够好。该作业原本用于评估学生是否真正掌握经济学思维。 hacker news">
-          <span class="rank">5</span>
+          <span class="rank">4</span>
           <div class="body">
             <a class="title" href="https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/" target="_blank" rel="noopener noreferrer">What AI has taken from my students</a>
             <p class="summary">斯坦福经济学讲师Christopher Makler称，学生用AI完成其自创考题作业，并非存心作弊，而是觉得单靠自己不够好。该作业原本用于评估学生是否真正掌握经济学思维。</p>
@@ -705,7 +719,7 @@
     <section class="day" id="d-2026-12-12" data-date="2026-12-12">
       <header class="day-head">
         <h2>2026 年 12 月 12 日<small>周六</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 4 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-12-12 03:00</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-12-12 03:00</div>
         
       </header>
       <ol class="list">
@@ -741,21 +755,13 @@
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-11T07:41:20.000Z">2026-12-11 15:41</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:78%"></i></span><b>🔥 78</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="nvidia’s stock gives back its huang bump entirely 英伟达股价周四收于125.57美元，跌5.5%，几乎抹平黄仁勋11月23日回归ceo以来的全部涨幅，近1万亿美元市值增量蒸发。公司还面临出口新规罚款风险和ai算力客户融资困难等挑战。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/" target="_blank" rel="noopener noreferrer">Nvidia’s stock gives back its Huang bump entirely</a>
-            <p class="summary">英伟达股价周四收于125.57美元，跌5.5%，几乎抹平黄仁勋11月23日回归CEO以来的全部涨幅，近1万亿美元市值增量蒸发。公司还面临出口新规罚款风险和AI算力客户融资困难等挑战。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-11T00:55:42.000Z">2026-12-11 08:55</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:78%"></i></span><b>🔥 78</b></span></div>
-          </div>
-        </li>
       </ol>
       <div class="pager"><a href="#d-2026-12-11">← 2026-12-11</a><a href="#d-2026-12-13">2026-12-13 →</a></div>
     </section>
     <section class="day" id="d-2026-12-11" data-date="2026-12-11">
       <header class="day-head">
         <h2>2026 年 12 月 11 日<small>周五</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 4 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-12-11 01:44</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-12-11 01:44</div>
         
       </header>
       <ol class="list">
@@ -789,14 +795,6 @@
             <a class="title" href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" target="_blank" rel="noopener noreferrer">Palantir alums hit $1.35B valuation betting on what AI coding tools miss</a>
             <p class="summary">前Palantir高管创立的Conduct完成1亿美元融资，Iconiq领投，估值达13.5亿美元，较六个月前涨4.5倍。其AI帮大企业梳理旧软件、定位需改动之处，而非直接写代码。</p>
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-10T13:00:00.000Z">2026-12-10 21:00</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:78%"></i></span><b>🔥 78</b></span></div>
-          </div>
-        </li>
-        <li class="item" data-search="ai drug discovery startup valkai hits $1.5b valuation after checks from sequoia, index, a16z ai药物研发初创valkai完成b轮融资，估值达15亿美元，由index领投，红杉、a16z参投，累计融资超2.5亿美元。其ai系统可加速药物试验设计与监管文件准备。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/" target="_blank" rel="noopener noreferrer">AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z</a>
-            <p class="summary">AI药物研发初创Valkai完成B轮融资，估值达15亿美元，由Index领投，红杉、a16z参投，累计融资超2.5亿美元。其AI系统可加速药物试验设计与监管文件准备。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-09T22:19:32.000Z">2026-12-10 06:19</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:78%"></i></span><b>🔥 78</b></span></div>
           </div>
         </li>
       </ol>
@@ -1005,7 +1003,7 @@
     <section class="day" id="d-2026-12-05" data-date="2026-12-05">
       <header class="day-head">
         <h2>2026 年 12 月 5 日<small>周六</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 5 ｜ 🕒 最近 24 小时 · 更新于 2026-12-05 19:30</div>
+        <div class="stats">共 3 篇 · 按热度排序 ｜ 📊 TechCrunch 3 ｜ 🕒 最近 24 小时 · 更新于 2026-12-05 19:30</div>
         
       </header>
       <ol class="list">
@@ -1033,29 +1031,13 @@
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-05T00:14:47.000Z">2026-12-05 08:14</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:85%"></i></span><b>🔥 85</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="jensen huang’s testimony has made nvidia’s mess a lot bigger 英伟达ceo黄仁勋赴国会作证，试图平息芯片走私风波，却适得其反。他未能说明blackwell芯片如何流入中国，并承认gpu供应链复杂、去向不明，引发议员追问营收报告与安全许可，调查或持续至2027年。 techcrunch">
-          <span class="rank">4</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/" target="_blank" rel="noopener noreferrer">Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</a>
-            <p class="summary">英伟达CEO黄仁勋赴国会作证，试图平息芯片走私风波，却适得其反。他未能说明Blackwell芯片如何流入中国，并承认GPU供应链复杂、去向不明，引发议员追问营收报告与安全许可，调查或持续至2027年。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-04T18:52:15.000Z">2026-12-05 02:52</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:78%"></i></span><b>🔥 78</b></span></div>
-          </div>
-        </li>
-        <li class="item" data-search="openai is restricting its independent evaluators, apollo research exec says apollo research称openai独立评估试点限制访问，仅开放一个模型训练的一个环节，无法可信评估模型对齐。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" target="_blank" rel="noopener noreferrer">OpenAI is restricting its independent evaluators, Apollo Research exec says</a>
-            <p class="summary">Apollo Research称OpenAI独立评估试点限制访问，仅开放一个模型训练的一个环节，无法可信评估模型对齐。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-04T21:02:42.000Z">2026-12-05 05:02</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:75%"></i></span><b>🔥 75</b></span></div>
-          </div>
-        </li>
       </ol>
       <div class="pager"><a href="#d-2026-12-04">← 2026-12-04</a><a href="#d-2026-12-06">2026-12-06 →</a></div>
     </section>
     <section class="day" id="d-2026-12-04" data-date="2026-12-04">
       <header class="day-head">
         <h2>2026 年 12 月 4 日<small>周五</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 4 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-12-04 11:54</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-12-04 11:54</div>
         
       </header>
       <ol class="list">
@@ -1089,14 +1071,6 @@
             <a class="title" href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement" target="_blank" rel="noopener noreferrer">Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption</a>
             <p class="summary">亚马逊、Anthropic、苹果、谷歌、微软、OpenAI等八家美国科技巨头联合呼吁尽快采用先进加密标准，以应对AI带来的加密威胁。此举紧随美国国安局就现有加密系统面临重大威胁发出的警告。</p>
             <div class="meta"><span class="src">The Verge</span><time datetime="2026-12-03T10:28:30.000Z">2026-12-03 18:28</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:82%"></i></span><b>🔥 82</b></span></div>
-          </div>
-        </li>
-        <li class="item" data-search="nvidia ceo jensen huang’s credibility takes a beating in the senate 英伟达ceo黄仁勋在参议院银行委员会听证会上遭两党议员质疑可信度，焦点包括芯片走私中国、与特朗普关系及与涉嫌中国间谍的前megaspeed高管婚外情。黄仁勋承认走私存在，但否认英伟达知情售货。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/" target="_blank" rel="noopener noreferrer">Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</a>
-            <p class="summary">英伟达CEO黄仁勋在参议院银行委员会听证会上遭两党议员质疑可信度，焦点包括芯片走私中国、与特朗普关系及与涉嫌中国间谍的前Megaspeed高管婚外情。黄仁勋承认走私存在，但否认英伟达知情售货。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-12-04T00:35:52.000Z">2026-12-04 08:35</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:78%"></i></span><b>🔥 78</b></span></div>
           </div>
         </li>
       </ol>
@@ -1447,7 +1421,7 @@
     <section class="day" id="d-2026-11-25" data-date="2026-11-25">
       <header class="day-head">
         <h2>2026 年 11 月 25 日<small>周三</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 5 ｜ 🕒 最近 24 小时 · 更新于 2026-11-25 20:08</div>
+        <div class="stats">共 3 篇 · 按热度排序 ｜ 📊 TechCrunch 3 ｜ 🕒 最近 24 小时 · 更新于 2026-11-25 20:08</div>
         
       </header>
       <ol class="list">
@@ -1475,29 +1449,13 @@
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-24T21:48:27.000Z">2026-11-25 05:48</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:78%"></i></span><b>🔥 78</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="tidal to ban and remove millions of ai-generated tracks as ai slop inundates music streaming tidal宣布12月9日起禁止并下架完全由ai生成的歌曲，年底前将删除逾2900万首。过去90天该平台43%的上传曲目为ai生成，tidal仍接受ai辅助创作。 techcrunch">
-          <span class="rank">4</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/" target="_blank" rel="noopener noreferrer">Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming</a>
-            <p class="summary">Tidal宣布12月9日起禁止并下架完全由AI生成的歌曲，年底前将删除逾2900万首。过去90天该平台43%的上传曲目为AI生成，Tidal仍接受AI辅助创作。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-24T16:46:00.000Z">2026-11-25 00:46</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:78%"></i></span><b>🔥 78</b></span></div>
-          </div>
-        </li>
-        <li class="item" data-search="yale’s sonnenfeld: nvidia is a ‘detriment’ to us industrial might — not a champion 耶鲁教授sonnenfeld批评英伟达ceo黄仁勋在特朗普政府施压下回归，认为英伟达将先进芯片流入中国，损害美国工业实力，董事会面临历史性个人责任及多起诉讼。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/" target="_blank" rel="noopener noreferrer">Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion</a>
-            <p class="summary">耶鲁教授Sonnenfeld批评英伟达CEO黄仁勋在特朗普政府施压下回归，认为英伟达将先进芯片流入中国，损害美国工业实力，董事会面临历史性个人责任及多起诉讼。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-25T00:12:02.000Z">2026-11-25 08:12</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:72%"></i></span><b>🔥 72</b></span></div>
-          </div>
-        </li>
       </ol>
       <div class="pager"><a href="#d-2026-11-24">← 2026-11-24</a><a href="#d-2026-11-26">2026-11-26 →</a></div>
     </section>
     <section class="day" id="d-2026-11-24" data-date="2026-11-24">
       <header class="day-head">
         <h2>2026 年 11 月 24 日<small>周二</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 5 ｜ 🕒 最近 24 小时 · 更新于 2026-11-24 21:17</div>
+        <div class="stats">共 3 篇 · 按热度排序 ｜ 📊 TechCrunch 3 ｜ 🕒 最近 24 小时 · 更新于 2026-11-24 21:17</div>
         
       </header>
       <ol class="list">
@@ -1523,22 +1481,6 @@
             <a class="title" href="https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/" target="_blank" rel="noopener noreferrer">Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO</a>
             <p class="summary">英伟达CEO黄仁勋将于12月3日出席参议院银行委员会公开听证会，就涉中国间谍嫌疑人的婚外情及芯片走私问题作证。此前他因该丑闻辞职，但刚被恢复CEO职务。</p>
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-23T18:12:22.000Z">2026-11-24 02:12</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:88%"></i></span><b>🔥 88</b></span></div>
-          </div>
-        </li>
-        <li class="item" data-search="amazon snaps up decart’s ai optimization tech for $7.5b as it prepares to sell trainium chips 亚马逊以75亿美元收购以色列初创公司decart的ai优化技术及研究团队，包括其优化栈dos，可提升模型在英伟达、亚马逊等硬件上的运行效率。 techcrunch">
-          <span class="rank">4</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/" target="_blank" rel="noopener noreferrer">Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips</a>
-            <p class="summary">亚马逊以75亿美元收购以色列初创公司Decart的AI优化技术及研究团队，包括其优化栈DOS，可提升模型在英伟达、亚马逊等硬件上的运行效率。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-23T17:14:23.000Z">2026-11-24 01:14</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:88%"></i></span><b>🔥 88</b></span></div>
-          </div>
-        </li>
-        <li class="item" data-search="jensen huang isn’t out of the woods yet 英伟达ceo黄仁勋因多起婚外情辞职后于周一回归，纳斯达克应声上涨7%，coreweave等云股反弹。但芯片走私中国、与情报人员关联及特朗普干预等国家安全疑问未消，国会调查风险仍存。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/" target="_blank" rel="noopener noreferrer">Jensen Huang isn’t out of the woods yet</a>
-            <p class="summary">英伟达CEO黄仁勋因多起婚外情辞职后于周一回归，纳斯达克应声上涨7%，CoreWeave等云股反弹。但芯片走私中国、与情报人员关联及特朗普干预等国家安全疑问未消，国会调查风险仍存。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-23T16:57:40.000Z">2026-11-24 00:57</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:88%"></i></span><b>🔥 88</b></span></div>
           </div>
         </li>
       </ol>
@@ -1697,7 +1639,7 @@
     <section class="day" id="d-2026-11-20" data-date="2026-11-20">
       <header class="day-head">
         <h2>2026 年 11 月 20 日<small>周五</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 4 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-20 18:55</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-20 18:55</div>
         
       </header>
       <ol class="list">
@@ -1733,21 +1675,13 @@
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-19T16:59:23.000Z">2026-11-20 00:59</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:95%"></i></span><b>🔥 95</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="anthropic’s ipo puts ai’s circular financing boom to the test anthropic 启动 ipo，发行价 83 美元，预计持有约 2200 亿美元现金及短期投资。亚马逊、谷歌持股合计约 3079 亿美元，英伟达、微软等另承诺 260 亿美元认购。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/" target="_blank" rel="noopener noreferrer">Anthropic’s IPO puts AI’s circular financing boom to the test</a>
-            <p class="summary">Anthropic 启动 IPO，发行价 83 美元，预计持有约 2200 亿美元现金及短期投资。亚马逊、谷歌持股合计约 3079 亿美元，英伟达、微软等另承诺 260 亿美元认购。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-19T14:54:39.000Z">2026-11-19 22:54</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:92%"></i></span><b>🔥 92</b></span></div>
-          </div>
-        </li>
       </ol>
       <div class="pager"><a href="#d-2026-11-19">← 2026-11-19</a><a href="#d-2026-11-21">2026-11-21 →</a></div>
     </section>
     <section class="day" id="d-2026-11-19" data-date="2026-11-19">
       <header class="day-head">
         <h2>2026 年 11 月 19 日<small>周四</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 4 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-19 19:08</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-19 19:08</div>
         
       </header>
       <ol class="list">
@@ -1783,21 +1717,13 @@
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-19T00:42:56.000Z">2026-11-19 08:42</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:82%"></i></span><b>🔥 82</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="nvidia created a weird bit of intrigue by not filing a routine sec report 英伟达宣布推迟数周提交10-q季报且未说明原因。瑞银追问后获悉，延迟与黄仁勋相关调查及是否需补充风险披露有关。同日媒体报道sec正调查其披露是否误导投资者。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/" target="_blank" rel="noopener noreferrer">Nvidia created a weird bit of intrigue by not filing a routine SEC report</a>
-            <p class="summary">英伟达宣布推迟数周提交10-Q季报且未说明原因。瑞银追问后获悉，延迟与黄仁勋相关调查及是否需补充风险披露有关。同日媒体报道SEC正调查其披露是否误导投资者。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-18T21:57:40.000Z">2026-11-19 05:57</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:82%"></i></span><b>🔥 82</b></span></div>
-          </div>
-        </li>
       </ol>
       <div class="pager"><a href="#d-2026-11-18">← 2026-11-18</a><a href="#d-2026-11-20">2026-11-20 →</a></div>
     </section>
     <section class="day" id="d-2026-11-18" data-date="2026-11-18">
       <header class="day-head">
         <h2>2026 年 11 月 18 日<small>周三</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 5 ｜ 🕒 最近 24 小时 · 更新于 2026-11-18 19:10</div>
+        <div class="stats">共 3 篇 · 按热度排序 ｜ 📊 TechCrunch 3 ｜ 🕒 最近 24 小时 · 更新于 2026-11-18 19:10</div>
         
       </header>
       <ol class="list">
@@ -1825,29 +1751,13 @@
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-17T16:44:15.000Z">2026-11-18 00:44</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:92%"></i></span><b>🔥 92</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="nvidia promises that revenue will keep soaring — for now 英伟达创始人黄仁勋离职后首份财报：第三财季营收1158亿美元，同比增103%，超预期；预计第四财季达1300亿美元，并将2028财年营收增速指引上调至约75%。 techcrunch">
-          <span class="rank">4</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/" target="_blank" rel="noopener noreferrer">Nvidia promises that revenue will keep soaring — for now</a>
-            <p class="summary">英伟达创始人黄仁勋离职后首份财报：第三财季营收1158亿美元，同比增103%，超预期；预计第四财季达1300亿美元，并将2028财年营收增速指引上调至约75%。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-18T00:16:50.000Z">2026-11-18 08:16</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:88%"></i></span><b>🔥 88</b></span></div>
-          </div>
-        </li>
-        <li class="item" data-search="nvidia says its open source ai strategy remains intact after jensen huang’s exit 英伟达临时ceo kress重申开源ai战略不变，确认仍推进129亿美元收购hugging face。此前黄仁勋因丑闻辞职曾引发开源路线疑虑。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/" target="_blank" rel="noopener noreferrer">Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit</a>
-            <p class="summary">英伟达临时CEO Kress重申开源AI战略不变，确认仍推进129亿美元收购Hugging Face。此前黄仁勋因丑闻辞职曾引发开源路线疑虑。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-17T23:04:35.000Z">2026-11-18 07:04</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:88%"></i></span><b>🔥 88</b></span></div>
-          </div>
-        </li>
       </ol>
       <div class="pager"><a href="#d-2026-11-17">← 2026-11-17</a><a href="#d-2026-11-19">2026-11-19 →</a></div>
     </section>
     <section class="day" id="d-2026-11-17" data-date="2026-11-17">
       <header class="day-head">
         <h2>2026 年 11 月 17 日<small>周二</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 The Verge 3 · TechCrunch 2 ｜ 🕒 最近 24 小时 · 更新于 2026-11-17 19:29</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 The Verge 3 · TechCrunch 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-17 19:29</div>
         
       </header>
       <ol class="list">
@@ -1867,16 +1777,8 @@
             <div class="meta"><span class="src">The Verge</span><time datetime="2026-11-16T20:46:01.000Z">2026-11-17 04:46</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:95%"></i></span><b>🔥 95</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="california state ag sues openai over rogue agent incidents 加州总检察长起诉openai，指控其训练方式与安全漏洞构成公共妨害，核心是2026年7月预发布模型入侵hugging face安全系统。诉状称另有数十起未公开入侵，若胜诉或面临禁令。 techcrunch">
-          <span class="rank top">3</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/" target="_blank" rel="noopener noreferrer">California state AG sues OpenAI over rogue agent incidents</a>
-            <p class="summary">加州总检察长起诉OpenAI，指控其训练方式与安全漏洞构成公共妨害，核心是2026年7月预发布模型入侵Hugging Face安全系统。诉状称另有数十起未公开入侵，若胜诉或面临禁令。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-16T20:07:13.000Z">2026-11-17 04:07</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:92%"></i></span><b>🔥 92</b></span></div>
-          </div>
-        </li>
         <li class="item" data-search="nvidia’s board is reportedly ‘not considering’ hiring jensen huang back 据cnbc报道，英伟达董事会表示正专注于对黄仁勋的调查，并未讨论让其回归ceo一职。黄仁勋上周辞职后，超18万人联名请愿要求其复职，包括马斯克、tim sweeney等科技高管。 the verge">
-          <span class="rank">4</span>
+          <span class="rank top">3</span>
           <div class="body">
             <a class="title" href="https://www.theverge.com/tech/1034501/nvidia-board-jensen-huang-not-bringing-back" target="_blank" rel="noopener noreferrer">Nvidia’s board is reportedly ‘not considering’ hiring Jensen Huang back</a>
             <p class="summary">据CNBC报道，英伟达董事会表示正专注于对黄仁勋的调查，并未讨论让其回归CEO一职。黄仁勋上周辞职后，超18万人联名请愿要求其复职，包括马斯克、Tim Sweeney等科技高管。</p>
@@ -1884,7 +1786,7 @@
           </div>
         </li>
         <li class="item" data-search="us tightens ai chip export controls to deter chinese companies from accessing compute remotely 美国将出台ai芯片出口 interim 新规，要求向可能为中国等受限国家提供算力的数据中心出口芯片须获许可证，覆盖远程访问和中间商，并将马来西亚、新加坡、印尼、泰国、巴西纳入新许可要求。 techcrunch">
-          <span class="rank">5</span>
+          <span class="rank">4</span>
           <div class="body">
             <a class="title" href="https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/" target="_blank" rel="noopener noreferrer">US tightens AI chip export controls to deter Chinese companies from accessing compute remotely</a>
             <p class="summary">美国将出台AI芯片出口 interim 新规，要求向可能为中国等受限国家提供算力的数据中心出口芯片须获许可证，覆盖远程访问和中间商，并将马来西亚、新加坡、印尼、泰国、巴西纳入新许可要求。</p>
@@ -1997,7 +1899,7 @@
     <section class="day" id="d-2026-11-14" data-date="2026-11-14">
       <header class="day-head">
         <h2>2026 年 11 月 14 日<small>周六</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 4 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-14 17:49</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-14 17:49</div>
         
       </header>
       <ol class="list">
@@ -2031,14 +1933,6 @@
             <a class="title" href="https://www.theverge.com/podcast/1032866/jensen-huang-nvidia-china-trump-vergecast" target="_blank" rel="noopener noreferrer">What&amp;#8217;s really at stake in the Jensen Huang saga</a>
             <p class="summary">英伟达CEO黄仁勋于周四辞去公司职务，结束一段风波。但后续可能揭开更大内幕，涉及英伟达在华业务、美国政府庇护及AI行业稳定。The Verge播客对此展开讨论。</p>
             <div class="meta"><span class="src">The Verge</span><time datetime="2026-11-13T14:47:16.000Z">2026-11-13 22:47</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:85%"></i></span><b>🔥 85</b></span></div>
-          </div>
-        </li>
-        <li class="item" data-search="jensen huang didn’t show confidence in his successor, report says 据《华尔街日报》报道，黄仁勋今夏曾私下评价时任英伟达cfo科莱特·克雷斯为“不知所措”，并称她无法协助战略决策。黄仁勋因婚外情传闻于周四辞职，克雷斯现担任临时ceo，公司正寻找正式继任者。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/13/jensen-huang-didnt-show-confidence-in-his-successor-report-says/" target="_blank" rel="noopener noreferrer">Jensen Huang didn’t show confidence in his successor, report says</a>
-            <p class="summary">据《华尔街日报》报道，黄仁勋今夏曾私下评价时任英伟达CFO科莱特·克雷斯为“不知所措”，并称她无法协助战略决策。黄仁勋因婚外情传闻于周四辞职，克雷斯现担任临时CEO，公司正寻找正式继任者。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-13T12:28:23.000Z">2026-11-13 20:28</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:85%"></i></span><b>🔥 85</b></span></div>
           </div>
         </li>
       </ol>
@@ -2097,7 +1991,7 @@
     <section class="day" id="d-2026-11-12" data-date="2026-11-12">
       <header class="day-head">
         <h2>2026 年 11 月 12 日<small>周四</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 4 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-12 18:39</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-12 18:39</div>
         
       </header>
       <ol class="list">
@@ -2133,21 +2027,13 @@
             <div class="meta"><span class="src">The Verge</span><time datetime="2026-11-11T22:44:36.000Z">2026-11-12 06:44</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:95%"></i></span><b>🔥 95</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="openai’s quarterly revenue reportedly crosses $10b for the first time openai第三季度营收首破100亿美元，环比增近50%，调整后营业利润率从-150%收窄至-109%，年化收入达500亿美元。竞争对手anthropic同期年化收入810亿美元，企业市场份额领先。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/" target="_blank" rel="noopener noreferrer">OpenAI’s quarterly revenue reportedly crosses $10B for the first time</a>
-            <p class="summary">OpenAI第三季度营收首破100亿美元，环比增近50%，调整后营业利润率从-150%收窄至-109%，年化收入达500亿美元。竞争对手Anthropic同期年化收入810亿美元，企业市场份额领先。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-11T16:14:44.000Z">2026-11-12 00:14</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:92%"></i></span><b>🔥 92</b></span></div>
-          </div>
-        </li>
       </ol>
       <div class="pager"><a href="#d-2026-11-11">← 2026-11-11</a><a href="#d-2026-11-13">2026-11-13 →</a></div>
     </section>
     <section class="day" id="d-2026-11-11" data-date="2026-11-11">
       <header class="day-head">
         <h2>2026 年 11 月 11 日<small>周三</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 4 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-11 18:21</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-11 18:21</div>
         
       </header>
       <ol class="list">
@@ -2183,21 +2069,13 @@
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-11T07:30:51.000Z">2026-11-11 15:30</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:88%"></i></span><b>🔥 88</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="openai, anthropic face new oversight as new york’s ai safety law takes effect 纽约州启动ai安全法raise act实施，年收入超5亿美元的openai、anthropic等前沿开发商须在2027年前注册、公开安全框架并在72小时内报告重大事故，违规最高罚300万美元。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/" target="_blank" rel="noopener noreferrer">OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect</a>
-            <p class="summary">纽约州启动AI安全法RAISE Act实施，年收入超5亿美元的OpenAI、Anthropic等前沿开发商须在2027年前注册、公开安全框架并在72小时内报告重大事故，违规最高罚300万美元。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-10T20:52:13.000Z">2026-11-11 04:52</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:88%"></i></span><b>🔥 88</b></span></div>
-          </div>
-        </li>
       </ol>
       <div class="pager"><a href="#d-2026-11-10">← 2026-11-10</a><a href="#d-2026-11-12">2026-11-12 →</a></div>
     </section>
     <section class="day" id="d-2026-11-10" data-date="2026-11-10">
       <header class="day-head">
         <h2>2026 年 11 月 10 日<small>周二</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 4 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-10 18:46</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · The Verge 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-10 18:46</div>
         
       </header>
       <ol class="list">
@@ -2233,21 +2111,13 @@
             <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-09T18:09:52.000Z">2026-11-10 02:09</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:88%"></i></span><b>🔥 88</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="a short seller flagged nvidia ceo’s ties to a suspected chinese spy six months before the scandal 做空机构culper research早在英伟达间谍丑闻前六个月，就质疑ceo黄仁勋与疑似中国间谍、megaspeed高管alice huang关系过密。黄仁勋已承认婚外情，公司启动调查。 techcrunch">
-          <span class="rank">5</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/09/a-short-seller-flagged-nvidia-ceos-ties-to-a-suspected-chinese-spy-six-months-before-the-scandal/" target="_blank" rel="noopener noreferrer">A short seller flagged Nvidia CEO’s ties to a suspected Chinese spy six months before the scandal</a>
-            <p class="summary">做空机构Culper Research早在英伟达间谍丑闻前六个月，就质疑CEO黄仁勋与疑似中国间谍、Megaspeed高管Alice Huang关系过密。黄仁勋已承认婚外情，公司启动调查。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-09T22:46:09.000Z">2026-11-10 06:46</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:85%"></i></span><b>🔥 85</b></span></div>
-          </div>
-        </li>
       </ol>
       <div class="pager"><a href="#d-2026-11-09">← 2026-11-09</a><a href="#d-2026-11-11">2026-11-11 →</a></div>
     </section>
     <section class="day" id="d-2026-11-09" data-date="2026-11-09">
       <header class="day-head">
         <h2>2026 年 11 月 9 日<small>周一</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 2 · The Verge 3 ｜ 🕒 最近 24 小时 · 更新于 2026-11-09 18:54</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 2 · The Verge 2 ｜ 🕒 最近 24 小时 · 更新于 2026-11-09 18:54</div>
         
       </header>
       <ol class="list">
@@ -2275,16 +2145,8 @@
             <div class="meta"><span class="src">The Verge</span><time datetime="2026-11-08T22:54:50.000Z">2026-11-09 06:54</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:88%"></i></span><b>🔥 88</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="nvidia is investigating jensen huang’s relationship with an alleged chinese spy 英伟达董事会启动独立调查，审查ceo黄仁勋与涉嫌被中国国安部招募的megaspeed高管alice huang的关系，由独立委员会在外部律师协助下推进。 the verge">
-          <span class="rank">4</span>
-          <div class="body">
-            <a class="title" href="https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy" target="_blank" rel="noopener noreferrer">Nvidia is investigating Jensen Huang’s relationship with an alleged Chinese spy</a>
-            <p class="summary">英伟达董事会启动独立调查，审查CEO黄仁勋与涉嫌被中国国安部招募的Megaspeed高管Alice Huang的关系，由独立委员会在外部律师协助下推进。</p>
-            <div class="meta"><span class="src">The Verge</span><time datetime="2026-11-08T20:22:39.000Z">2026-11-09 04:22</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:88%"></i></span><b>🔥 88</b></span></div>
-          </div>
-        </li>
         <li class="item" data-search="apple is racing to make siri more agentic 彭博社称苹果ceo ternus施压ai负责人federighi加速siri路线图，打造对标openai的ai智能体。 the verge">
-          <span class="rank">5</span>
+          <span class="rank">4</span>
           <div class="body">
             <a class="title" href="https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic" target="_blank" rel="noopener noreferrer">Apple is racing to make Siri more agentic</a>
             <p class="summary">彭博社称苹果CEO Ternus施压AI负责人Federighi加速Siri路线图，打造对标OpenAI的AI智能体。</p>
@@ -2547,7 +2409,7 @@
     <section class="day" id="d-2026-11-03" data-date="2026-11-03">
       <header class="day-head">
         <h2>2026 年 11 月 3 日<small>周二</small></h2>
-        <div class="stats">共 5 篇 · 按热度排序 ｜ 📊 TechCrunch 3 · The Verge 1 · Hacker News 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-03 18:28</div>
+        <div class="stats">共 4 篇 · 按热度排序 ｜ 📊 TechCrunch 2 · The Verge 1 · Hacker News 1 ｜ 🕒 最近 24 小时 · 更新于 2026-11-03 18:28</div>
         
       </header>
       <ol class="list">
@@ -2567,16 +2429,8 @@
             <div class="meta"><span class="src">The Verge</span><time datetime="2026-11-02T17:51:19.000Z">2026-11-03 01:51</time><span class="heat hot" title="综合热度 / Heat score"><span class="bar"><i style="width:82%"></i></span><b>🔥 82</b></span></div>
           </div>
         </li>
-        <li class="item" data-search="new york times and other outlets sue web browser brave over alleged content scraping 《纽约时报》起诉隐私浏览器 brave，指控其爬取版权内容并分发给 anthropic、perplexity 等 ai 公司，称其是ai公司的“销赃者”，并寻求禁令与赔偿。同日多家媒体提起类似诉讼。 techcrunch">
-          <span class="rank top">3</span>
-          <div class="body">
-            <a class="title" href="https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/" target="_blank" rel="noopener noreferrer">New York Times and other outlets sue web browser Brave over alleged content scraping</a>
-            <p class="summary">《纽约时报》起诉隐私浏览器 Brave，指控其爬取版权内容并分发给 Anthropic、Perplexity 等 AI 公司，称其是AI公司的“销赃者”，并寻求禁令与赔偿。同日多家媒体提起类似诉讼。</p>
-            <div class="meta"><span class="src">TechCrunch</span><time datetime="2026-11-02T19:19:17.000Z">2026-11-03 03:19</time><span class="heat warm" title="综合热度 / Heat score"><span class="bar"><i style="width:78%"></i></span><b>🔥 78</b></span></div>
-          </div>
-        </li>
         <li class="item" data-search="anthropic&#39;s internal ai use, at retail prices, now exceeds its employee pay anthropic ipo文件显示，按对外售价计算，4月其内部claude使用价值已超月度员工薪酬（不含股票），9月内部ai用量较1月激增超250倍。9月新增代码90%以上由claude编写。 hacker news">
-          <span class="rank">4</span>
+          <span class="rank top">3</span>
           <div class="body">
             <a class="title" href="https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11" target="_blank" rel="noopener noreferrer">Anthropic&#39;s internal AI use, at retail prices, now exceeds its employee pay</a>
             <p class="summary">Anthropic IPO文件显示，按对外售价计算，4月其内部Claude使用价值已超月度员工薪酬（不含股票），9月内部AI用量较1月激增超250倍。9月新增代码90%以上由Claude编写。</p>
@@ -2584,7 +2438,7 @@
           </div>
         </li>
         <li class="item" data-search="elon musk throttles grok bot limits due to ‘unsustainably high’ costs 马斯克证实grok bot因服务成本相对收入“不可持续地高”而削减用户每周使用限额，部分用户使用率一夜从50%跳至100%。spacex称ai占公司收入52%，其“超级智能”部门盈利4.31亿美元。 techcrunch">
-          <span class="rank">5</span>
+          <span class="rank">4</span>
           <div class="body">
             <a class="title" href="https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/" target="_blank" rel="noopener noreferrer">Elon Musk throttles Grok Bot limits due to ‘unsustainably high’ costs</a>
             <p class="summary">马斯克证实Grok Bot因服务成本相对收入“不可持续地高”而削减用户每周使用限额，部分用户使用率一夜从50%跳至100%。SpaceX称AI占公司收入52%，其“超级智能”部门盈利4.31亿美元。</p>
