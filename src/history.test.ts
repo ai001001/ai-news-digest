@@ -47,11 +47,45 @@ test('mergeDay 按天追加，不覆盖已有日期 / mergeDay appends per day w
 
 test('keepTop 每天只保留热度前 N 篇，被移除的文章不再收录 / keepTop keeps the top N per day and never re-collects dropped ones', () => {
   const history: DigestHistory = { days: [] };
-  const articles = [10, 90, 50].map((heat, i) => ({ ...makeArticle(`https://a.com/${i}`, '2026-11-01T01:00:00Z'), heat }));
+  const titles = ['Apple ships a new chip', 'OpenAI raises funding', 'Meta releases Llama 5'];
+  const articles = [10, 90, 50].map((heat, i) => ({
+    ...makeArticle(`https://a.com/${i}`, '2026-11-01T01:00:00Z'),
+    title: titles[i],
+    heat,
+  }));
   mergeDay(history, articles, [], 24, new Date('2026-11-01T04:00:00Z'));
   keepTop(history, 2);
 
   assert.deepEqual(history.days[0].articles.map((a) => a.link), ['https://a.com/1', 'https://a.com/2']);
   assert.deepEqual(history.dropped, ['a.com/0']);
   assert.deepEqual(dropSeen([makeArticle('https://a.com/0', '2026-11-02T01:00:00Z')], history), []);
+});
+
+test('keepTop 同一话题只保留热度最高的一篇，并满足国内保底 / keepTop keeps one article per topic and honors the China quota', () => {
+  const history: DigestHistory = { days: [] };
+  const specs: [string, number, string, 'global' | 'cn'][] = [
+    ['黄仁勋离职', 98, 'Jensen Huang is out at Nvidia', 'global'],
+    ['黄仁勋离职', 96, 'The unfolding Jensen Huang scandal: a timeline', 'global'],
+    ['OpenAI 融资', 80, 'OpenAI raises $40B', 'global'],
+    ['Gemini 4 发布', 75, 'Google launches Gemini 4', 'global'],
+    ['苹果 AI 眼镜', 70, 'Apple shows AI glasses', 'global'],
+    ['Kimi 新模型', 50, 'Kimi K3 发布', 'cn'],
+  ];
+  const articles = specs.map(([, heat, title, region], i) => ({
+    ...makeArticle(`https://a.com/${i}`, '2026-11-01T01:00:00Z'),
+    title,
+    heat,
+    region,
+  }));
+  const day = mergeDay(history, articles, [], 24, new Date('2026-11-01T04:00:00Z'));
+  day.articles.forEach((a, i) => {
+    a.topic = specs.find(([, , t]) => t === a.title)?.[0];
+    assert.ok(a.topic, `topic for ${i}`);
+  });
+  keepTop(history, 4, [{ min: 1, match: (a) => a.region === 'cn' }]);
+
+  assert.deepEqual(
+    history.days[0].articles.map((a) => a.title),
+    ['Jensen Huang is out at Nvidia', 'OpenAI raises $40B', 'Google launches Gemini 4', 'Kimi K3 发布'],
+  );
 });

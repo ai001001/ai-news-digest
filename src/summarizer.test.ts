@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { extractArticleText } from './fetcher.js';
-import { fitSummary, parseSummaryResult } from './summarizer.js';
+import { fitSummary, parseSummaryResult, parseTopics } from './summarizer.js';
 
 test('parseSummaryResult 解析 JSON 并限制热度范围 / parseSummaryResult parses JSON and clamps heat', () => {
   assert.deepEqual(parseSummaryResult('{"summary": " 摘要 ", "heat": 120}'), { summary: '摘要', heat: 100 });
@@ -27,4 +27,10 @@ test('fitSummary 超长时在句末截断 / fitSummary cuts overlong summaries a
   const commas = `${'甲'.repeat(60)}，${'乙'.repeat(60)}`;
   assert.equal(fitSummary(commas), `${'甲'.repeat(60)}。`);
   assert.equal(fitSummary('无'.repeat(120)), `${'无'.repeat(100)}…`);
+});
+
+test('parseTopics 按顺序解析话题并统一写法 / parseTopics maps topics in order and normalizes spelling', () => {
+  const content = '{"topics":["黄仁勋离职","OpenAI 融资","黄仁勋 离职",""]}';
+  assert.deepEqual(parseTopics(content, 5), ['黄仁勋离职', 'openai融资', '黄仁勋离职', undefined, undefined]);
+  assert.deepEqual(parseTopics('not json', 2), [undefined, undefined]);
 });

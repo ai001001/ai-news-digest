@@ -1,6 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { compareByHeat, normalizeUrl } from './processor.js';
+import { compareByHeat, normalizeUrl, selectDiverse, type Quota } from './processor.js';
 import { formatDate } from './time.js';
 import type { Article, DigestDay, DigestHistory, FetchResult, StoredArticle } from './types.js';
 
@@ -60,6 +60,9 @@ function toStored(a: Article): StoredArticle {
   const stored: StoredArticle = { title: a.title, link: a.link, pubDate: a.pubDate.toISOString(), source: a.source, summary: a.summary };
   if (a.points !== undefined) stored.points = a.points;
   if (a.comments !== undefined) stored.comments = a.comments;
+  if (a.likes !== undefined) stored.likes = a.likes;
+  if (a.reposts !== undefined) stored.reposts = a.reposts;
+  if (a.region !== undefined) stored.region = a.region;
   if (a.heat !== undefined) stored.heat = a.heat;
   return stored;
 }
@@ -109,17 +112,20 @@ export function findStale(history: DigestHistory, minLength: number): StoredArti
 }
 
 /**
- * 按热度重新排序每一天的文章，只保留前 N 篇；被移除的链接记入 dropped，避免之后再次收录。
- * Re-sort every day's articles by heat and keep the top N; removed links go into dropped so they are not collected again.
+ * 每一天按热度挑选前 N 篇互不相似的文章（并尽量满足保底名额）；被移除的链接记入 dropped，避免之后再次收录。
+ * For every day, keep the top N mutually dissimilar articles by heat (honoring guaranteed slots where possible);
+ * removed links go into dropped so they are not collected again.
  * @param history - 历史记录（原地修改）/ History (modified in place)
  * @param topN - 每天保留的篇数 / Articles to keep per day
+ * @param quotas - 保底名额 / Guaranteed slots
+ * @param maxPerSource - 同一来源最多保留几篇 / Max articles kept from the same source
  */
-export function keepTop(history: DigestHistory, topN: number): void {
+export function keepTop(history: DigestHistory, topN: number, quotas: Quota[] = [], maxPerSource: number = Infinity): void {
   const dropped = new Set(history.dropped ?? []);
   for (const d of history.days) {
-    d.articles.sort(compareByHeat);
-    for (const a of d.articles.slice(topN)) dropped.add(normalizeUrl(a.link));
-    d.articles = d.articles.slice(0, topN);
+    const kept = selectDiverse(d.articles, topN, quotas, maxPerSource);
+    for (const a of d.articles) if (!kept.includes(a)) dropped.add(normalizeUrl(a.link));
+    d.articles = kept;
   }
   history.dropped = [...dropped];
 }

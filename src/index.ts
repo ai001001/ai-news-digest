@@ -1,12 +1,22 @@
 import { execFile } from 'node:child_process';
 import { parseArgs, promisify } from 'node:util';
 import cron from 'node-cron';
-import { CRON_SCHEDULE, CRON_TIMEZONE, DAILY_TOP_N, DEFAULT_HOURS, DEFAULT_OUT_DIR, FEEDS, SUMMARY_MIN_LENGTH } from './config.js';
+import {
+  CRON_SCHEDULE,
+  CRON_TIMEZONE,
+  DAILY_MAX_PER_SOURCE,
+  DAILY_QUOTAS,
+  DAILY_TOP_N,
+  DEFAULT_HOURS,
+  DEFAULT_OUT_DIR,
+  FEEDS,
+  SUMMARY_MIN_LENGTH,
+} from './config.js';
 import { fetchAll } from './fetcher.js';
 import { dropSeen, findStale, keepTop, loadHistory, mergeDay, saveHistory } from './history.js';
-import { computeHeat, processArticles } from './processor.js';
+import { computeHeat, popularity, processArticles } from './processor.js';
 import { renderHtml, writePage } from './renderer.js';
-import { summarizeAll } from './summarizer.js';
+import { assignTopics, summarizeAll } from './summarizer.js';
 import type { Article } from './types.js';
 
 const HELP = `用法 / Usage: npm start -- [options]
@@ -24,7 +34,9 @@ const HELP = `用法 / Usage: npm start -- [options]
 环境变量 / Environment:
   DEEPSEEK_API_KEY   设置后用 DeepSeek 生成 50-100 字摘要和热度评分，否则截取 description
                      If set, DeepSeek writes 50-100 character summaries and heat ratings; otherwise the description is truncated
-                     可写在项目根目录的 .env 文件中 / Can be put in a .env file in the project root`;
+  X_BEARER_TOKEN     X API v2 的 Bearer Token；设置后抓取 X 上的热门 AI 推文，否则跳过 X
+                     X API v2 bearer token; if set, popular AI tweets on X are fetched, otherwise X is skipped
+                     均可写在项目根目录的 .env 文件中 / Both can be put in a .env file in the project root`;
 
 /**
  * 从项目根目录的 .env 加载环境变量；文件不存在时忽略，已存在的环境变量优先。
@@ -47,15 +59,19 @@ function loadEnv(): void {
  */
 async function runOnce(hours: number, outDir: string): Promise<void> {
   const now = new Date();
-  console.log(`⏳ 正在抓取 ${FEEDS.length} 个 RSS 源…`);
+  const xToken = process.env.X_BEARER_TOKEN;
+  // 没有 X token 时直接跳过 X，不当作抓取失败 / Without an X token, skip X instead of reporting it as a failure
+  const feeds = xToken ? FEEDS : FEEDS.filter((f) => f.kind !== 'x');
+  if (!xToken) console.log('ℹ️  未设置 X_BEARER_TOKEN，跳过 X');
+  console.log(`⏳ 正在抓取 ${feeds.length} 个新闻源…`);
 
-  const results = await fetchAll(FEEDS);
+  const results = await fetchAll(feeds, { since: new Date(now.getTime() - hours * 60 * 60 * 1000), xToken });
   for (const r of results) {
     console.log(r.error ? `  ✗ ${r.source}: ${r.error}` : `  ✓ ${r.source}: ${r.articles.length} 条`);
   }
 
   const history = await loadHistory(outDir);
-  const processed = processArticles(results, FEEDS, hours, now);
+  const processed = processArticles(results, feeds, hours, now);
   // 先去掉往日已收录的文章，再做 AI 摘要，避免重复和浪费 token
   // Drop articles from earlier days before summarizing, avoiding repeats and wasted tokens
   const articles = dropSeen(processed, history);
@@ -75,10 +91,20 @@ async function runOnce(hours: number, outDir: string): Promise<void> {
   }
   // 没有 AI 评分的文章（未启用或失败）退回 HN 热度
   // Articles without an AI rating (disabled or failed) fall back to HN heat
-  for (const a of articles) a.heat ??= computeHeat(undefined, a.points);
+  for (const a of articles) a.heat ??= computeHeat(undefined, popularity(a));
 
   const day = mergeDay(history, articles, results, hours, now);
-  keepTop(history, DAILY_TOP_N);
+  // 给当天全部候选分话题，挑选时同一话题只留热度最高的一篇
+  // Group all of today's candidates into topics so only the hottest article per topic is picked
+  if (apiKey && articles.length > 0) {
+    try {
+      const topics = await assignTopics(day.articles, apiKey);
+      console.log(`🧩 ${day.articles.length} 篇候选归为 ${topics} 个话题`);
+    } catch (err) {
+      console.log(`  ✗ 话题分组失败，改用文字相似度去重：${err instanceof Error ? err.message : err}`);
+    }
+  }
+  keepTop(history, DAILY_TOP_N, DAILY_QUOTAS, DAILY_MAX_PER_SOURCE);
   await saveHistory(history, outDir);
   const file = await writePage(renderHtml(history, now), outDir);
 
@@ -112,6 +138,9 @@ async function runBackfill(outDir: string): Promise<void> {
       summary: s.summary,
       points: s.points,
       comments: s.comments,
+      likes: s.likes,
+      reposts: s.reposts,
+      region: s.region,
     }));
     const { ok, errors } = await summarizeAll(articles, apiKey);
     console.log(`  ✓ AI 摘要 ${ok}/${articles.length} 篇`);
@@ -119,12 +148,12 @@ async function runBackfill(outDir: string): Promise<void> {
 
     stale.forEach((s, i) => {
       s.summary = articles[i].summary;
-      const heat = articles[i].heat ?? computeHeat(undefined, s.points);
+      const heat = articles[i].heat ?? computeHeat(undefined, popularity(s));
       if (heat !== undefined) s.heat = heat;
     });
   }
 
-  keepTop(history, DAILY_TOP_N);
+  keepTop(history, DAILY_TOP_N, DAILY_QUOTAS, DAILY_MAX_PER_SOURCE);
   await saveHistory(history, outDir);
   const file = await writePage(renderHtml(history, new Date()), outDir);
   console.log(`✅ 已重新渲染：${file}`);

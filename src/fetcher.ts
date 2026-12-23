@@ -1,5 +1,5 @@
 import Parser from 'rss-parser';
-import { REQUEST_TIMEOUT_MS, SUMMARY_MAX_LENGTH } from './config.js';
+import { REQUEST_TIMEOUT_MS, SUMMARY_MAX_LENGTH, X_MIN_LIKES } from './config.js';
 import type { Article, FeedSource, FetchResult } from './types.js';
 
 const parser = new Parser();
@@ -83,7 +83,16 @@ function toArticle(item: Parser.Item & { summary?: string }, feed: FeedSource): 
     .map((c) => (typeof c === 'string' ? c : ((c as { _?: string })?._ ?? '')).trim())
     .filter(Boolean);
 
-  const article: Article = { title, link, pubDate, source: feed.name, categories, description: '', summary: '' };
+  const article: Article = {
+    title,
+    link,
+    pubDate,
+    source: feed.name,
+    region: feed.region ?? 'global',
+    categories,
+    description: '',
+    summary: '',
+  };
 
   if (feed.topByPoints !== undefined) {
     const { points, comments, text } = parseHnDescription(item.content ?? '');
@@ -105,13 +114,19 @@ function toArticle(item: Parser.Item & { summary?: string }, feed: FeedSource): 
  * @param url - 请求地址 / URL to fetch
  * @param accept - Accept 请求头 / Accept header
  * @param retries - 最大重试次数 / Max retry count
+ * @param headers - 额外请求头（如鉴权）/ Extra request headers (e.g. auth)
  * @returns 响应文本 / Response body text
  */
-async function fetchWithRetry(url: string, accept: string = FEED_ACCEPT, retries: number = MAX_RETRIES): Promise<string> {
+async function fetchWithRetry(
+  url: string,
+  accept: string = FEED_ACCEPT,
+  retries: number = MAX_RETRIES,
+  headers: Record<string, string> = {},
+): Promise<string> {
   for (let attempt = 0; ; attempt++) {
     try {
       const res = await fetch(url, {
-        headers: { 'User-Agent': USER_AGENT, Accept: accept },
+        headers: { 'User-Agent': USER_AGENT, Accept: accept, ...headers },
         signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
       });
       if (res.ok) return await res.text();
@@ -158,12 +173,25 @@ export async function fetchArticleText(url: string): Promise<string> {
 }
 
 /**
- * 抓取并解析单个 RSS 源。
- * Fetch and parse a single RSS feed.
+ * 抓取选项。
+ * Fetch options.
+ */
+export interface FetchOptions {
+  /** 只抓取该时间之后的内容（X API 用）/ Only fetch items after this time (used by the X API) */
+  since?: Date;
+  /** X API Bearer Token */
+  xToken?: string;
+}
+
+/**
+ * 抓取并解析单个源。
+ * Fetch and parse a single source.
  * @param feed - 源配置 / Feed config
+ * @param options - 抓取选项 / Fetch options
  * @returns 该源的文章列表 / Articles from the feed
  */
-async function fetchFeed(feed: FeedSource): Promise<Article[]> {
+async function fetchFeed(feed: FeedSource, options: FetchOptions): Promise<Article[]> {
+  if (feed.kind === 'x') return fetchX(feed, options);
   try {
     const parsed = await parser.parseString(await fetchWithRetry(feed.url));
     return parsed.items
@@ -217,6 +245,7 @@ export function parseAlgoliaHits(json: string, feed: FeedSource): Article[] {
         link,
         pubDate,
         source: feed.name,
+        region: feed.region ?? 'global',
         categories: [],
         description,
         summary: truncate(description),
@@ -227,14 +256,107 @@ export function parseAlgoliaHits(json: string, feed: FeedSource): Article[] {
   });
 }
 
+/** X API 返回的一条推文 / A single tweet from the X API */
+interface XTweet {
+  id: string;
+  text: string;
+  created_at?: string;
+  author_id?: string;
+  public_metrics?: { like_count?: number; retweet_count?: number };
+  /** 超过 280 字的长推文全文 / Full text of long tweets beyond 280 characters */
+  note_tweet?: { text?: string };
+  entities?: { urls?: { url: string; expanded_url?: string }[] };
+}
+
+/** X API 搜索响应 / X API search response */
+interface XSearchResponse {
+  data?: XTweet[];
+  includes?: { users?: { id: string; username: string; name?: string }[] };
+  errors?: { title?: string; detail?: string }[];
+}
+
+/** 推文标题的最大长度（字符）/ Max tweet title length in characters */
+const X_TITLE_MAX_LENGTH = 80;
+
+/**
+ * 把 X API 搜索结果转成文章列表：去掉 t.co 短链，提取推文中的外链作为摘要上下文，过滤点赞过少的推文。
+ * Convert X API search results into articles: drop t.co short links, use the tweet's external link as summary context,
+ * and skip tweets with too few likes.
+ * @param json - API 响应文本 / API response text
+ * @param feed - 源配置 / Feed config
+ * @returns 文章列表 / Articles
+ */
+export function parseXTweets(json: string, feed: FeedSource): Article[] {
+  const res = JSON.parse(json) as XSearchResponse;
+  if (!res.data) {
+    // 没有结果时 X 只返回 meta；带 errors 才是真正的失败
+    // With no results X returns only meta; errors mean a real failure
+    if (res.errors?.length) throw new Error(res.errors.map((e) => e.detail ?? e.title).join('; '));
+    return [];
+  }
+  const users = new Map((res.includes?.users ?? []).map((u) => [u.id, u.username]));
+
+  return res.data.flatMap((tweet): Article[] => {
+    const likes = tweet.public_metrics?.like_count ?? 0;
+    const pubDate = new Date(tweet.created_at ?? '');
+    const username = users.get(tweet.author_id ?? '');
+    if (likes < X_MIN_LIKES || !username || Number.isNaN(pubDate.getTime())) return [];
+
+    const text = stripHtml((tweet.note_tweet?.text ?? tweet.text).replace(/https:\/\/t\.co\/\w+/g, ''));
+    if (!text) return [];
+    const firstLine = text.split(/(?<=[.!?。！？])\s/)[0];
+    // 指向 X 自身的链接（图片、引用）没有额外正文，不作为上下文
+    // Links back to X itself (media, quotes) carry no extra text, so they are not used as context
+    const external = tweet.entities?.urls
+      ?.map((u) => u.expanded_url ?? '')
+      .find((u) => u && !/^https?:\/\/(www\.)?(x|twitter)\.com\//i.test(u));
+
+    return [
+      {
+        title: `@${username}: ${truncate(firstLine, X_TITLE_MAX_LENGTH)}`,
+        link: `https://x.com/${username}/status/${tweet.id}`,
+        pubDate,
+        source: feed.name,
+        region: feed.region ?? 'global',
+        categories: [],
+        description: text,
+        summary: truncate(text),
+        likes,
+        reposts: tweet.public_metrics?.retweet_count ?? 0,
+        contextUrl: external ?? '',
+      },
+    ];
+  });
+}
+
+/**
+ * 调用 X API 最近搜索抓取热门推文。
+ * Fetch popular tweets via the X API recent search.
+ * @param feed - 源配置 / Feed config
+ * @param options - 抓取选项 / Fetch options
+ * @returns 文章列表 / Articles
+ */
+async function fetchX(feed: FeedSource, options: FetchOptions): Promise<Article[]> {
+  if (!options.xToken) throw new Error('未设置 X_BEARER_TOKEN / X_BEARER_TOKEN is not set');
+  const url = new URL(feed.url);
+  // X 要求 RFC 3339 时间且不早于 7 天前，这里去掉毫秒
+  // X expects an RFC 3339 time no older than 7 days; drop the milliseconds
+  if (options.since) url.searchParams.set('start_time', options.since.toISOString().replace(/\.\d{3}Z$/, 'Z'));
+  const json = await fetchWithRetry(url.toString(), 'application/json', MAX_RETRIES, {
+    Authorization: `Bearer ${options.xToken}`,
+  });
+  return parseXTweets(json, feed);
+}
+
 /**
  * 并发抓取所有源，单个源失败不影响其他源。
  * Fetch all feeds concurrently; one failing feed does not affect the others.
  * @param feeds - 源配置列表 / Feed configs
+ * @param options - 抓取选项 / Fetch options
  * @returns 每个源的抓取结果 / Per-feed fetch results
  */
-export async function fetchAll(feeds: FeedSource[]): Promise<FetchResult[]> {
-  const settled = await Promise.allSettled(feeds.map(fetchFeed));
+export async function fetchAll(feeds: FeedSource[], options: FetchOptions = {}): Promise<FetchResult[]> {
+  const settled = await Promise.allSettled(feeds.map((feed) => fetchFeed(feed, options)));
   return settled.map((r, i) =>
     r.status === 'fulfilled'
       ? { source: feeds[i].name, articles: r.value }

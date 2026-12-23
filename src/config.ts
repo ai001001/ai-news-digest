@@ -1,8 +1,22 @@
-import type { FeedSource } from './types.js';
+import type { FeedSource, StoredArticle } from './types.js';
 
 /**
- * 要抓取的 RSS 源列表。
- * List of RSS feeds to fetch.
+ * 综合科技站的 AI 关键词：标题或简介命中才收录。
+ * AI keywords for general tech sites: an article is collected only when its title or description matches.
+ */
+const AI_KEYWORDS =
+  /\bAI\b|AIGC|人工智能|大模型|智能体|具身智能|\bAgent|\bLLM|\bGPT|OpenAI|Anthropic|Claude|Gemini|DeepSeek|深度求索|通义|千问|Qwen|文心|豆包|Kimi|月之暗面|智谱|MiniMax|阶跃星辰|英伟达|Nvidia/i;
+
+/**
+ * X 搜索关键词：AI 相关的英文原创推文，排除转发、回复、引用和加密货币广告。
+ * X search query: original English AI tweets, excluding reposts, replies, quotes and crypto spam.
+ */
+const X_QUERY =
+  '(AI OR LLM OR OpenAI OR Anthropic OR Claude OR Gemini OR DeepSeek OR "GPT-6" OR "AI model") lang:en -is:retweet -is:reply -is:quote -crypto -airdrop -giveaway -nft';
+
+/**
+ * 要抓取的新闻源列表。
+ * List of news sources to fetch.
  *
  * Hacker News 没有官方 AI 标签，这里用 hnrss.org 按关键词 "AI" 搜索，
  * 拉取最新 100 条后按热度（points）取前 3。
@@ -26,7 +40,72 @@ export const FEEDS: FeedSource[] = [
     // hnrss.org occasionally returns 502; fall back to the Algolia API it is built on
     algoliaFallbackUrl: 'https://hn.algolia.com/api/v1/search_by_date?query=AI&tags=story&hitsPerPage=100',
   },
+  {
+    // X API v2 最近搜索，按相关度取 100 条后按互动量（点赞 + 2×转发）取前 3；需要 X_BEARER_TOKEN
+    // X API v2 recent search: fetch 100 by relevancy, keep the top 3 by engagement (likes + 2×reposts); requires X_BEARER_TOKEN
+    name: 'X',
+    kind: 'x',
+    url: `https://api.x.com/2/tweets/search/recent?${new URLSearchParams({
+      query: X_QUERY,
+      max_results: '100',
+      sort_order: 'relevancy',
+      'tweet.fields': 'created_at,public_metrics,entities,note_tweet',
+      expansions: 'author_id',
+      'user.fields': 'username,name',
+    })}`,
+    topByPoints: 3,
+  },
+  {
+    // 量子位以 AI 为主但也报道航天、消费电子，同样按关键词过滤
+    // QbitAI is mostly AI but also covers space and gadgets, so it is filtered by keyword too
+    name: '量子位',
+    url: 'https://www.qbitai.com/feed',
+    region: 'cn',
+    include: AI_KEYWORDS,
+  },
+  {
+    name: '雷峰网',
+    url: 'https://www.leiphone.com/feed',
+    region: 'cn',
+    include: AI_KEYWORDS,
+  },
+  {
+    name: 'IT之家',
+    url: 'https://www.ithome.com/rss/',
+    region: 'cn',
+    include: AI_KEYWORDS,
+  },
 ];
+
+/**
+ * X 推文的最低点赞数，低于它视为噪音。
+ * Minimum likes for a tweet; anything below is treated as noise.
+ */
+export const X_MIN_LIKES = 100;
+
+/**
+ * 每日精选的保底名额：候选中有符合条件的文章时，至少选入 min 篇。
+ * Guaranteed slots in the daily picks: when matching candidates exist, at least `min` of them are selected.
+ */
+export const DAILY_QUOTAS: { label: string; min: number; match: (a: StoredArticle) => boolean }[] = [
+  // 国内外各 5 条；某一边候选不够时由另一边补足 / 5 from China and 5 global; either side fills in when the other runs short
+  { label: '国内 / China', min: 5, match: (a) => a.region === 'cn' },
+  { label: '国外 / Global', min: 5, match: (a) => a.region !== 'cn' },
+  // 国外的 5 条里至少 1 条来自 X / At least 1 of the global picks comes from X
+  { label: 'X', min: 1, match: (a) => a.source === 'X' },
+];
+
+/**
+ * 每天同一来源最多入选几篇，避免日报被单个高产来源占满。
+ * Max picks per source per day, so one prolific source cannot fill the whole digest.
+ */
+export const DAILY_MAX_PER_SOURCE = 3;
+
+/**
+ * 没有话题标签时的兜底相似度阈值（字符二元组 Jaccard），达到即视为相似。
+ * Fallback similarity threshold (character-bigram Jaccard) used when topic labels are missing.
+ */
+export const SIMILARITY_THRESHOLD = 0.5;
 
 /** 默认时间窗口（小时）/ Default time window in hours */
 export const DEFAULT_HOURS = 24;
@@ -35,7 +114,7 @@ export const DEFAULT_HOURS = 24;
 export const DEFAULT_OUT_DIR = 'docs';
 
 /** 每天只保留热度最高的前 N 篇 / Keep only the top N articles by heat per day */
-export const DAILY_TOP_N = 5;
+export const DAILY_TOP_N = 10;
 
 /** 摘要最小长度（字符）/ Min summary length in characters */
 export const SUMMARY_MIN_LENGTH = 50;
@@ -92,6 +171,7 @@ export const EXCLUDE_TITLE_PATTERNS: RegExp[] = [
   /\bsave (up to )?\$\d/i,
   /\bregister (now|today)\b/i,
   /^sponsored\b/i,
+  /报名|限时|优惠|福利|直播预告|招聘|赞助/,
 ];
 
 /**

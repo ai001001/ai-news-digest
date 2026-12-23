@@ -65,6 +65,7 @@ function renderArticle(a: StoredArticle, rank: number): string {
       ? `<span class="heat ${heatTier(a.heat)}" title="综合热度 / Heat score"><span class="bar"><i style="width:${a.heat}%"></i></span><b>🔥 ${a.heat}</b></span>`
       : '';
   const hn = a.points !== undefined ? `<span>▲ ${a.points} points · ${a.comments ?? 0} 评论</span>` : '';
+  const x = a.likes !== undefined ? `<span>♥ ${a.likes} · ⟲ ${a.reposts ?? 0} 转发</span>` : '';
   const summary = a.summary ? `<p class="summary">${escapeHtml(a.summary)}</p>` : '';
   const search = escapeHtml(`${a.title} ${a.summary} ${a.source}`.toLowerCase());
   return `<li class="item" data-search="${search}">
@@ -72,7 +73,7 @@ function renderArticle(a: StoredArticle, rank: number): string {
           <div class="body">
             <a class="title" href="${escapeHtml(safeHref(a.link))}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a>
             ${summary}
-            <div class="meta"><span class="src">${escapeHtml(a.source)}</span><time datetime="${escapeHtml(a.pubDate)}">${formatDateTime(new Date(a.pubDate))}</time>${hn}${heat}</div>
+            <div class="meta"><span class="src">${escapeHtml(a.source)}</span><time datetime="${escapeHtml(a.pubDate)}">${formatDateTime(new Date(a.pubDate))}</time>${hn}${x}${heat}</div>
           </div>
         </li>`;
 }
@@ -105,9 +106,27 @@ function renderDay(day: DigestDay, newer: string | undefined, older: string | un
     ? `<p class="warn">⚠️ 抓取失败：${day.failed.map((f) => `${escapeHtml(f.source)}（${escapeHtml(f.error)}）`).join('，')}</p>`
     : '';
   const articles = [...day.articles].sort(compareByHeat);
-  const body = articles.length
-    ? `<ol class="list">\n        ${articles.map((a, i) => renderArticle(a, i + 1)).join('\n        ')}\n      </ol>`
-    : '<p class="empty">该时间段内没有新文章。</p>';
+  /**
+   * 渲染一组按热度排名的文章。
+   * Render a heat-ranked list of articles.
+   * @param list - 文章 / Articles
+   * @returns HTML 片段 / HTML fragment
+   */
+  const renderList = (list: StoredArticle[]): string =>
+    `<ol class="list">\n        ${list.map((a, i) => renderArticle(a, i + 1)).join('\n        ')}\n      </ol>`;
+  // 有国内文章时按 国外 / 国内 分栏各自排名；早期只有国外源的日期保持单列
+  // With China articles, rank global and China separately; earlier global-only days keep a single list
+  const cn = articles.filter((a) => a.region === 'cn');
+  const global = articles.filter((a) => a.region !== 'cn');
+  const groups = [
+    { title: '🌍 国外', list: global },
+    { title: '🇨🇳 国内', list: cn },
+  ].filter((g) => g.list.length > 0);
+  const body = !articles.length
+    ? '<p class="empty">该时间段内没有新文章。</p>'
+    : cn.length === 0
+      ? renderList(articles)
+      : groups.map((g) => `<h3 class="group">${g.title}<small>${g.list.length} 篇</small></h3>\n      ${renderList(g.list)}`).join('\n      ');
   const pager = `<div class="pager">${
     older ? `<a href="#d-${older}">← ${older}</a>` : '<span></span>'
   }${newer ? `<a href="#d-${newer}">${newer} →</a>` : '<span></span>'}</div>`;
@@ -322,6 +341,8 @@ export function renderHtml(history: DigestHistory, now: Date): string {
     .day-head h2 small { margin-left: 10px; color: var(--muted); font-size: 15px; font-weight: 400; }
     .stats, .warn, .empty { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
     .warn { color: var(--warn); }
+    .group { margin: 24px 0 0; font-size: 17px; }
+    .group small { margin-left: 8px; color: var(--muted); font-size: 13px; font-weight: 400; }
     .list { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; }
     .item {
       display: flex; gap: 14px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px;

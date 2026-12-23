@@ -9,8 +9,8 @@ import {
   SUMMARY_MODEL,
 } from './config.js';
 import { fetchArticleText, truncate } from './fetcher.js';
-import { computeHeat } from './processor.js';
-import type { Article } from './types.js';
+import { computeHeat, popularity } from './processor.js';
+import type { Article, StoredArticle } from './types.js';
 
 const SYSTEM_PROMPT = `你是一名资深科技新闻编辑，负责为 AI 新闻日报撰写摘要并评估热度。
 根据给定的文章标题和正文，完成两件事：
@@ -90,8 +90,10 @@ export function fitSummary(text: string): string {
  */
 async function buildContext(article: Article): Promise<string> {
   let text = article.description;
-  if (charCount(text) < ARTICLE_CONTEXT_MIN_LENGTH) {
-    const page = await fetchArticleText(article.link);
+  // contextUrl 为空字符串时不抓取（如没有外链的推文）/ An empty contextUrl disables fetching (e.g. tweets without links)
+  const url = article.contextUrl ?? article.link;
+  if (url && charCount(text) < ARTICLE_CONTEXT_MIN_LENGTH) {
+    const page = await fetchArticleText(url);
     if (page) text = `${text} ${page}`.trim();
   }
   return truncate(text, SUMMARY_INPUT_MAX_LENGTH);
@@ -178,7 +180,7 @@ export async function summarizeAll(articles: Article[], apiKey: string): Promise
         const result = await summarizeOne(client, article);
         if (result) {
           article.summary = result.summary;
-          article.heat = computeHeat(result.heat, article.points);
+          article.heat = computeHeat(result.heat, popularity(article));
           ok++;
         } else {
           errors.push(`${article.title}: 模型未返回摘要 / no summary returned`);
@@ -192,4 +194,68 @@ export async function summarizeAll(articles: Article[], apiKey: string): Promise
 
   await Promise.all(Array.from({ length: Math.min(SUMMARY_CONCURRENCY, articles.length) }, worker));
   return { ok, errors };
+}
+
+const TOPIC_PROMPT = `你是 AI 新闻日报的编辑，负责找出同一天里内容相似、不应同时入选的新闻。
+给定一组带编号的新闻（标题和摘要，来源可能是英文媒体、中文媒体或 X 推文），按编号顺序为每一条写一个 4-12 字的中文话题名：
+- 报道同一事件，或同一公司、人物、产品的同一件事（如同一场风波的不同角度、后续进展、评论文章）的，必须使用完全相同的话题名；
+- 话题名要具体到事件（如"OpenAI 数学成果争议"），不要用"大模型动态""AI 投资"这类笼统的领域名，讲不同事情的新闻话题名必须不同。
+只输出 JSON，topics 数组的长度必须等于新闻条数，格式为：{"topics": ["第 0 条的话题名", "第 1 条的话题名", ...]}`;
+
+/**
+ * 解析模型输出的话题列表，返回每篇文章的话题标签；缺失或格式不对的为 undefined。
+ * Parse the model's topic list into a label per article; missing or malformed entries become undefined.
+ * @param content - 模型输出 / Model output
+ * @param count - 文章数量 / Number of articles
+ * @returns 每篇文章的话题标签 / Topic label per article
+ */
+export function parseTopics(content: string, count: number): (string | undefined)[] {
+  const topics: (string | undefined)[] = Array.from({ length: count });
+  try {
+    const json = content.replace(/^```(?:json)?\s*|\s*```$/g, '');
+    const data = JSON.parse(json) as { topics?: unknown };
+    if (!Array.isArray(data.topics)) return topics;
+    data.topics.slice(0, count).forEach((t, i) => {
+      // 忽略空格和大小写差异，避免同一话题因写法不同被拆开 / Ignore spacing and case so one topic is not split by spelling
+      if (typeof t === 'string' && t.trim()) topics[i] = t.replace(/\s+/g, '').toLowerCase();
+    });
+  } catch {
+    // 格式不对时全部留空，回退到文字相似度 / On malformed output leave all empty and fall back to text similarity
+  }
+  return topics;
+}
+
+/**
+ * 用 DeepSeek 给一天的文章分话题，原地写入 topic，供每日精选去掉相似内容；失败时清空 topic，回退到文字相似度。
+ * Group a day's articles into topics with DeepSeek, writing `topic` in place so the daily picks can skip similar items;
+ * on failure `topic` is cleared and selection falls back to text similarity.
+ * @param articles - 当天文章 / Articles of the day
+ * @param apiKey - DeepSeek API key
+ * @returns 话题数量 / Number of distinct topics
+ */
+export async function assignTopics(articles: StoredArticle[], apiKey: string): Promise<number> {
+  if (articles.length < 2) return articles.length;
+  const client = new OpenAI({ apiKey, baseURL: DEEPSEEK_BASE_URL });
+  const list = articles.map((a, i) => `[${i}] ${a.title}\n${a.summary}`).join('\n\n');
+  const params: OpenAI.Chat.ChatCompletionCreateParamsNonStreaming & { thinking: { type: 'disabled' } } = {
+    model: SUMMARY_MODEL,
+    max_tokens: 4096,
+    thinking: { type: 'disabled' },
+    response_format: { type: 'json_object' },
+    messages: [
+      { role: 'system', content: TOPIC_PROMPT },
+      { role: 'user', content: list },
+    ],
+  };
+  try {
+    const completion = await client.chat.completions.create(params);
+    const topics = parseTopics(completion.choices[0]?.message.content ?? '', articles.length);
+    articles.forEach((a, i) => {
+      a.topic = topics[i];
+    });
+    return new Set(topics.filter(Boolean)).size;
+  } catch (err) {
+    for (const a of articles) delete a.topic;
+    throw err;
+  }
 }

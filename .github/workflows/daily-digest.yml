@@ -58,6 +58,7 @@ jobs:
         if: steps.guard.outputs.run == 'true'
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
         run: npm start
 
       - name: 推送到 GitHub / Push to GitHub

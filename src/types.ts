@@ -1,12 +1,27 @@
 /**
- * RSS 源配置。
- * RSS feed source configuration.
+ * 新闻来源地区：国外或国内。
+ * Region of a news source: global or China.
+ */
+export type Region = 'global' | 'cn';
+
+/**
+ * 新闻源配置（RSS 或 X API）。
+ * News source configuration (RSS or the X API).
  */
 export interface FeedSource {
   /** 来源显示名称 / Display name of the source */
   name: string;
-  /** RSS / Atom 地址 / RSS or Atom feed URL */
+  /** RSS / Atom 地址，X 源为搜索 API 地址 / RSS or Atom feed URL; the search API URL for X */
   url: string;
+  /** 源类型，默认 rss / Source kind, defaults to rss */
+  kind?: 'rss' | 'x';
+  /** 来源地区，默认 global / Source region, defaults to global */
+  region?: Region;
+  /**
+   * 只保留标题或简介命中该规则的文章（可选，用于综合科技站过滤出 AI 新闻）。
+   * Keep only articles whose title or description matches (optional; picks AI news out of general tech sites).
+   */
+  include?: RegExp;
   /**
    * 按热度只保留前 N 条（可选，不设则全部保留）。
    * Keep only the top N items by popularity (optional; keep all if omitted).
@@ -45,6 +60,17 @@ export interface Article {
   points?: number;
   /** HN 评论数（仅 HN 有）/ HN comment count (HN only) */
   comments?: number;
+  /** X 点赞数（仅 X 有）/ X like count (X only) */
+  likes?: number;
+  /** X 转发数（仅 X 有）/ X repost count (X only) */
+  reposts?: number;
+  /** 来源地区 / Source region */
+  region?: Region;
+  /**
+   * 抓取原文补充摘要上下文时使用的地址；不设时用 link，空字符串表示不抓取（如没有外链的推文）。
+   * URL fetched for extra summary context; falls back to link when unset, an empty string disables fetching (e.g. tweets without links).
+   */
+  contextUrl?: string;
   /**
    * 综合热度 0-100（AI 评分与 HN 热度加权），用于日报内排序。
    * Overall heat score 0-100 (weighted AI rating and HN points), used for ordering within a day.
@@ -84,8 +110,19 @@ export interface StoredArticle {
   points?: number;
   /** HN 评论数（仅 HN 有）/ HN comment count (HN only) */
   comments?: number;
+  /** X 点赞数（仅 X 有）/ X like count (X only) */
+  likes?: number;
+  /** X 转发数（仅 X 有）/ X repost count (X only) */
+  reposts?: number;
+  /** 来源地区 / Source region */
+  region?: Region;
   /** 综合热度 0-100 / Overall heat score 0-100 */
   heat?: number;
+  /**
+   * 话题标签：同一天里标签相同的文章视为相似内容，只保留热度最高的一篇。
+   * Topic label: articles sharing a label on the same day count as similar, and only the hottest is kept.
+   */
+  topic?: string;
 }
 
 /**

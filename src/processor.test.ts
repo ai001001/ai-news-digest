@@ -1,7 +1,17 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { compareByHeat, computeHeat, hnHeat, isPromotional, normalizeUrl, processArticles } from './processor.js';
-import type { Article } from './types.js';
+import {
+  compareByHeat,
+  computeHeat,
+  hnHeat,
+  isPromotional,
+  isSimilar,
+  normalizeUrl,
+  popularity,
+  processArticles,
+  selectDiverse,
+} from './processor.js';
+import type { Article, FeedSource, StoredArticle } from './types.js';
 
 const NOW = new Date('2026-11-01T00:00:00Z');
 
@@ -120,4 +130,99 @@ test('compareByHeat 热度从高到低，同分按时间倒序 / compareByHeat s
     { id: 'd', heat: 40, pubDate: '2026-10-31T11:00:00Z' },
   ];
   assert.deepEqual(list.sort(compareByHeat).map((x) => x.id), ['c', 'd', 'a', 'b']);
+});
+
+/**
+ * 构造存储格式的测试文章。
+ * Build a stored test article.
+ * @param overrides - 覆盖字段 / Fields to override
+ * @returns 存储格式的文章 / Stored article
+ */
+function makeStored(overrides: Partial<StoredArticle>): StoredArticle {
+  return { title: 'title', link: 'https://a.com/', pubDate: '2026-10-31T12:00:00.000Z', source: 'TechCrunch', summary: '', ...overrides };
+}
+
+test('popularity 把 X 互动量换算到 HN points 量级 / popularity maps X engagement onto the HN points scale', () => {
+  assert.equal(popularity({ points: 42 }), 42);
+  assert.equal(popularity({ likes: 900, reposts: 50 }), 100);
+  assert.equal(popularity({}), undefined);
+});
+
+test('processArticles 按 include 规则过滤综合站 / processArticles filters general sites with include', () => {
+  const feeds: FeedSource[] = [{ name: 'IT之家', url: 'https://www.ithome.com/rss/', region: 'cn', include: /大模型|\bAI\b/ }];
+  const results = [
+    {
+      source: 'IT之家',
+      articles: [
+        makeArticle({ source: 'IT之家', title: '小米发布新款扫地机', link: 'https://ithome.com/1' }),
+        makeArticle({ source: 'IT之家', title: '阿里通义发布新一代大模型', link: 'https://ithome.com/2' }),
+      ],
+    },
+  ];
+  assert.deepEqual(
+    processArticles(results, feeds, 24, NOW).map((a) => a.link),
+    ['https://ithome.com/2'],
+  );
+});
+
+test('isSimilar 优先比较话题，否则比较文字 / isSimilar compares topics first, then text', () => {
+  assert.equal(isSimilar(makeStored({ title: 'A', topic: '黄仁勋' }), makeStored({ title: 'B', topic: '黄仁勋' })), true);
+  assert.equal(
+    isSimilar(makeStored({ title: 'The unfolding Jensen Huang scandal: a timeline', topic: 'x' }), makeStored({ title: 'The unfolding Jensen Huang scandal: a timeline', topic: 'y' })),
+    false,
+  );
+  assert.equal(
+    isSimilar(makeStored({ title: 'The unfolding Jensen Huang scandal: a timeline' }), makeStored({ title: 'The unfolding Jensen Huang scandal — a timeline' })),
+    true,
+  );
+  assert.equal(isSimilar(makeStored({ title: 'OpenAI raises $40B' }), makeStored({ title: 'Google launches Gemini 4' })), false);
+});
+
+test('selectDiverse 不足时宁缺勿滥，并优先满足保底 / selectDiverse leaves slots empty rather than repeat, and fills quotas', () => {
+  const same = [90, 80, 70].map((heat, i) => makeStored({ link: `https://a.com/${i}`, title: `t${i}`, heat, topic: '同一事件' }));
+  assert.equal(selectDiverse(same, 5).length, 1);
+
+  const pool = [
+    makeStored({ title: 'a', heat: 90, topic: 'a' }),
+    makeStored({ title: 'b', heat: 80, topic: 'b' }),
+    makeStored({ title: 'c', heat: 70, topic: 'c' }),
+    makeStored({ title: 'x', heat: 20, topic: 'x', source: 'X' }),
+    makeStored({ title: 'cn', heat: 10, topic: 'cn', region: 'cn' }),
+  ];
+  const quotas = [
+    { min: 1, match: (a: StoredArticle) => a.region === 'cn' },
+    { min: 1, match: (a: StoredArticle) => a.source === 'X' },
+  ];
+  assert.deepEqual(
+    selectDiverse(pool, 3, quotas).map((a) => a.title),
+    ['a', 'x', 'cn'],
+  );
+
+  // 国内外各 2 条、其中 1 条 X：国内热度再高也只占 2 条，X 不会被热度更高的国外新闻挤掉
+  // 2 China + 2 global incl. 1 from X: hotter China news still gets only 2 slots, and X is not crowded out
+  const regional = [
+    makeStored({ title: 'cn1', heat: 95, topic: 'cn1', region: 'cn', source: '量子位' }),
+    makeStored({ title: 'cn2', heat: 94, topic: 'cn2', region: 'cn', source: '雷峰网' }),
+    makeStored({ title: 'cn3', heat: 93, topic: 'cn3', region: 'cn', source: 'IT之家' }),
+    makeStored({ title: 'g1', heat: 60, topic: 'g1' }),
+    makeStored({ title: 'g2', heat: 50, topic: 'g2', source: 'The Verge' }),
+    makeStored({ title: 'x1', heat: 30, topic: 'x1', source: 'X' }),
+  ];
+  const regionQuotas = [
+    { min: 2, match: (a: StoredArticle) => a.region === 'cn' },
+    { min: 2, match: (a: StoredArticle) => a.region !== 'cn' },
+    { min: 1, match: (a: StoredArticle) => a.source === 'X' },
+  ];
+  assert.deepEqual(
+    selectDiverse(regional, 4, regionQuotas).map((a) => a.title),
+    ['cn1', 'cn2', 'g1', 'x1'],
+  );
+  // 国外候选不够时由国内补足 / China fills in when global candidates run short
+  assert.equal(selectDiverse(regional.slice(0, 4), 4, regionQuotas).length, 4);
+
+  const prolific = [90, 85, 80].map((heat, i) => makeStored({ title: `p${i}`, heat, topic: `p${i}`, source: 'IT之家' }));
+  assert.deepEqual(
+    selectDiverse([...prolific, makeStored({ title: 'tc', heat: 10, topic: 'tc' })], 3, [], 2).map((a) => a.title),
+    ['p0', 'p1', 'tc'],
+  );
 });
