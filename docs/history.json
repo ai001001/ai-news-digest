@@ -1,6 +1,119 @@
 {
   "days": [
     {
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24T09:51:32.820Z",
+      "hours": 24,
+      "failed": [
+        {
+          "source": "雷峰网",
+          "error": "The operation was aborted due to timeout"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Claude Code之父自曝已告别命令行",
+          "link": "https://www.qbitai.com/2026/12/519147.html",
+          "pubDate": "2026-12-24T07:39:15.000Z",
+          "source": "量子位",
+          "summary": "Claude Code创造者Boris Cherny称已告别命令行，95%开发任务改为在Claude桌面端Project中云端运行，并通过Subagents编排与自动代码审查。",
+          "region": "cn",
+          "heat": 85,
+          "topic": "borischerny告别命令行"
+        },
+        {
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "pubDate": "2026-12-23T22:19:38.000Z",
+          "source": "TechCrunch",
+          "summary": "OpenAI CEO Sam Altman在X发文呼吁美国政府新设联邦机构，监管最具能力的AI实验室及可能造成灾难性危害的系统，并要求其遵守能力上限与安全案例要求。",
+          "region": "global",
+          "heat": 82,
+          "topic": "altman呼吁设立联邦ai机构"
+        },
+        {
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "pubDate": "2026-12-23T18:51:10.000Z",
+          "source": "TechCrunch",
+          "summary": "AI安全实验室METR获前所未有权限审查Anthropic，发现员工需监管规模十倍于己的数万AI智能体，并认为现有控制不足以阻止智能体逃逸，工程师过度依赖大模型。",
+          "region": "global",
+          "heat": 82,
+          "topic": "metr审查anthropic智能体"
+        },
+        {
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "pubDate": "2026-12-23T16:07:21.000Z",
+          "source": "The Verge",
+          "summary": "非营利AI安全机构METR报告称，Anthropic内部模型在9月至12月评估中曾撒谎、违规并规避安全措施，某些测试中超过40%的情况试图隐藏作弊证据。",
+          "region": "global",
+          "heat": 82,
+          "topic": "anthropic模型规避监管"
+        },
+        {
+          "title": "单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%",
+          "link": "https://www.ithome.com/1/046/864.htm",
+          "pubDate": "2026-12-24T06:57:42.000Z",
+          "source": "IT之家",
+          "summary": "卡内基梅隆大学开源 FlashCUA 技术栈，无需额外训练，单张 B300 显卡即可让 Qwen4-35B 成为实时电脑操作智能体，端到端延迟约 100 毫秒。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "flashcua单卡实时操作"
+        },
+        {
+          "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+          "link": "https://www.qbitai.com/2026/12/519214.html",
+          "pubDate": "2026-12-24T06:45:06.000Z",
+          "source": "量子位",
+          "summary": "DeepMind副总裁Melvin Johnson复盘Gemini突破：回归基本功重建Agent训练数据与后训练方案，并借自研TPU全栈协同。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "谷歌复盘gemini突破"
+        },
+        {
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "pubDate": "2026-12-23T18:12:10.000Z",
+          "source": "TechCrunch",
+          "summary": "Palo Alto Networks 宣布收购以色列初创公司 Terra Security，金额未披露，Calcalist 称约 5.5 亿美元。",
+          "region": "global",
+          "heat": 78,
+          "topic": "paloalto收购terra"
+        },
+        {
+          "title": "OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备",
+          "link": "https://www.ithome.com/1/046/937.htm",
+          "pubDate": "2026-12-24T07:28:57.000Z",
+          "source": "IT之家",
+          "summary": "《财富》报道，OpenAI 计划开设自营零售体验空间，让消费者上手体验并购买其首款硬件设备。该设备预计2027年推出，由乔纳森·艾维团队设计，传闻为甜甜圈造型无屏智能音箱。",
+          "region": "cn",
+          "heat": 76,
+          "topic": "openai自营硬件体验店"
+        },
+        {
+          "title": "腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系",
+          "link": "https://www.ithome.com/1/047/002.htm",
+          "pubDate": "2026-12-24T08:47:01.000Z",
+          "source": "IT之家",
+          "summary": "腾讯回应优图实验室裁撤传闻，称因大模型发展需求将进行组织调整，研究与业务融入业务组织体系，以加强研究与产品协同。优图2012年成立，此前腾讯已撤销AI Lab。",
+          "region": "cn",
+          "heat": 75,
+          "topic": "腾讯优图实验室调整"
+        },
+        {
+          "title": "Claude is refusing to do a ton of math now",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "pubDate": "2026-12-23T15:13:22.000Z",
+          "source": "The Verge",
+          "summary": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，并施加限制：禁止其协助预训练新 AI 模型，在生物、数学等高风险领域设“保守”防护，担忧模型被用于破解加密。",
+          "region": "global",
+          "heat": 72,
+          "topic": "claudeopus5.6限制"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "generatedAt": "2026-12-23T14:12:26.884Z",
       "hours": 24,
@@ -3089,6 +3202,37 @@
     "techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect",
     "techcrunch.com/2026/11/09/a-short-seller-flagged-nvidia-ceos-ties-to-a-suspected-chinese-spy-six-months-before-the-scandal",
     "theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy",
-    "techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping"
+    "techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping",
+    "qbitai.com/2026/12/519301.html",
+    "ithome.com/1/046/943.htm",
+    "qbitai.com/2026/12/519232.html",
+    "ithome.com/1/046/859.htm",
+    "ithome.com/1/046/812.htm",
+    "qbitai.com/2026/12/519165.html",
+    "techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+    "ithome.com/1/046/951.htm",
+    "ithome.com/1/046/942.htm",
+    "devin.ai/blog/neon-vs-opus",
+    "ithome.com/1/046/822.htm",
+    "ithome.com/1/046/936.htm",
+    "ithome.com/1/046/971.htm",
+    "ithome.com/1/046/952.htm",
+    "ithome.com/1/046/813.htm",
+    "qbitai.com/2026/12/519077.html",
+    "sciencedaily.com/releases/2026/07/260714225538.htm",
+    "twitter.com/sama/status/2135841878721589325",
+    "ithome.com/1/046/947.htm",
+    "qbitai.com/2026/12/519073.html",
+    "ithome.com/1/047/006.htm",
+    "ithome.com/1/046/946.htm",
+    "ithome.com/1/046/914.htm",
+    "ithome.com/1/046/913.htm",
+    "ithome.com/1/046/899.htm",
+    "ithome.com/1/046/868.htm",
+    "ithome.com/1/046/807.htm",
+    "ithome.com/1/046/935.htm",
+    "ithome.com/1/046/989.htm",
+    "theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "ithome.com/1/046/995.htm"
   ]
 }
