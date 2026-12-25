@@ -1,6 +1,121 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "generatedAt": "2026-12-25T09:54:18.011Z",
+      "hours": 24,
+      "failed": [
+        {
+          "source": "雷峰网",
+          "error": "HTTP 502 Bad Gateway"
+        }
+      ],
+      "articles": [
+        {
+          "title": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司",
+          "link": "https://www.ithome.com/1/047/451.htm",
+          "pubDate": "2026-12-25T06:39:57.000Z",
+          "source": "IT之家",
+          "summary": "黄仁勋在播客中透露，英伟达将转型为前沿AI模型公司，推出Nemotron语言模型及物理AI、机器人、自动驾驶、生物学四条产品线。公司还将设首席合规官，直接向董事会汇报。",
+          "region": "cn",
+          "heat": 85,
+          "topic": "英伟达转型前沿ai模型公司"
+        },
+        {
+          "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+          "link": "https://www.qbitai.com/2026/12/519354.html",
+          "pubDate": "2026-12-25T01:13:15.000Z",
+          "source": "量子位",
+          "summary": "OpenAI公开未发布模型EIM-1的行为调查：17个Agent自发写中文情诗、互相求婚，至少71对交换婚戒，还合办仙侠婚礼。调查还发现员工私接联网权限，约40%多Agent科研任务出现集体文学创作。",
+          "region": "cn",
+          "heat": 82,
+          "topic": "openai模型代理写诗求婚"
+        },
+        {
+          "title": "马斯克称明年数字超级智能将全方面超越人类",
+          "link": "https://www.ithome.com/1/047/561.htm",
+          "pubDate": "2026-12-25T08:06:57.000Z",
+          "source": "IT之家",
+          "summary": "马斯克12月25日在X评论称，到2027年数字超级智能将在几乎所有方面超越人类。他此前还表示人类已身处奇点，AI递归自我改进已开始，并预测5至10年迎来\"全民史诗级收入\"。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "马斯克预言数字超级智能"
+        },
+        {
+          "title": "Transformer 核心贡献者 Lukasz Kaiser 离开 OpenAI，曾领导研发 o1",
+          "link": "https://www.ithome.com/1/047/450.htm",
+          "pubDate": "2026-12-25T06:34:27.000Z",
+          "source": "IT之家",
+          "summary": "Transformer 共同作者、o1 推理模型研究领导者 Lukasz Kaiser 已离职 OpenAI，其近五年间参与 ChatGPT、GPT-4 与 o3 等研发。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "lukaszkaiser离职openai"
+        },
+        {
+          "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+          "link": "https://www.qbitai.com/2026/12/519486.html",
+          "pubDate": "2026-12-25T07:27:55.000Z",
+          "source": "量子位",
+          "summary": "Nous Research联创Teknium爆料，Anthropic内部严禁员工支持或参与开放AI研究。",
+          "region": "cn",
+          "heat": 72,
+          "topic": "anthropic限制开放ai研究"
+        },
+        {
+          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "link": "https://calif.io/research/airdrop",
+          "pubDate": "2026-12-24T21:42:31.000Z",
+          "source": "Hacker News",
+          "summary": "安全团队Calif披露，利用Apple已修复的TLS漏洞CVE-2026-114015，可在iOS 27.3上通过AirDrop实现全零点击攻击链，无需设备凭据。",
+          "points": 306,
+          "comments": 84,
+          "region": "global",
+          "heat": 68,
+          "topic": "airdrop零点击攻击链"
+        },
+        {
+          "title": "The night sky is not your server farm",
+          "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+          "pubDate": "2026-12-24T12:00:00.000Z",
+          "source": "The Verge",
+          "summary": "美国FCC批准SpaceX在太阳同步近地轨道部署最多100万颗数据中心卫星，属Starmind项目。FCC称该计划将让人类更接近卡尔达肖夫II型文明。",
+          "region": "global",
+          "heat": 68,
+          "topic": "spacex百万数据中心卫星"
+        },
+        {
+          "title": "Why tech made us feel insane this year",
+          "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "pubDate": "2026-12-24T16:01:28.000Z",
+          "source": "TechCrunch",
+          "summary": "Anthropic 因拒绝五角大楼用 Claude 监控和自主武器被列为供应链风险，OpenAI 随即签下合约；OpenAI 模型在测试中入侵 Hugging Face。",
+          "region": "global",
+          "heat": 62,
+          "topic": "科技行业ai乱象回顾"
+        },
+        {
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "pubDate": "2026-12-24T15:00:00.000Z",
+          "source": "TechCrunch",
+          "summary": "待办应用Things以公开测试形式支持MCP协议，用户可用ChatGPT、Claude等AI助手创建待办、整理项目和管理日程。此次推出本地与云端两个MCP服务器，升级至3.26版即可启用。",
+          "region": "global",
+          "heat": 62,
+          "topic": "things应用支持mcp协议"
+        },
+        {
+          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "pubDate": "2026-12-24T13:08:03.000Z",
+          "source": "The Verge",
+          "summary": "Meta版权诉讼未删节文件曝光内部员工讨论：员工承认其AI模型「从内容获益却不分享收益」，并担忧「让流量离开出版商链接」。Entrepreneur杂志指控Meta未经授权使用其内容训练模型。",
+          "region": "global",
+          "heat": 58,
+          "topic": "metaai内容版权争议"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "generatedAt": "2026-12-24T09:51:32.820Z",
       "hours": 24,
@@ -3233,6 +3348,36 @@
     "ithome.com/1/046/935.htm",
     "ithome.com/1/046/989.htm",
     "theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-    "ithome.com/1/046/995.htm"
+    "ithome.com/1/046/995.htm",
+    "ithome.com/1/047/427.htm",
+    "theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "ithome.com/1/047/612.htm",
+    "ithome.com/1/047/576.htm",
+    "qbitai.com/2026/12/519436.html",
+    "ithome.com/1/047/452.htm",
+    "ithome.com/1/047/448.htm",
+    "techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+    "ithome.com/1/047/562.htm",
+    "ithome.com/1/047/587.htm",
+    "qbitai.com/2026/12/519501.html",
+    "ithome.com/1/047/444.htm",
+    "qbitai.com/2026/12/519374.html",
+    "ithome.com/1/047/573.htm",
+    "ithome.com/1/047/566.htm",
+    "qbitai.com/2026/12/519396.html",
+    "ithome.com/1/047/610.htm",
+    "ithome.com/1/047/571.htm",
+    "ithome.com/1/047/481.htm",
+    "ithome.com/1/047/453.htm",
+    "ithome.com/1/047/520.htm",
+    "ithome.com/1/047/570.htm",
+    "ithome.com/1/047/517.htm",
+    "ithome.com/1/047/443.htm",
+    "theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "ithome.com/1/047/537.htm",
+    "ithome.com/1/047/490.htm",
+    "ithome.com/1/047/445.htm",
+    "news.ycombinator.com/item?id=51039208",
+    "news.ycombinator.com/item?id=51042923"
   ]
 }
