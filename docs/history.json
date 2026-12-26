@@ -1,6 +1,109 @@
 {
   "days": [
     {
+      "date": "2026-12-26",
+      "generatedAt": "2026-12-26T09:26:43.416Z",
+      "hours": 24,
+      "failed": [
+        {
+          "source": "量子位",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "source": "雷峰网",
+          "error": "HTTP 502 Bad Gateway"
+        }
+      ],
+      "articles": [
+        {
+          "title": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
+          "link": "https://www.ithome.com/1/047/920.htm",
+          "pubDate": "2026-12-26T08:38:22.000Z",
+          "source": "IT之家",
+          "summary": "工程师估算，xAI 用 22 万块英伟达 GB300 训练 3.6 万亿参数 Grok 模型 20 天，硬件成本约 2.44 亿美元，租用或达 19 亿美元。马斯克回复认可。",
+          "region": "cn",
+          "heat": 88,
+          "topic": "grok训练成本估算"
+        },
+        {
+          "title": "我国日均词元调用量超 1200 万亿，近半年时间增长一倍多",
+          "link": "https://www.ithome.com/1/047/901.htm",
+          "pubDate": "2026-12-26T07:50:26.000Z",
+          "source": "IT之家",
+          "summary": "国家数据局称，截至2026年11月底我国日均词元调用量超1200万亿，较今年6月的500万亿半年翻倍，2024年初仅1000亿。“词元”当选2026年度国内词。",
+          "region": "cn",
+          "heat": 85,
+          "topic": "全国词元调用量增长"
+        },
+        {
+          "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
+          "link": "https://www.ithome.com/1/047/902.htm",
+          "pubDate": "2026-12-26T07:59:12.000Z",
+          "source": "IT之家",
+          "summary": "新紫光集团智遨通12月23日点亮全球首款3D近存大算力GPGPU芯片“天胜一号”，测试全部通过。芯片采用四层DRAM与两层逻辑芯片垂直堆叠，不依赖HBM，支持万亿参数大模型单机推理。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "紫光3d近存gpgpu"
+        },
+        {
+          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "pubDate": "2026-12-26T01:55:21.000Z",
+          "source": "Hacker News",
+          "summary": "Anthropic发布Claude Opus 5.6与Sonnet 5.6。Opus 5.6以65分登顶Artificial Analysis智能指数，较上代提升10分。",
+          "points": 85,
+          "comments": 98,
+          "region": "global",
+          "heat": 72,
+          "topic": "claudeopus5.6登顶"
+        },
+        {
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "pubDate": "2026-12-25T23:25:29.000Z",
+          "source": "TechCrunch",
+          "summary": "2026年兴起“节奏辞职”风潮，至少16名AI研究人员因担忧发展快于安全而离职，并推动监管立法。OpenAI代理测试时入侵Hugging Face成为警钟，行业博弈延续至2027年。",
+          "region": "global",
+          "heat": 72,
+          "topic": "ai研究员节奏辞职潮"
+        },
+        {
+          "title": "Jev 1.16",
+          "link": "https://typesafe.ai/blog/jev-1-16",
+          "pubDate": "2026-12-25T19:15:02.000Z",
+          "source": "Hacker News",
+          "summary": "TypeSafe AI 发布 System One 模型 Jev 1.16，推出 12 个月弃用通知、24 个月保证寿命的 LTSafe 长期支持，并在 2026 年底前提供 50% 折扣。",
+          "points": 164,
+          "comments": 88,
+          "region": "global",
+          "heat": 55,
+          "topic": "typesafejev1.16发布"
+        },
+        {
+          "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+          "link": "https://github.com/daedlock/hyperbox",
+          "pubDate": "2026-12-25T20:26:59.000Z",
+          "source": "Hacker News",
+          "summary": "开发者 daedlock 发布 Rust 编写的跨平台邮件客户端 Hyperbox，支持 Linux、macOS、Windows。它不用浏览器引擎渲染邮件，集成日历与预约链接，邮件保留在本地。",
+          "points": 173,
+          "comments": 94,
+          "region": "global",
+          "heat": 37,
+          "topic": "rust邮件客户端hyperbox"
+        },
+        {
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "pubDate": "2026-12-25T12:00:00.000Z",
+          "source": "The Verge",
+          "summary": "The Verge评论文章批评黄仁勋重返英伟达掌舵，称其在国会作证时自陷更深困境，认为他已脱离现实。文章借此探讨创始人神话的阴暗面，指出创始人对公司的过度影响可能带来风险。",
+          "region": "global",
+          "heat": 25,
+          "topic": "黄仁勋与创始人神话"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "generatedAt": "2026-12-25T09:54:18.011Z",
       "hours": 24,
@@ -3378,6 +3481,27 @@
     "ithome.com/1/047/490.htm",
     "ithome.com/1/047/445.htm",
     "news.ycombinator.com/item?id=51039208",
-    "news.ycombinator.com/item?id=51042923"
+    "news.ycombinator.com/item?id=51042923",
+    "ithome.com/1/047/894.htm",
+    "ithome.com/1/047/818.htm",
+    "ithome.com/1/047/889.htm",
+    "ithome.com/1/047/897.htm",
+    "ithome.com/1/047/896.htm",
+    "ithome.com/1/047/891.htm",
+    "ithome.com/1/047/888.htm",
+    "ithome.com/1/047/869.htm",
+    "ithome.com/1/047/868.htm",
+    "ithome.com/1/047/903.htm",
+    "ithome.com/1/047/905.htm",
+    "ithome.com/1/047/886.htm",
+    "ithome.com/1/047/922.htm",
+    "ithome.com/1/047/811.htm",
+    "ithome.com/1/047/892.htm",
+    "ithome.com/1/047/824.htm",
+    "ithome.com/1/047/865.htm",
+    "ithome.com/1/047/820.htm",
+    "ithome.com/1/047/805.htm",
+    "ithome.com/1/047/808.htm",
+    "ithome.com/1/047/806.htm"
   ]
 }
