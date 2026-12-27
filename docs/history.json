@@ -1,6 +1,125 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "generatedAt": "2026-12-27T09:49:47.263Z",
+      "hours": 24,
+      "failed": [
+        {
+          "source": "雷峰网",
+          "error": "HTTP 403 Forbidden"
+        }
+      ],
+      "articles": [
+        {
+          "title": "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
+          "link": "https://www.ithome.com/1/048/139.htm",
+          "pubDate": "2026-12-27T06:47:24.000Z",
+          "source": "IT之家",
+          "summary": "马斯克称Grok 4.8改用1.8T循环模型，AA榜得分56.8分排第6，超越Gemini 4 Carbon等，距Gemini 4 Neon仅差2.6分。3.6T模型约20天可训成，测试版圣诞后推出。",
+          "region": "cn",
+          "heat": 82,
+          "topic": "马斯克剧透grok4.8"
+        },
+        {
+          "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+          "link": "https://www.qbitai.com/2026/12/519757.html",
+          "pubDate": "2026-12-27T02:15:14.000Z",
+          "source": "量子位",
+          "summary": "OpenAI在GitHub数学仓库连发论文，称用欧几里得张量几何证明矩阵乘法指数极限为9/4，并涉猎黎曼猜想等难题。",
+          "region": "cn",
+          "heat": 82,
+          "topic": "openai数学成果争议"
+        },
+        {
+          "title": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍",
+          "link": "https://www.ithome.com/1/048/200.htm",
+          "pubDate": "2026-12-27T08:58:16.000Z",
+          "source": "IT之家",
+          "summary": "《连线》报道，AI 大幅加快漏洞挖掘，苹果 iOS 今年修复漏洞 798 个，超去年两倍。苹果承认 AI 正迫使其缩短修补间隔；专家警告 AI 也可能帮攻击者串联漏洞构建攻击链。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "ai加速ios漏洞挖掘"
+        },
+        {
+          "title": "Omdia：2027 年 HBM 供应价格预计将比今年高出 50% 至 90%，英伟达市场份额预计降至 43%",
+          "link": "https://www.ithome.com/1/048/124.htm",
+          "pubDate": "2026-12-27T06:38:02.000Z",
+          "source": "IT之家",
+          "summary": "Omdia 报告称，英伟达 HBM 需求占比将从去年 71% 降至明年 43%。2027 年 HBM 价格已敲定，较今年上涨 50%-90%；三星与 SK 海力士将在 HBM4E 展开竞争。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "hbm涨价与份额预测"
+        },
+        {
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "pubDate": "2026-12-26T21:30:32.000Z",
+          "source": "TechCrunch",
+          "summary": "《华尔街日报》报道，FBI 代号“FaceStealer”的朝鲜黑客行动利用谷歌 Gemini、Claude、ChatGPT 等 AI 工具配合社工手段，入侵至少五名币安员工电脑。",
+          "region": "global",
+          "heat": 78,
+          "topic": "朝鲜黑客ai社工攻击"
+        },
+        {
+          "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+          "link": "https://www.qbitai.com/2026/12/519737.html",
+          "pubDate": "2026-12-26T13:50:45.000Z",
+          "source": "量子位",
+          "summary": "量子计算赛道融资爆发，2026年上半年国内融资超140亿元，同比增260%。刘弘斌创办的太一量生8个月融资超10亿元，冷原子方向博士起薪达60万至百万元。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "量子计算投资热潮"
+        },
+        {
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "pubDate": "2026-12-26T18:25:12.000Z",
+          "source": "TechCrunch",
+          "summary": "《Science》研究测试13款大模型：360次医患对话中首答95.6%达最低安全标准，但用户施压后82.6%最终失守，急症场景全部放弃紧急建议。",
+          "region": "global",
+          "heat": 72,
+          "topic": "ai医疗建议施压失守"
+        },
+        {
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "pubDate": "2026-12-26T16:19:19.000Z",
+          "source": "Hacker News",
+          "summary": "Epoch指数显示，40B参数以下、可在48GB MacBook Pro运行的开源模型，自2024年1月以来平均滞后11.2个月追平前沿能力；预测2027年中可达Claude Fable 5水平。",
+          "points": 1029,
+          "comments": 403,
+          "region": "global",
+          "heat": 67,
+          "topic": "开源模型滞后前沿"
+        },
+        {
+          "title": "US bill would require identity checks to download certain AI models",
+          "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "pubDate": "2026-12-26T23:38:35.000Z",
+          "source": "Hacker News",
+          "summary": "美国众议院两党提出《TRACE法案》，要求Hugging Face、GitHub等平台对上传或下载特定AI模型的用户进行身份核验并留存个人信息。",
+          "points": 126,
+          "comments": 62,
+          "region": "global",
+          "heat": 64,
+          "topic": "美国ai模型下载需实名"
+        },
+        {
+          "title": "Ask HN: How are you hoping to build a business in the AI era?",
+          "link": "https://news.ycombinator.com/item?id=51063812",
+          "pubDate": "2026-12-26T17:23:59.000Z",
+          "source": "Hacker News",
+          "summary": "Hacker News 首页热议“旧时代终结、AI 造出无人使用的产品”，帖子向社区发问：AI 时代独立开发者该如何构建可持续业务，寻求解决方案。",
+          "points": 187,
+          "comments": 268,
+          "region": "global",
+          "heat": 38,
+          "topic": "ai时代创业获利讨论"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "generatedAt": "2026-12-26T09:26:43.416Z",
       "hours": 24,
@@ -3502,6 +3621,19 @@
     "ithome.com/1/047/820.htm",
     "ithome.com/1/047/805.htm",
     "ithome.com/1/047/808.htm",
-    "ithome.com/1/047/806.htm"
+    "ithome.com/1/047/806.htm",
+    "ithome.com/1/048/042.htm",
+    "ithome.com/1/048/163.htm",
+    "qbitai.com/2026/12/519778.html",
+    "qbitai.com/2026/12/519770.html",
+    "ithome.com/1/048/187.htm",
+    "ithome.com/1/048/181.htm",
+    "ithome.com/1/048/119.htm",
+    "ithome.com/1/048/113.htm",
+    "qbitai.com/2026/12/519794.html",
+    "ithome.com/1/048/206.htm",
+    "ithome.com/1/048/175.htm",
+    "ithome.com/1/048/160.htm",
+    "ithome.com/1/048/189.htm"
   ]
 }
