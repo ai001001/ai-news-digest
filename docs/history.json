@@ -1,6 +1,121 @@
 {
   "days": [
     {
+      "date": "2026-12-29",
+      "generatedAt": "2026-12-29T10:26:18.200Z",
+      "hours": 24,
+      "failed": [
+        {
+          "source": "雷峰网",
+          "error": "HTTP 403 Forbidden"
+        }
+      ],
+      "articles": [
+        {
+          "title": "公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险",
+          "link": "https://www.ithome.com/1/049/169.htm",
+          "pubDate": "2026-12-29T07:57:39.000Z",
+          "source": "IT之家",
+          "summary": "公安部刑侦局12月29日通报，黑客借助AI扫描企业OA、ERP漏洞并伪造付款指令，入侵多家支付机构银企直联端口，已致企业账户资金被盗。公安机关提示企事业单位立即排查风险。",
+          "region": "cn",
+          "heat": 88,
+          "topic": "ai攻击银企直联资金被盗"
+        },
+        {
+          "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+          "link": "https://www.qbitai.com/2026/12/520014.html",
+          "pubDate": "2026-12-29T04:56:02.000Z",
+          "source": "量子位",
+          "summary": "OpenAI 给 Codex Cloud 补齐 iOS 应用实时交互预览，ChatGPT Plus、Pro 和 Business 用户可直接在 iPhone/iPad 上云端生成并预览 App。",
+          "region": "cn",
+          "heat": 85,
+          "topic": "openaicodexios开发预览"
+        },
+        {
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "pubDate": "2026-12-28T15:13:10.000Z",
+          "source": "The Verge",
+          "summary": "特朗普称不会签署限制中国获取AI芯片的出口管制法案，但仍将让其自动成法。该法案由国会全票通过，禁止向中国出售英伟达最先进的Blackwell芯片。",
+          "region": "global",
+          "heat": 82,
+          "topic": "特朗普放行对华ai芯片限制"
+        },
+        {
+          "title": "Anthropic 承认 Claude Desktop 反欺诈检测测试：仅涉及不到 10% 个人账号，正在删除已收集数据",
+          "link": "https://www.ithome.com/1/049/283.htm",
+          "pubDate": "2026-12-29T09:45:00.000Z",
+          "source": "IT之家",
+          "summary": "Anthropic 宣布已关闭 Claude Desktop 反欺诈检测测试并删除所收集数据。测试覆盖不到 10% 个人账号，未读聊天和文档内容；公司承认代码访问范围超出测试所需。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "anthropic反欺诈测试争议"
+        },
+        {
+          "title": "摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补",
+          "link": "https://www.ithome.com/1/049/227.htm",
+          "pubDate": "2026-12-29T08:43:38.000Z",
+          "source": "IT之家",
+          "summary": "摩尔线程创始人张建中在MUSA开发者大会上称，中美AI算力比为1:7，差距须靠芯片填补。大会同时发布S6000 GPU、十万卡夸娥3.0智算集群等新品。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "张建中谈中美ai算力差距"
+        },
+        {
+          "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+          "link": "https://www.qbitai.com/2026/12/520025.html",
+          "pubDate": "2026-12-29T06:47:36.000Z",
+          "source": "量子位",
+          "summary": "Sand.ai开源旗舰视频模型MAGI-2，开放4820亿参数权重和推理代码。该模型以1165 Elo登顶AA图生视频盲测榜，首日获沐曦、摩尔线程等国产芯片及社区适配。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "sand.ai开源视频模型magi-2"
+        },
+        {
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "pubDate": "2026-12-28T22:30:28.000Z",
+          "source": "TechCrunch",
+          "summary": "MIT与微软研究显示，用AI的科技公司大幅减少初级程序员招聘，资深岗位稳定。安全漏洞激增推动网络安全需求，美劳工统计局预测未来十年信息安全分析师就业增长21%。",
+          "region": "global",
+          "heat": 72,
+          "topic": "ai加剧初级岗位与安全焦虑"
+        },
+        {
+          "title": "Can a word-guessing game keep AI under control?",
+          "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "pubDate": "2026-12-28T21:27:00.000Z",
+          "source": "TechCrunch",
+          "summary": "OpenAI提议用困惑度衡量并限制前沿模型能力，METR却发现GPT-4o与o1基座模型困惑度相同、推理能力却迥异。OpenAI与Anthropic相继公布数据，欲为AI研发速度设共同上限。",
+          "region": "global",
+          "heat": 72,
+          "topic": "openai用困惑度限ai能力"
+        },
+        {
+          "title": "The year AI broke our faith in the written world",
+          "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "pubDate": "2026-12-28T12:30:00.000Z",
+          "source": "The Verge",
+          "summary": "生成式AI写作已渗入网文、报纸评论与文学刊物，出版商下架疑似AI作品，文学奖颁给可能由大模型生成的稿件。2023年成立的检测公司Pangram以重建信任为使命，却被指成信任撕裂的象征。",
+          "region": "global",
+          "heat": 68,
+          "topic": "ai写作冲击人类文字信任"
+        },
+        {
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "pubDate": "2026-12-28T18:06:20.000Z",
+          "source": "Hacker News",
+          "summary": "Mistral AI披露安全事件：攻击者11月初未授权访问部分Vibe沙盒，公司12月24日起通知客户轮换可能泄露的密钥与凭据。Mistral称数小时内控制影响并下线环境，但无法确认数据是否被复制。",
+          "points": 164,
+          "comments": 26,
+          "region": "global",
+          "heat": 65,
+          "topic": "mistralai沙盒安全事件"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "generatedAt": "2026-12-28T10:51:54.393Z",
       "hours": 24,
@@ -3776,6 +3891,26 @@
     "news.ycombinator.com/item?id=51083345",
     "ithome.com/1/048/619.htm",
     "ithome.com/1/048/635.htm",
-    "qbitai.com/2026/12/519809.html"
+    "qbitai.com/2026/12/519809.html",
+    "ithome.com/1/049/134.htm",
+    "ithome.com/1/049/101.htm",
+    "ithome.com/1/049/231.htm",
+    "ithome.com/1/049/223.htm",
+    "ithome.com/1/049/102.htm",
+    "ithome.com/1/049/099.htm",
+    "ithome.com/1/049/275.htm",
+    "qbitai.com/2026/12/519988.html",
+    "ithome.com/1/049/247.htm",
+    "ithome.com/1/049/165.htm",
+    "ithome.com/1/049/156.htm",
+    "ithome.com/1/049/107.htm",
+    "ithome.com/1/049/087.htm",
+    "ithome.com/1/049/229.htm",
+    "ithome.com/1/049/280.htm",
+    "ithome.com/1/049/166.htm",
+    "emeraldbook.org/news/dec-2526-2",
+    "theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+    "theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
   ]
 }
