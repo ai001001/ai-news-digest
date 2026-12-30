@@ -1,6 +1,119 @@
 {
   "days": [
     {
+      "date": "2026-12-30",
+      "generatedAt": "2026-12-30T10:19:25.098Z",
+      "hours": 24,
+      "failed": [
+        {
+          "source": "雷峰网",
+          "error": "HTTP 403 Forbidden"
+        }
+      ],
+      "articles": [
+        {
+          "title": "华尔街预计美国五大科技巨头明年资本支出达 1.2 万亿美元，超标普 500 其余企业总和",
+          "link": "https://www.ithome.com/1/049/863.htm",
+          "pubDate": "2026-12-30T08:52:20.000Z",
+          "source": "IT之家",
+          "summary": "华尔街预计，亚马逊、Alphabet、Meta、微软和甲骨文2027年资本支出合计达1.2万亿美元，超过标普500其余企业总和，资金主要用于数据中心和英伟达GPU。",
+          "region": "cn",
+          "heat": 88,
+          "topic": "五大科技巨头资本支出"
+        },
+        {
+          "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+          "link": "https://www.qbitai.com/2026/12/520085.html",
+          "pubDate": "2026-12-30T06:06:28.000Z",
+          "source": "量子位",
+          "summary": "12月30日，阿里发布Qwen-Audio-4系列语音模型，含实时交互、语音合成与语音识别三款。其TTS登顶Artificial Analysis全球语音合成榜第一，部分后训练在平头哥真武芯片完成。",
+          "region": "cn",
+          "heat": 88,
+          "topic": "阿里qwen-audio-4语音模型"
+        },
+        {
+          "title": "阿里千问发布 Qwen-Image-3.5 模型：生图编辑一体化，百轮操作稳如初",
+          "link": "https://www.ithome.com/1/049/815.htm",
+          "pubDate": "2026-12-30T08:04:43.000Z",
+          "source": "IT之家",
+          "summary": "阿里巴巴千问发布 Qwen-Image-3.5 图像生成与编辑一体模型，支持文生图、图生图及百轮连续编辑，最多输入 10 张参考图。",
+          "region": "cn",
+          "heat": 82,
+          "topic": "阿里qwen-image-3.5发布"
+        },
+        {
+          "title": "字节跳动 UI-TARS 被曝 CVSS 10.0 满分漏洞，攻击者可远程执行命令",
+          "link": "https://www.ithome.com/1/049/807.htm",
+          "pubDate": "2026-12-30T07:50:04.000Z",
+          "source": "IT之家",
+          "summary": "字节跳动开源项目 UI-TARS-desktop 的 MCP 服务器被曝 CVSS 10.0 满分漏洞，攻击者可未授权远程执行系统命令，且已在野外被利用。",
+          "region": "cn",
+          "heat": 82,
+          "topic": "字节ui-tars满分漏洞"
+        },
+        {
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "pubDate": "2026-12-29T20:15:00.000Z",
+          "source": "TechCrunch",
+          "summary": "小鹏CEO何小鹏向TechCrunch表示，预计人形机器人业务将在三四年内比汽车业务更盈利，公司计划2027年1月量产IRON人形机器人，并称其将成为第三增长引擎。",
+          "region": "global",
+          "heat": 72,
+          "topic": "小鹏人形机器人盈利"
+        },
+        {
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "pubDate": "2026-12-29T16:05:00.000Z",
+          "source": "TechCrunch",
+          "summary": "英伟达近年大举投资超100家AI初创公司，2024至2026年分别参与54、67、139笔交易，覆盖AI实验室与机器人等领域。",
+          "region": "global",
+          "heat": 72,
+          "topic": "英伟达投资ai初创盘点"
+        },
+        {
+          "title": "PlayStation has been training AI on your personal data for months",
+          "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "pubDate": "2026-12-29T13:57:14.000Z",
+          "source": "The Verge",
+          "summary": "索尼上周才通知PlayStation用户更新隐私政策，但条款显示其已自12月26日起自动收集个人数据用于训练AI与机器学习模型，变更自9月29日生效，即近几个月在未告知情况下训练AI。",
+          "region": "global",
+          "heat": 72,
+          "topic": "playstation偷训ai"
+        },
+        {
+          "title": "A guide to Congress’ big plans for Big Tech",
+          "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "pubDate": "2026-12-29T13:00:00.000Z",
+          "source": "The Verge",
+          "summary": "2026年中期选举后民主党拿下参众两院多数，1月3日将有机会推动大科技公司与AI监管立法，选举议题聚焦问责、可负担性，以及AI数据中心推高电费和科技富豪对政策的影响。",
+          "region": "global",
+          "heat": 72,
+          "topic": "国会大科技监管立法"
+        },
+        {
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "pubDate": "2026-12-29T13:00:00.000Z",
+          "source": "The Verge",
+          "summary": "The Verge 试用 Claude 办公套件一周后指出，其文档、表格、幻灯片工具可直接在聊天机器人内创建可分享文件，但将办公工具嵌入 AI 助手会加速职场内容同质化。",
+          "region": "global",
+          "heat": 68,
+          "topic": "claude办公套件评论"
+        },
+        {
+          "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+          "link": "https://www.qbitai.com/2026/12/520088.html",
+          "pubDate": "2026-12-30T06:13:28.000Z",
+          "source": "量子位",
+          "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势并升级榜单，新增编程开发、画面生成、实用提效三大场景分榜。平台已收录135个参测模型，00后创作者占比超五成。",
+          "region": "cn",
+          "heat": 55,
+          "topic": "b站ai测评趋势"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "generatedAt": "2026-12-29T10:26:18.200Z",
       "hours": 24,
@@ -3911,6 +4024,35 @@
     "emeraldbook.org/news/dec-2526-2",
     "theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
     "thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
-    "theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+    "theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "ithome.com/1/049/748.htm",
+    "ithome.com/1/049/823.htm",
+    "ithome.com/1/049/808.htm",
+    "ithome.com/1/049/799.htm",
+    "ithome.com/1/049/817.htm",
+    "ithome.com/1/049/814.htm",
+    "ithome.com/1/049/913.htm",
+    "ithome.com/1/049/854.htm",
+    "ithome.com/1/049/849.htm",
+    "ithome.com/1/049/826.htm",
+    "ithome.com/1/049/956.htm",
+    "ithome.com/1/049/805.htm",
+    "ithome.com/1/049/914.htm",
+    "theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "ithome.com/1/049/898.htm",
+    "ithome.com/1/049/843.htm",
+    "ithome.com/1/049/803.htm",
+    "ithome.com/1/049/710.htm",
+    "ithome.com/1/049/709.htm",
+    "techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+    "techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+    "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "ithome.com/1/049/920.htm",
+    "news.ycombinator.com/item?id=51109643",
+    "ithome.com/1/049/916.htm",
+    "techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+    "ithome.com/1/049/801.htm",
+    "claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829"
   ]
 }
