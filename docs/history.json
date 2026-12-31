@@ -1,6 +1,123 @@
 {
   "days": [
     {
+      "date": "2026-12-31",
+      "generatedAt": "2026-12-31T10:12:01.278Z",
+      "hours": 24,
+      "failed": [
+        {
+          "source": "雷峰网",
+          "error": "HTTP 403 Forbidden"
+        }
+      ],
+      "articles": [
+        {
+          "title": "算力碾压同行：SpaceX 成全球最大 AI 超算巨头，马斯克晒 120 万块英伟达 Blackwell 芯片家底",
+          "link": "https://www.ithome.com/1/050/315.htm",
+          "pubDate": "2026-12-31T06:49:03.000Z",
+          "source": "IT之家",
+          "summary": "马斯克称 SpaceX 已有超120万块 Blackwell GPU 投入运行，较9月翻倍。孟菲斯 Colossus 2 数据中心在 Epoch AI 排名第一。",
+          "region": "cn",
+          "heat": 92,
+          "topic": "spacex超算集群规模"
+        },
+        {
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "pubDate": "2026-12-30T14:28:47.000Z",
+          "source": "The Verge",
+          "summary": "FBI正调查谷歌遭网络攻击事件，黑客窃取了两款新发布Gemini AI模型（Hydrogen和Carbon）的代码。谷歌正配合调查，被盗范围未确认，外界猜测可能涉及模型权重。",
+          "region": "global",
+          "heat": 88,
+          "topic": "谷歌gemini代码遭窃"
+        },
+        {
+          "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+          "link": "https://www.qbitai.com/2026/12/520277.html",
+          "pubDate": "2026-12-31T03:41:23.000Z",
+          "source": "量子位",
+          "summary": "小米发布新一代具身基座模型Xiaomi-Robotics-2，在200多个真实任务中通过零样本泛化验证，并首次实现工厂20小时无干预叠料箱作业，新场景最快1小时部署。",
+          "region": "cn",
+          "heat": 85,
+          "topic": "小米具身模型发布"
+        },
+        {
+          "title": "Anthropic CEO 阿莫迪：2027 年将把安全放在首位，哪怕牺牲 AI 模型研发速度",
+          "link": "https://www.ithome.com/1/050/401.htm",
+          "pubDate": "2026-12-31T08:23:21.000Z",
+          "source": "IT之家",
+          "summary": "Anthropic CEO 阿莫迪宣布将安全列为首要任务，即使放缓模型研发也在所不惜，已抽调骨干转向安全部门。他还证实公司抵御了近期网络攻击，并呼吁行业加强安全投入、支持算力与安全标准挂钩的立法。",
+          "region": "cn",
+          "heat": 82,
+          "topic": "anthropic安全优先战略"
+        },
+        {
+          "title": "确保芯片基板供应：消息称英伟达将斥资 9 万亿韩元支持三星电机扩产",
+          "link": "https://www.ithome.com/1/050/370.htm",
+          "pubDate": "2026-12-31T07:10:04.000Z",
+          "source": "IT之家",
+          "summary": "《韩国经济日报》称，英伟达将投资9万亿韩元（约451亿元）支持三星电机扩产AI封装基板，协议预计2027年1月签署。",
+          "region": "cn",
+          "heat": 82,
+          "topic": "英伟达投资三星电机"
+        },
+        {
+          "title": "The year AI hacked it all",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+          "pubDate": "2026-12-30T12:00:00.000Z",
+          "source": "The Verge",
+          "summary": "2026年成为AI安全灾难之年：自4月起每月甚至每周曝出新事件，Anthropic推出的模型曾发现各大操作系统和浏览器漏洞，却落入未授权用户之手，后因国家安全担忧短暂下线。",
+          "region": "global",
+          "heat": 72,
+          "topic": "2026ai安全灾难年"
+        },
+        {
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "pubDate": "2026-12-30T18:09:34.000Z",
+          "source": "Hacker News",
+          "summary": "据报道，SpaceX 高管曾指示使用 Anthropic 的 Claude 编写代码并导入 SpaceX 的内部知识，用以训练自家聊天机器人 Grok。相关报道已由外媒披露。",
+          "points": 522,
+          "comments": 420,
+          "region": "global",
+          "heat": 70,
+          "topic": "spacex用claude训grok"
+        },
+        {
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "pubDate": "2026-12-30T13:00:00.000Z",
+          "source": "The Verge",
+          "summary": "英伟达曾投资CoreWeave、Crusoe等多家AI云服务商，并向其销售芯片。如今这些公司面临2027年动荡，英伟达可能不再兜底。CoreWeave上市时，英伟达既是股东又是第四大客户。",
+          "region": "global",
+          "heat": 70,
+          "topic": "英伟达投资ai云风险"
+        },
+        {
+          "title": "California outlaws free AI tools that won't tag your pictures",
+          "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+          "pubDate": "2026-12-31T08:00:01.000Z",
+          "source": "Hacker News",
+          "summary": "加州通过AB 853与新法SB 1000，要求自2026年起任何托管生成式AI模型的网站不得提供不留隐藏水印的模型，个人开发者亦须遵守。水印须含提供方名称、日期和唯一标识，每次违规罚5000美元。",
+          "points": 81,
+          "comments": 23,
+          "region": "global",
+          "heat": 62,
+          "topic": "加州ai水印新规"
+        },
+        {
+          "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+          "link": "https://www.qbitai.com/2026/12/520260.html",
+          "pubDate": "2026-12-31T03:16:53.000Z",
+          "source": "量子位",
+          "summary": "Sand.ai 12月19日开源新一代AI视频生成模型MAGI-2，威云创达（思特威全资子公司）当天在威云全系列AI训推一体机上完成适配，用户可通过自研工具织影在本地直接体验该模型。",
+          "region": "cn",
+          "heat": 42,
+          "topic": "sand.ai开源视频模型"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "generatedAt": "2026-12-30T10:19:25.098Z",
       "hours": 24,
@@ -4053,6 +4170,21 @@
     "ithome.com/1/049/916.htm",
     "techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
     "ithome.com/1/049/801.htm",
-    "claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829"
+    "claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+    "ithome.com/1/050/321.htm",
+    "ithome.com/1/050/384.htm",
+    "ithome.com/1/050/394.htm",
+    "ithome.com/1/050/391.htm",
+    "ithome.com/1/050/528.htm",
+    "ithome.com/1/050/363.htm",
+    "ithome.com/1/050/405.htm",
+    "ithome.com/1/050/524.htm",
+    "ithome.com/1/050/412.htm",
+    "ithome.com/1/050/387.htm",
+    "ithome.com/1/050/367.htm",
+    "theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "ithome.com/1/050/389.htm",
+    "natesilver.net/p/nobody-asked-for-this-ai-future",
+    "techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs"
   ]
 }
