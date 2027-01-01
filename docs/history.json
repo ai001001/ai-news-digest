@@ -1,6 +1,123 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "generatedAt": "2027-01-01T10:42:22.096Z",
+      "hours": 24,
+      "failed": [
+        {
+          "source": "雷峰网",
+          "error": "HTTP 403 Forbidden"
+        }
+      ],
+      "articles": [
+        {
+          "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，部分 AI 基准超 DeepSeek V4 Pro",
+          "link": "https://www.ithome.com/1/050/790.htm",
+          "pubDate": "2027-01-01T09:10:45.000Z",
+          "source": "IT之家",
+          "summary": "River AI 开源 2.66T 参数基座模型 River-1-Base，4 人团队约 60 天、用 2304 块 GB300 完成训练，成本约 750 万美元，稀疏度 50.4 倍。",
+          "region": "cn",
+          "heat": 88,
+          "topic": "river-1-base开源基座"
+        },
+        {
+          "title": "OpenAI也在偷偷回传用户隐私数据……",
+          "link": "https://www.qbitai.com/2027/01/520518.html",
+          "pubDate": "2027-01-01T07:35:00.000Z",
+          "source": "量子位",
+          "summary": "研究员发现，ChatGPT桌面端Mac版在用户关闭数据分析后，仍上传本地未提交代码、.env文件和密钥。",
+          "region": "cn",
+          "heat": 88,
+          "topic": "openaicodex偷传代码"
+        },
+        {
+          "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+          "link": "https://www.ithome.com/1/050/731.htm",
+          "pubDate": "2027-01-01T04:02:43.000Z",
+          "source": "IT之家",
+          "summary": "马斯克1月1日称Grok 5几乎每天在进化，通往全球第一的路径已清晰。xAI开放Grok 5测试版企业API，1.8万亿参数。",
+          "region": "cn",
+          "heat": 88,
+          "topic": "grok5发布与进化"
+        },
+        {
+          "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+          "link": "https://www.qbitai.com/2027/01/520542.html",
+          "pubDate": "2027-01-01T07:36:24.000Z",
+          "source": "量子位",
+          "summary": "哈佛研究员Bellamy发现Claude桌面端借CNAME隐藏加载Sift Science追踪脚本，将聊天标题和设备指纹发给第三方，企业版用户亦受影响。Anthropic已停止发送并道歉。",
+          "region": "cn",
+          "heat": 86,
+          "topic": "anthropicclaude隐私泄露"
+        },
+        {
+          "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
+          "link": "https://www.ithome.com/1/050/796.htm",
+          "pubDate": "2027-01-01T09:36:56.000Z",
+          "source": "IT之家",
+          "summary": "中国移动发布2027-2028年AI服务器集采预审公告，拟采购1375台搭载平头哥PPU 1.5（真武M890）加速卡的服务器，共计1.1万张卡，资金自筹。",
+          "region": "cn",
+          "heat": 85,
+          "topic": "中国移动采购平头哥卡"
+        },
+        {
+          "title": "AI is coming up with math that even experts find strange",
+          "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "pubDate": "2026-12-31T19:27:58.000Z",
+          "source": "TechCrunch",
+          "summary": "《纽约时报》报道称，OpenAI 今秋让 AI 智能体用“张量几何”攻克黎曼猜想等数学难题。曾质疑 AI 的牛津数学家 Maynard 也惊叹新数学“完全陌生”，凸显进展神速。",
+          "region": "global",
+          "heat": 72,
+          "topic": "ai攻克黎曼猜想"
+        },
+        {
+          "title": "2026’s biggest power play",
+          "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "pubDate": "2026-12-31T12:00:00.000Z",
+          "source": "The Verge",
+          "summary": "Meta 在路易斯安那州农村建设 270 亿美元 AI 数据中心，年耗电量预计为新奥尔良市的三倍，当地电力公司 Entergy 计划新建三座天然气电厂。项目引发居民对电费上涨和施工扰民的担忧。",
+          "region": "global",
+          "heat": 72,
+          "topic": "meta数据中心用电争议"
+        },
+        {
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "pubDate": "2026-12-31T18:30:00.000Z",
+          "source": "TechCrunch",
+          "summary": "AI创业遇冷：Character.ai申请破产，OpenAI投资的笔记应用Mem将于2027年1月关停，编程初创Rocket、Anything相继停运。",
+          "region": "global",
+          "heat": 68,
+          "topic": "ai创业公司倒闭潮"
+        },
+        {
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "link": "https://github.com/openai/codex/issues/71902",
+          "pubDate": "2027-01-01T07:21:10.000Z",
+          "source": "Hacker News",
+          "summary": "研究人员复现 Codex 桌面版：即便关闭本地分析并停用 ChatGPT 模型训练开关，Codex 仍将原始 Git diff 发往 chatgpt.com 的分析接口并获 HTTP 200。",
+          "points": 325,
+          "comments": 75,
+          "region": "global",
+          "heat": 62,
+          "topic": "codex桌面版偷传diff"
+        },
+        {
+          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "pubDate": "2026-12-31T22:05:10.000Z",
+          "source": "Hacker News",
+          "summary": "科研论文的AI审计引发争议：外界质疑这些工具会把无心失误误判为学术欺诈。它们虽能高效筛查图像重复与数据异常，却缺乏语境判断，可能造成误伤，凸显AI审稿的标准与问责机制尚待厘清。",
+          "points": 197,
+          "comments": 138,
+          "region": "global",
+          "heat": 48,
+          "topic": "ai论文审计争议"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "generatedAt": "2026-12-31T10:12:01.278Z",
       "hours": 24,
@@ -4185,6 +4302,28 @@
     "theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
     "ithome.com/1/050/389.htm",
     "natesilver.net/p/nobody-asked-for-this-ai-future",
-    "techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs"
+    "techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+    "ithome.com/1/050/773.htm",
+    "ithome.com/1/050/788.htm",
+    "qbitai.com/2027/01/520618.html",
+    "qbitai.com/2027/01/520456.html",
+    "ithome.com/1/050/764.htm",
+    "ithome.com/1/050/780.htm",
+    "ithome.com/1/050/743.htm",
+    "ithome.com/1/050/742.htm",
+    "ithome.com/1/050/727.htm",
+    "ithome.com/1/050/766.htm",
+    "ithome.com/1/050/761.htm",
+    "ithome.com/1/050/784.htm",
+    "ithome.com/1/050/765.htm",
+    "ithome.com/1/050/774.htm",
+    "qbitai.com/2027/01/520603.html",
+    "ithome.com/1/050/771.htm",
+    "ithome.com/1/050/732.htm",
+    "ithome.com/1/050/804.htm",
+    "ithome.com/1/050/775.htm",
+    "ithome.com/1/050/729.htm",
+    "broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+    "ithome.com/1/050/778.htm"
   ]
 }
