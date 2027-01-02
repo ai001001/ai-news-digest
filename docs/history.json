@@ -1,6 +1,125 @@
 {
   "days": [
     {
+      "date": "2027-01-02",
+      "generatedAt": "2027-01-02T09:54:05.193Z",
+      "hours": 24,
+      "failed": [
+        {
+          "source": "雷峰网",
+          "error": "HTTP 403 Forbidden"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+          "link": "https://www.ithome.com/1/050/968.htm",
+          "pubDate": "2027-01-02T08:27:36.000Z",
+          "source": "IT之家",
+          "summary": "马斯克宣布 Grok 5 Beta 内测扩至 1 万人。Grok 5 Max 在 Three.js Eval 3D 编程盲测以 2347 分登顶，超过 Opus 5.6 和 GPT-6.3。",
+          "region": "cn",
+          "heat": 88,
+          "topic": "grok53d编程盲测登顶"
+        },
+        {
+          "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+          "link": "https://www.ithome.com/1/050/961.htm",
+          "pubDate": "2027-01-02T07:38:05.000Z",
+          "source": "IT之家",
+          "summary": "OpenAI第三季度运营亏损约135亿美元，营收100亿美元环比增近50%。部分投资人私下讨论更换CEO奥尔特曼，布罗克曼被视为接任人选。公司冲刺2027上半年IPO，融资目标已下调。",
+          "region": "cn",
+          "heat": 88,
+          "topic": "openai单季亏损与换帅传闻"
+        },
+        {
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "pubDate": "2027-01-01T16:56:47.000Z",
+          "source": "The Verge",
+          "summary": "Anthropic承认\"无意间\"将Claude聊天标题和位置数据发送给反欺诈平台Sift逾两年，称Sift不需要这些数据。此前数日，公司已移除Claude桌面应用中后台收集设备信息的模块。",
+          "region": "global",
+          "heat": 78,
+          "topic": "anthropic误传用户数据"
+        },
+        {
+          "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+          "link": "https://www.qbitai.com/2027/01/520632.html",
+          "pubDate": "2027-01-01T14:33:22.000Z",
+          "source": "量子位",
+          "summary": "爱思科技发布Agnes 3.1系列大模型，含Pro和Flash两款，采用MoE架构，支持百万Token上下文、3D建模、许愿式编程与长程编程。",
+          "region": "cn",
+          "heat": 78,
+          "topic": "爱思科技发布agnes3.1"
+        },
+        {
+          "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+          "link": "https://www.ithome.com/1/050/945.htm",
+          "pubDate": "2027-01-02T05:49:30.000Z",
+          "source": "IT之家",
+          "summary": "马斯克与杨立昆在X平台讨论Optimus架构时罕见达成共识：没有AI大模型能实时控制机器人。马斯克称Optimus每55毫秒执行一次动作，视觉处理延迟约110毫秒。",
+          "region": "cn",
+          "heat": 72,
+          "topic": "马斯克杨立昆机器人共识"
+        },
+        {
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "pubDate": "2027-01-01T21:08:31.000Z",
+          "source": "The Verge",
+          "summary": "Plaud 宣布发生数据泄露，黑客可能已获取用户的私人录音、转写文本及 AI 摘要。该 AI 录音设备品牌称全球用户超 300 万，并披露于 12 月 15 日检测到网络安全事件。",
+          "region": "global",
+          "heat": 65,
+          "topic": "plaud数据泄露事件"
+        },
+        {
+          "title": "Meet the new tech laws of 2027",
+          "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "pubDate": "2027-01-01T13:00:00.000Z",
+          "source": "The Verge",
+          "summary": "2027年1月1日起，美国多州新法生效，限制算法社交媒体向儿童推送、要求前沿AI模型公司披露信息，并规范AI聊天机器人与儿童互动；纽约的社交媒体算法新规将于1月25日生效。",
+          "region": "global",
+          "heat": 55,
+          "topic": "2027年美国ai新法生效"
+        },
+        {
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "link": "https://news.ycombinator.com/item?id=51147014",
+          "pubDate": "2027-01-01T14:12:19.000Z",
+          "source": "Hacker News",
+          "summary": "Hacker News 上发起讨论：AI 编程代理已成为关键业务基础设施，Anthropic 近期风波凸显单供应商依赖风险。提问者征集用于规避厂商锁定的工具与模型方案。",
+          "points": 538,
+          "comments": 477,
+          "region": "global",
+          "heat": 50,
+          "topic": "规避ai厂商锁定工具"
+        },
+        {
+          "title": "Ask HN: What career will you switch to when AI replaces developers?",
+          "link": "https://news.ycombinator.com/item?id=51146328",
+          "pubDate": "2027-01-01T13:04:49.000Z",
+          "source": "Hacker News",
+          "summary": "Hacker News 有人发帖询问：当 AI 取代开发者时你会转向什么职业。作者称 11 个月前曾发过同一问题并附上原帖链接，以此发起新一轮讨论。",
+          "points": 553,
+          "comments": 1089,
+          "region": "global",
+          "heat": 43,
+          "topic": "ai取代开发者职业转向"
+        },
+        {
+          "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+          "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+          "pubDate": "2027-01-01T15:04:49.000Z",
+          "source": "Hacker News",
+          "summary": "一篇2024年的评论文章将硅谷对AI的热衷比作宗教信仰，指出业界对AGI的信念带有近乎宗教式的狂热与盲从色彩，缺乏审慎反思。",
+          "points": 453,
+          "comments": 399,
+          "region": "global",
+          "heat": 38,
+          "topic": "硅谷ai宗教式狂热"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "generatedAt": "2027-01-01T10:42:22.096Z",
       "hours": 24,
@@ -4324,6 +4443,22 @@
     "ithome.com/1/050/775.htm",
     "ithome.com/1/050/729.htm",
     "broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-    "ithome.com/1/050/778.htm"
+    "ithome.com/1/050/778.htm",
+    "ithome.com/1/050/943.htm",
+    "ithome.com/1/050/952.htm",
+    "ithome.com/1/050/935.htm",
+    "ithome.com/1/050/973.htm",
+    "ithome.com/1/050/969.htm",
+    "ithome.com/1/050/930.htm",
+    "ithome.com/1/050/962.htm",
+    "ithome.com/1/050/877.htm",
+    "ithome.com/1/050/866.htm",
+    "ithome.com/1/050/954.htm",
+    "ithome.com/1/050/949.htm",
+    "ithome.com/1/050/956.htm",
+    "ithome.com/1/050/936.htm",
+    "ithome.com/1/050/871.htm",
+    "techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+    "ithome.com/1/050/960.htm"
   ]
 }
